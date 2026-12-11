@@ -3,8 +3,16 @@
 
   const site = "https://ixiehao.github.io/MotorcycleName/";
   const supported = ["en", "zh-CN", "zh-TW", "ja"];
-  const requested = new URLSearchParams(location.search).get("lang");
-  const lang = supported.includes(requested) ? requested : "zh-CN";
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("lang");
+  const pathLanguage = location.pathname.match(/\/(en|zh-CN|zh-TW|ja)\.html$/)?.[1];
+  if (supported.includes(requested) && requested !== pathLanguage) {
+    params.delete("lang");
+    const root = location.pathname.replace(/(?:index\.html|(?:en|zh-CN|zh-TW|ja)\.html)?$/, "");
+    location.replace(root + requested + ".html" + (params.size ? "?" + params : "") + location.hash);
+    return;
+  }
+  const lang = pathLanguage || "zh-CN";
   const copy = {
     en: {
       meta: "MotorcycleName | Four-language motorcycle model index",
@@ -243,7 +251,7 @@
   window.siteLanguage = lang;
   window.siteCopy = t;
 
-  const canonical = site + "?lang=" + encodeURIComponent(lang);
+  const canonical = site + lang + ".html";
   document.querySelector("#canonical").href = canonical;
   document.querySelector("#og-url").content = canonical;
   document.querySelector("#og-image-alt")?.setAttribute("content", t.meta);
@@ -316,8 +324,8 @@
   const languageUrl = new URL(location.href);
   document.querySelectorAll("#language-nav a[data-language]").forEach((anchor) => {
     const code = anchor.dataset.language;
-    languageUrl.searchParams.set("lang", code);
-    anchor.href = languageUrl.pathname + languageUrl.search + languageUrl.hash;
+    languageUrl.searchParams.delete("lang");
+    anchor.href = code + ".html" + languageUrl.search + languageUrl.hash;
     if (code === lang) anchor.setAttribute("aria-current", "page");
     else anchor.removeAttribute("aria-current");
   });

@@ -24,6 +24,7 @@
 
 - 根 README 目前是中英双语，未维护独立的语言版 README；其横幅使用同一张公开 WebP。若新增语言版 README，应继续复用该语种对应的公开图片，而非复制二进制文件。
 - 分享卡以 Pages 的绝对 HTTPS URL 提供，并在页面中声明 `og:image`、MIME、宽高、替代文字和 `twitter:image`。界面语言切换会同步更新分享卡替代文字；卡片本身保持多语、语言中立的产品标题。
+- `scripts/build_pages_languages.py` 在发布目录生成 `en.html`、`zh-CN.html`、`zh-TW.html`、`ja.html`，从 `promotion.js` 读取标题与描述，写入各语言的静态分享元数据。分享时使用这些地址；旧 `?lang=` 链接在浏览器中跳转，静态托管无法为旧查询链接向不执行脚本的抓取器提供不同元数据。
 - 当前首页首屏与正文没有位图：品牌标识均为内联 SVG 或 `tabler-icons.svg` 精灵，故没有不必要的首屏图片请求。后续加入首屏主图时，必须声明 `width`、`height`，使用 `fetchpriority="high"`；首屏以下的 `<img>` 使用 `loading="lazy" decoding="async"`。
 
 ## 本地预览
@@ -35,6 +36,7 @@ mkdir -p _site/data
 cp -R website/. _site/
 cp dist/motorcycle-names-database.json _site/data/motorcycle-names-database.json
 python3 scripts/build_pages_preview.py dist/motorcycle-names-database.json _site/data/motorcycle-names-preview.json
+python3 scripts/build_pages_languages.py _site
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 

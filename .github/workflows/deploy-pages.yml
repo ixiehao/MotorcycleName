@@ -7,6 +7,7 @@ on:
       - 'website/**'
       - 'dist/motorcycle-names-database.json'
       - 'scripts/build_pages_preview.py'
+      - 'scripts/build_pages_languages.py'
       - '.github/workflows/deploy-pages.yml'
   pull_request:
     paths:
@@ -38,6 +39,7 @@ jobs:
           cp -R website/. _site/
           cp dist/motorcycle-names-database.json _site/data/motorcycle-names-database.json
           python3 scripts/build_pages_preview.py dist/motorcycle-names-database.json _site/data/motorcycle-names-preview.json
+          python3 scripts/build_pages_languages.py _site
       - name: Verify Pages artifact upload
         uses: actions/upload-pages-artifact@v5
         with:
@@ -63,6 +65,7 @@ jobs:
           cp -R website/. _site/
           cp dist/motorcycle-names-database.json _site/data/motorcycle-names-database.json
           python3 scripts/build_pages_preview.py dist/motorcycle-names-database.json _site/data/motorcycle-names-preview.json
+          python3 scripts/build_pages_languages.py _site
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
         with:
