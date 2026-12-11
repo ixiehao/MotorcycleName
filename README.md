@@ -5,7 +5,7 @@
 A curated, multilingual reference of global motorcycle brands, models, terminology, and classes. Built for humans and AI — every entry is available in **English, Simplified Chinese, Traditional Chinese, and Japanese**.
 
 <p align="center">
-  <img src="assets/banner.jpg" alt="Multilingual Motorcycle Name Database" width="100%">
+  <img src="website/assets/motorcycle-name-banner.webp" alt="MotorcycleName multilingual motorcycle model index" width="960" height="480">
 </p>
 
 ## 为什么做这个项目 / Why

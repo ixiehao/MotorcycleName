@@ -12,6 +12,20 @@
 
 `docs/` 仅放维护文档。权威数据与生成数据保留原位置，部署时组合到临时 `_site/`，不在 `website/` 复制一份手工维护的数据。
 
+## 图片与分享卡
+
+`website/assets/` 是 Pages 会一并发布的公开图片目录。根 README 与官网共用此目录内的资源；不要为同一语言、同一内容重复导出图片。
+
+| 资源 | 用途 | 尺寸与格式 | 体积 |
+| --- | --- | --- | --- |
+| `assets/banner.jpg` | 旧的 GitHub Raw 外链兼容资源，保留 | 1280 × 640 JPEG | 164,823 B |
+| `website/assets/motorcycle-name-banner.webp` | README 横幅 | 1200 × 600 WebP | 96,022 B |
+| `website/assets/motorcycle-name-share.png` | Open Graph / X 分享卡 | 1200 × 630 PNG（无损） | 573,186 B |
+
+- 根 README 目前是中英双语，未维护独立的语言版 README；其横幅使用同一张公开 WebP。若新增语言版 README，应继续复用该语种对应的公开图片，而非复制二进制文件。
+- 分享卡以 Pages 的绝对 HTTPS URL 提供，并在页面中声明 `og:image`、MIME、宽高、替代文字和 `twitter:image`。界面语言切换会同步更新分享卡替代文字；卡片本身保持多语、语言中立的产品标题。
+- 当前首页首屏与正文没有位图：品牌标识均为内联 SVG 或 `tabler-icons.svg` 精灵，故没有不必要的首屏图片请求。后续加入首屏主图时，必须声明 `width`、`height`，使用 `fetchpriority="high"`；首屏以下的 `<img>` 使用 `loading="lazy" decoding="async"`。
+
 ## 本地预览
 
 以下命令从仓库根目录运行。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：

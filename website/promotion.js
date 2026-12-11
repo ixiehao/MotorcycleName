@@ -247,6 +247,7 @@
   document.querySelector("#canonical").href = canonical;
   document.querySelector("#og-url").content = canonical;
   document.querySelector("#og-image-alt")?.setAttribute("content", t.meta);
+  document.querySelector("#twitter-image-alt")?.setAttribute("content", t.meta);
   ["#meta-description", "#og-description", "#twitter-description"].forEach((selector) => {
     const node = document.querySelector(selector);
     if (node) node.content = t.desc;
