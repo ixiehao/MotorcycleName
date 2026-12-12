@@ -2,7 +2,10 @@
   "models": [
     {
       "id": "model:qingqi:uy125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "manufacturer": "济南轻骑铃木",
+      "market": "CN",
+      "source_url": "https://www.qssuzuki.com.cn/static/upfile/20220224/97134edd54e955ea8062619c3cd8b95b.pdf",
       "names": {
         "en": "UY125",
         "zh-CN": "UY125 踏板车",
@@ -19,7 +22,10 @@
     },
     {
       "id": "model:qingqi:uu125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "manufacturer": "济南轻骑铃木",
+      "market": "CN",
+      "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
       "names": {
         "en": "UU125",
         "zh-CN": "优友UU125 踏板车",
@@ -36,7 +42,10 @@
     },
     {
       "id": "model:qingqi:ue125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "manufacturer": "济南轻骑铃木",
+      "market": "CN",
+      "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
       "names": {
         "en": "UE125",
         "zh-CN": "优驿UE125 踏板车",
@@ -53,7 +62,10 @@
     },
     {
       "id": "model:qingqi:us125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "manufacturer": "济南轻骑铃木",
+      "market": "CN",
+      "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
       "names": {
         "en": "US125",
         "zh-CN": "US125 复古踏板",
@@ -64,7 +76,7 @@
       "body_style": "body:scooter",
       "powertrain": "pt:ice",
       "status": "current",
-      "years": "2023–present",
+      "years": "2024–present",
       "note": "济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力",
       "verified": "verified"
     },

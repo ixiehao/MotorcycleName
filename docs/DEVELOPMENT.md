@@ -22,6 +22,8 @@
 
 官网在昵称原文对应的语言列内仅显示“民间俗称：称呼”，不显示地区、范围括号或来源链接；详细出处与版本限定保留在数据文件中。
 
+逐车检索批次通过 `python3 scripts/import_nickname_reviews.py BATCH.json ...` 合入。每条须记录独立的精确型号检索词；结果分为 `sourced_alias`、`searched_no_confirmed_alias`、`needs_source_review`。后两者均不表示该车型没有昵称。导入会检查车型 ID、来源及重复记录，保留 `individual_review`；未处理条目维持 `pending_individual_review`。
+
 ## 验证与构建
 
 从仓库根目录运行：
@@ -29,6 +31,7 @@
 ```sh
 python3 scripts/validate.py
 python3 scripts/test_nicknames.py
+python3 scripts/test_nickname_reviews.py
 python3 scripts/build.py
 git diff -- dist
 git diff --check

@@ -71,7 +71,7 @@
       if (status.value && model.status !== status.value) return false;
       if (!term) return true;
       const searchable = [
-        model.id, model.brand, model.note, model.years,
+        model.id, model.brand, model.manufacturer, model.market, model.note, model.years,
         model.segment, model.body_style, model.powertrain,
         ...(model.nicknames || []).flatMap((alias) => [alias.name, alias.scope]),
         ...languages.map((key) => model.names?.[key])

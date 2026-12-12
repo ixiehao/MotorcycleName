@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:saluto-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {"en": "Saluto 125", "zh-CN": "Saluto 125 复古踏板", "zh-TW": "Saluto 125 復古速克達", "ja": "Saluto 125"},
+      "segment": "class:disp:125cc", "body_style": "body:scooter", "powertrain": "pt:ice",
+      "status": "current", "years": "2020–present", "verified": "verified",
+      "note": "台湾铃木Saluto 125，认证型号UC125DA，124cc气冷单缸CVT；2020年2月在台湾上市。",
+      "source_url": "https://www.suzukimotor.com.tw/product/Saluto-125/style_price.html"
+    },
+    {
+      "id": "model:suzuki:sui-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {"en": "SUI 125", "zh-CN": "SUI 125 踏板车", "zh-TW": "SUI 125 速克達", "ja": "SUI 125"},
+      "segment": "class:disp:125cc", "body_style": "body:scooter", "powertrain": "pt:ice",
+      "status": "current", "years": "2023–present", "verified": "verified",
+      "note": "台湾铃木SUI 125，认证型号UQ125DA，124cc气冷单缸CVT；2023年3月在台湾上市。",
+      "source_url": "https://www.suzukimotor.com.tw/product/sui_125/style_price.html"
+    },
+    {
+      "id": "model:suzuki:swish-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {"en": "Swish 125", "zh-CN": "Swish 125 踏板车", "zh-TW": "Swish 125 速克達", "ja": "スウィッシュ125"},
+      "segment": "class:disp:125cc", "body_style": "body:scooter", "powertrain": "pt:ice",
+      "status": "current", "years": "2018–present", "verified": "verified",
+      "note": "台湾铃木Swish 125，认证型号UG125DA，124cc气冷单缸CVT；2018年3月在台湾上市。",
+      "source_url": "https://www.suzukimotor.com.tw/product/swish-125/style_price.html"
+    },
+    {
+      "id": "model:suzuki:nex-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {"en": "NEX 125 / New NEX 125", "zh-CN": "NEX 125 / New NEX 125 踏板车", "zh-TW": "NEX 125 / New NEX 125 速克達", "ja": "NEX 125 / New NEX 125"},
+      "segment": "class:disp:125cc", "body_style": "body:scooter", "powertrain": "pt:ice",
+      "status": "current", "years": "2009–present", "verified": "verified",
+      "note": "台湾铃木NEX 125，现行认证型号UT125XDA，124cc气冷单缸；NEX于2009年上市，2016年官方发布New NEX改款。",
+      "source_url": "https://www.suzukimotor.com.tw/product/nex-125_22/style_price.html"
+    }
+  ]
+}

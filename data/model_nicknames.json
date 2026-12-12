@@ -1,6 +1,36 @@
 {
   "models": [
     {
+      "id": "model:ajs:7r-boy-racer",
+      "aliases": [
+        {
+          "name": "Boy Racer",
+          "language": "en",
+          "region": "GB",
+          "scope": "AJS 7R (1948–1963)",
+          "source_url": "https://www.carandclassic.com/car/C1796596",
+          "source_title": "1961 AJS 7R Black — Car & Classic / H&H auction description",
+          "evidence": "拍卖车型说明正文明确称1948–1963年350cc AJS 7R很快被昵称为Boy Racer。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:ajs:model-31",
+      "aliases": [
+        {
+          "name": "Coffee Shop Racer",
+          "language": "en",
+          "region": "GB",
+          "scope": "Model 31 CSR",
+          "source_url": "https://www.southwardcarmuseum.co.nz/motorbike/ajs-model-31-csr",
+          "source_title": "AJS Model 31 CSR — Southward Car Museum",
+          "evidence": "馆藏说明明确记载竞争对手把CSR版本戏称为Coffee Shop Racer。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:ariel:square-four",
       "aliases": [
         {
@@ -11,6 +41,21 @@
           "source_url": "https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/",
           "source_title": "Ariel 4F Square Four — National Motor Museum",
           "evidence": "英国国家汽车博物馆明确说明Square Four的亲昵称呼为Squariel，并介绍4F与后继4G车型。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:ariel:square-four-600",
+      "aliases": [
+        {
+          "name": "Squariel",
+          "language": "en",
+          "region": "GB",
+          "scope": "Square Four 600 (4F)",
+          "source_url": "https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/",
+          "source_title": "Ariel 4F Square Four — National Motor Museum",
+          "evidence": "馆藏介绍将Square Four称为Squariel，并明确提到1932年加入的600cc车型。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -31,6 +76,36 @@
       ]
     },
     {
+      "id": "model:bmw-motorrad:k-75",
+      "aliases": [
+        {
+          "name": "Brick",
+          "language": "en",
+          "region": "US",
+          "scope": "K75; shared nickname of early inline-engine K-series including K100",
+          "source_url": "https://forums.bmwmoa.org/threads/help-me-buy-a-bike.96639/",
+          "source_title": "Help me buy a bike | BMW MOA",
+          "evidence": "论坛#9明确Brick为早期直列发动机K系昵称并举K75/K100；#12再次称K75及K100为brick bikes。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw-motorrad:r-100-gs",
+      "aliases": [
+        {
+          "name": "Bumblebee",
+          "language": "en",
+          "region": "AU",
+          "scope": "R 100 GS black/yellow livery",
+          "source_url": "https://www.bmw-motorrad.com.au/en/experience/news-gallery/40-years-gs.html",
+          "source_title": "40 Years GS — BMW Motorrad Australia",
+          "evidence": "官方回顾明言黑黄R100GS以Bumblebee这个昵称为人所知，40周年新车借用其配色。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:bmw-motorrad:r-1200-gs",
       "aliases": [
         {
@@ -41,6 +116,36 @@
           "source_url": "https://m.58moto.com/news/8198739",
           "source_title": "宝马“水鸟”进化史",
           "evidence": "正文将2004至2009年的1200GS与GS-ADV称作二代油鸟，并区分2013年后的水冷代际。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw-motorrad:r-80-g-s",
+      "aliases": [
+        {
+          "name": "スラッシュ・ジーエス",
+          "language": "ja",
+          "region": "JP",
+          "scope": "R80G/S (1980–1987)",
+          "source_url": "https://www.virginbmw.com/models/r80gs-1980/",
+          "source_title": "R80G/S（1980-）— バージンBMW",
+          "evidence": "车型目录正文将1980年R80G/S的俗称写为スラッシュ・ジーエス。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw:g-310-gs",
+      "aliases": [
+        {
+          "name": "Baby GS",
+          "language": "en",
+          "region": "JP",
+          "scope": "G 310 GS (2017 launch)",
+          "source_url": "https://www.mr-bike.jp/?p=135953",
+          "source_title": "BMW G 310 GS試乗 — WEB Mr.BIKE",
+          "evidence": "日本试驾正文将Baby GS明确称为G310GS的爱称，说明发布试驾时相关人士的实际用法。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -69,6 +174,20 @@
           "source_url": "https://m.58moto.com/news/8198739",
           "source_title": "宝马“水鸟”进化史",
           "evidence": "正文开头把1250 GS ADV与水鸟明确对应；此称呼并非Adventure版专属。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw:s-1000-rr",
+      "aliases": [
+        {
+          "name": "双R",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://www.autohome.com.cn/news/202308/1287650.html",
+          "source_title": "宝马新任机皇上市！S 1000 RR/M 1000 R — 汽车之家",
+          "evidence": "中文媒体正文在S1000RR章节直接使用新双R称呼，并与单R车型区别。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -510,6 +629,29 @@
           "source_url": "https://www.suzukigtclub.nl/wp-content/uploads/2017/11/GT750_specs.pdf",
           "source_title": "Suzuki GT Club — GT750 specifications",
           "evidence": "GT750 俱乐部参数资料的 Bijnaam 一栏将 Kettle 标为 UK 用法。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:sui-125",
+      "aliases": [
+        {
+          "name": "小鴨鴨",
+          "language": "zh-TW",
+          "region": "TW",
+          "source_url": "https://www.auto-online.com.tw/news/40337",
+          "source_title": "SUZUKI SUI 125 與 Saluto 125 全新繽紛色系上市",
+          "evidence": "正文明确称车友将SUI125昵称为小鴨鴨，厂商随后推出蜜柚黄色呼应。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "可達鴨",
+          "language": "zh-TW",
+          "region": "TW",
+          "source_url": "https://www.crafitstore.com/collections/sui125-in-stock/products/suzuki-sui-125-ducktail-taillight-cover",
+          "source_title": "SUZUKI SUI 125 尾燈飾蓋小鴨尾組 — CRAFIT",
+          "evidence": "SUI125专用配件产品正文明确写有可達鴨暱稱的SUI。",
           "checked_at": "2026-12-12"
         }
       ]

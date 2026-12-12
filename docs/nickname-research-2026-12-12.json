@@ -625,7 +625,16 @@
     {
       "id": "model:can-am:spyder-f3",
       "brand": "Can-Am",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:can-am:spyder-f3",
+        "queries": [
+          "\"Can-Am\" \"Spyder F3\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:can-am:ryker-900",
@@ -635,87 +644,240 @@
     {
       "id": "model:benda:jinjila-300",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:jinjila-300",
+        "queries": [
+          "\"Benda\" \"Jinjila 300\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benda:huishi-300",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:huishi-300",
+        "queries": [
+          "\"Benda\" \"Rock 300\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benda:lfc700",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:lfc700",
+        "queries": [
+          "\"Benda\" \"LFC700\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:benda:tangdao-700",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:tangdao-700",
+        "queries": [
+          "\"Benda\" \"LFS-700 Tangdao\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benda:napoleon-450",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:napoleon-450",
+        "queries": [
+          "\"Benda\" \"Napoleon 450\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benda:rock-250",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:rock-250",
+        "queries": [
+          "\"奔达 灰石250\" 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索主要返回官方商品名称与车型资讯，未核实新增民间称呼。"
+      }
     },
     {
       "id": "model:benda:black-flag-250",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:black-flag-250",
+        "queries": [
+          "\"奔达 黑旗250\" 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索主要返回官方商品名称与车型资讯，未核实新增民间称呼。"
+      }
     },
     {
       "id": "model:benda:jinjila-250",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:jinjila-250",
+        "queries": [
+          "\"奔达 金吉拉250\" 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索主要返回官方商品名称与车型资讯，未核实新增民间称呼。"
+      }
     },
     {
       "id": "model:benda:jinjila-500",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:jinjila-500",
+        "queries": [
+          "\"奔达 金吉拉500\" 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索主要返回官方商品名称与车型资讯，未核实新增民间称呼。"
+      }
     },
     {
       "id": "model:benda:jinjila-250-cvt",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:jinjila-250-cvt",
+        "queries": [
+          "\"Benda\" \"Jinjila 250 CVT\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:benda:rock-707",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:rock-707",
+        "queries": [
+          "\"Benda Rock 707\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benda:rock-250-cvt",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:rock-250-cvt",
+        "queries": [
+          "\"Benda\" \"Rock 250 CVT\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benda:black-flag-600",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:black-flag-600",
+        "queries": [
+          "\"Benda\" \"Black Flag 600\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:benda:rock-250-2026",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:rock-250-2026",
+        "queries": [
+          "\"Benda\" \"Rock 250\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benda:gypsy-3-manual",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:gypsy-3-manual",
+        "queries": [
+          "\"奔达 吉普赛3 手动\" 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索主要返回官方商品名称与车型资讯，未核实新增民间称呼。"
+      }
     },
     {
       "id": "model:benda:gypsy-3-cvt",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:gypsy-3-cvt",
+        "queries": [
+          "\"Benda\" \"Gypsy 3 (CVT)\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benda:gypsy-5",
       "brand": "Benda",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benda:gypsy-5",
+        "queries": [
+          "\"Benda\" \"Gypsy 5\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:cfmoto:250nk",
@@ -730,12 +892,30 @@
     {
       "id": "model:cfmoto:650nk",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:650nk",
+        "queries": [
+          "\"CFMoto\" \"650NK\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:800nk",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:800nk",
+        "queries": [
+          "\"CFMoto\" \"800NK\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:250sr",
@@ -745,12 +925,30 @@
     {
       "id": "model:cfmoto:450sr-s",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:450sr-s",
+        "queries": [
+          "\"CFMoto\" \"450SR\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:675sr-r",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:675sr-r",
+        "queries": [
+          "\"CFMoto\" \"675SR-R\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:650gt",
@@ -770,12 +968,30 @@
     {
       "id": "model:cfmoto:450mt",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:450mt",
+        "queries": [
+          "\"CFMoto\" \"450MT\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:xo-baboon",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:xo-baboon",
+        "queries": [
+          "\"CFMoto\" \"XO Baboon\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:papio-125",
@@ -795,7 +1011,16 @@
     {
       "id": "model:cfmoto:300sr",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:300sr",
+        "queries": [
+          "\"CFMoto\" \"300SR\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:150nk",
@@ -805,7 +1030,16 @@
     {
       "id": "model:cfmoto:1250tr-g",
       "brand": "CFMoto",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cfmoto:1250tr-g",
+        "queries": [
+          "\"CFMoto\" \"1250TR-G\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cfmoto:700cl-x",
@@ -1249,22 +1483,22 @@
     },
     {
       "id": "model:qingqi:uy125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
       "status": "pending_individual_review"
     },
     {
       "id": "model:qingqi:uu125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
       "status": "pending_individual_review"
     },
     {
       "id": "model:qingqi:ue125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
       "status": "pending_individual_review"
     },
     {
       "id": "model:qingqi:us125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
       "status": "pending_individual_review"
     },
     {
@@ -2190,67 +2424,185 @@
     {
       "id": "model:bmw:g-310-r",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:g-310-r",
+        "queries": [
+          "\"BMW Motorrad\" \"G 310 R\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw:g-310-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:bmw:g-310-gs",
+        "queries": [
+          "BMW Motorrad G 310 GS (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "已打开可读正文核实昵称及车型对应。"
+      }
     },
     {
       "id": "model:bmw:f-900-r",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:f-900-r",
+        "queries": [
+          "\"BMW Motorrad\" \"F 900 R\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw:f-900-xr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:f-900-xr",
+        "queries": [
+          "BMW F 900 XR nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:f-750-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:f-750-gs",
+        "queries": [
+          "\"BMW Motorrad\" \"F 750 GS\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw:f-850-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:f-850-gs",
+        "queries": [
+          "BMW F 850 GS nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:f-850-gs-adventure",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:f-850-gs-adventure",
+        "queries": [
+          "BMW Motorrad F 850 GS Adventure (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw:s-1000-r",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:s-1000-r",
+        "queries": [
+          "BMW S 1000 R nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:s-1000-rr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:bmw:s-1000-rr",
+        "queries": [
+          "BMW Motorrad S 1000 RR (nickname OR 俗称 OR 愛称)",
+          "宝马 S1000RR 双R 俗称"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "已打开可读正文核实昵称及车型对应。"
+      }
     },
     {
       "id": "model:bmw:m-1000-r",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:m-1000-r",
+        "queries": [
+          "BMW Motorrad M 1000 R (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw:m-1000-rr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:m-1000-rr",
+        "queries": [
+          "\"BMW Motorrad\" \"M 1000 RR\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw:r-1250-r",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:r-1250-r",
+        "queries": [
+          "BMW R 1250 R nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:r-1250-rt",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:r-1250-rt",
+        "queries": [
+          "BMW Motorrad R 1250 RT (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw:r-1250-gs",
@@ -2265,157 +2617,438 @@
     {
       "id": "model:bmw:r-ninet",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:r-ninet",
+        "queries": [
+          "\"BMW Motorrad\" \"R nineT\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw:k-1600-gt",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:k-1600-gt",
+        "queries": [
+          "BMW K 1600 GT nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:c-400-x",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw:c-400-x",
+        "queries": [
+          "BMW C 400 X nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw:ce-04",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:bmw:ce-04",
+        "queries": [
+          "BMW Motorrad CE 04 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "CE04 Electric Skateboard仅一篇评测的店内称呼，保留待复核，未当广泛昵称入库。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-1300-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-1300-gs",
+        "queries": [
+          "BMW R 1300 GS nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-18",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-18",
+        "queries": [
+          "BMW R 18 nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-18-classic",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-18-classic",
+        "queries": [
+          "BMW Motorrad R 18 Classic (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:s-1000-xr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:s-1000-xr",
+        "queries": [
+          "\"BMW Motorrad\" \"S 1000 XR\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:f-900-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:f-900-gs",
+        "queries": [
+          "\"BMW Motorrad\" \"F 900 GS\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:k-1600-b",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:k-1600-b",
+        "queries": [
+          "\"BMW Motorrad\" \"K 1600 B\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:g-310-rr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:g-310-rr",
+        "queries": [
+          "\"BMW Motorrad G 310 RR\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-12-ninet",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-12-ninet",
+        "queries": [
+          "BMW Motorrad R 12 nineT (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:c-650-gt",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:c-650-gt",
+        "queries": [
+          "\"BMW Motorrad C 650 GT\" nickname",
+          "BMW C650GT 外号"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-32",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-32",
+        "queries": [
+          "BMW Motorrad R 32 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-37",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-37",
+        "queries": [
+          "\"BMW Motorrad\" \"R 37\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-52",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-52",
+        "queries": [
+          "\"BMW Motorrad\" \"R 52\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-5",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-5",
+        "queries": [
+          "BMW R 5 nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-17",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-17",
+        "queries": [
+          "\"BMW Motorrad\" \"R 17\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-66",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-66",
+        "queries": [
+          "BMW R 66 nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-24",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-24",
+        "queries": [
+          "\"BMW Motorrad\" \"R 24\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-25-3",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-25-3",
+        "queries": [
+          "BMW R 25/3 nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-51-3",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-51-3",
+        "queries": [
+          "BMW Motorrad R 51/3 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-67",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-67",
+        "queries": [
+          "BMW Motorrad R 67 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-68",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-68",
+        "queries": [
+          "\"BMW Motorrad\" \"R 68\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-69-s",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-69-s",
+        "queries": [
+          "BMW R 69 S nickname"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "德语Gummikuh有摘要但待查正文与语言支持；不将品牌Beemer或其他R型号昵称强绑。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-90-s",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-90-s",
+        "queries": [
+          "BMW R 90 S nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-90-6",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-90-6",
+        "queries": [
+          "\"BMW Motorrad\" \"R 90/6\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-100-rs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-100-rs",
+        "queries": [
+          "\"BMW Motorrad R 100 RS\" nickname",
+          "BMW R100RS nickname"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "赤鼻检索有R100RS车主用法但原文open失败，待审。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-100-rt",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-100-rt",
+        "queries": [
+          "\"BMW Motorrad\" \"R 100 RT\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-80-g-s",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-80-g-s",
+        "queries": [
+          "BMW Motorrad R 80 G/S (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "已打开可读正文核实昵称及车型对应。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-100-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-100-gs",
+        "queries": [
+          "\"BMW Motorrad\" \"R 100 GS\" nickname 俗称 愛称"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "官方回顾明确承认黑黄R100GS历史昵称Bumblebee。"
+      }
     },
     {
       "id": "model:bmw-motorrad:k-100",
@@ -2425,22 +3058,59 @@
     {
       "id": "model:bmw-motorrad:k-75",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:k-75",
+        "queries": [
+          "\"BMW Motorrad K 75\" nickname",
+          "BMW K75 nickname"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "BMW MOA正文明确将K75/K100早期K车系称Brick，按车系范围记录。"
+      }
     },
     {
       "id": "model:bmw-motorrad:k-1100-lt",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:k-1100-lt",
+        "queries": [
+          "\"BMW Motorrad\" \"K 1100 LT\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-1100-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-1100-gs",
+        "queries": [
+          "\"BMW Motorrad\" \"R 1100 GS\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-1200-c",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-1200-c",
+        "queries": [
+          "\"BMW Motorrad\" \"R 1200 C\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-1200-gs",
@@ -2450,42 +3120,115 @@
     {
       "id": "model:bmw-motorrad:r1300gs-2026",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r1300gs-2026",
+        "queries": [
+          "BMW Motorrad R 1300 GS 2026 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-1300-gs-adventure",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-1300-gs-adventure",
+        "queries": [
+          "BMW Motorrad R 1300 GS Adventure (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:f-800-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:f-800-gs",
+        "queries": [
+          "\"BMW Motorrad F 800 GS\" nickname",
+          "BMW F800GS 俗称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:f-900-gs-adventure",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:f-900-gs-adventure",
+        "queries": [
+          "\"BMW Motorrad\" \"F 900 GS Adventure\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:m-1000-xr",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:m-1000-xr",
+        "queries": [
+          "\"BMW Motorrad\" \"M 1000 XR\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:f-450-gs",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:f-450-gs",
+        "queries": [
+          "\"BMW Motorrad\" \"F 450 GS\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:r-12",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:r-12",
+        "queries": [
+          "\"BMW Motorrad R 12\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bmw-motorrad:ce-02",
       "brand": "BMW Motorrad",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bmw-motorrad:ce-02",
+        "queries": [
+          "\"BMW Motorrad\" \"CE 02\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:dkw:rt-125",
@@ -2535,7 +3278,16 @@
     {
       "id": "model:bultaco:mercurio-125",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:mercurio-125",
+        "queries": [
+          "\"Bultaco\" \"Mercurio 125\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:mercurio-155",
@@ -2550,7 +3302,16 @@
     {
       "id": "model:bultaco:metralla-mk2",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:metralla-mk2",
+        "queries": [
+          "\"Bultaco\" \"Metralla MK2\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:matador-250",
@@ -2565,7 +3326,16 @@
     {
       "id": "model:bultaco:sherpa-t-350",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:bultaco:sherpa-t-350",
+        "queries": [
+          "\"Bultaco\" \"Sherpa T 350\" nickname 俗称 愛称"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "命中Sherpa T350特定159/183/191版本昵称Manuel Soler；open失败，待查正文。"
+      }
     },
     {
       "id": "model:bultaco:pursang-250",
@@ -2575,7 +3345,16 @@
     {
       "id": "model:bultaco:astro-250",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:astro-250",
+        "queries": [
+          "\"Bultaco\" \"Astro 250\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:astro-360",
@@ -2600,7 +3379,16 @@
     {
       "id": "model:bultaco:frontera-370",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:frontera-370",
+        "queries": [
+          "\"Bultaco\" \"Frontera 370\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:streaker-125",
@@ -2615,7 +3403,16 @@
     {
       "id": "model:bultaco:el-bandido",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:el-bandido",
+        "queries": [
+          "\"Bultaco\" \"El Bandido\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:el-tigre",
@@ -2625,7 +3422,16 @@
     {
       "id": "model:bultaco:tss-125",
       "brand": "Bultaco",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bultaco:tss-125",
+        "queries": [
+          "\"Bultaco\" \"TSS 125\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bultaco:brinco",
@@ -2680,132 +3486,366 @@
     {
       "id": "model:ajs:model-16",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-16",
+        "queries": [
+          "\"AJS Model 16\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-31",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:ajs:model-31",
+        "queries": [
+          "\"AJS Model 31\" nickname 俗称 愛称"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "博物馆正文确认Model31 CSR的戏称Coffee Shop Racer；限定CSR版本。"
+      }
     },
     {
       "id": "model:ajs:big-port",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:big-port",
+        "queries": [
+          "\"AJS Big Port\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Big Port本身有历史昵称来源但已是主名称；未发现新增可区分别称。"
+      }
     },
     {
       "id": "model:ajs:model-7",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-7",
+        "queries": [
+          "\"AJS\" \"Model 7\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:ajs:model-8",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-8",
+        "queries": [
+          "\"AJS Model 8\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-10",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-10",
+        "queries": [
+          "\"AJS Model 10\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-12",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-12",
+        "queries": [
+          "\"AJS Model 12\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索混入M12/M6改装Big Port，不向Model12强绑。"
+      }
     },
     {
       "id": "model:ajs:r7",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:r7",
+        "queries": [
+          "\"AJS\" \"R7\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:ajs:s3",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:s3",
+        "queries": [
+          "\"AJS S3\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:silver-streak",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:silver-streak",
+        "queries": [
+          "\"AJS Silver Streak\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Silver Streak为已采用型号名称，未发现新增可靠称呼。"
+      }
     },
     {
       "id": "model:ajs:v4",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:v4",
+        "queries": [
+          "\"AJS V4\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-18",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-18",
+        "queries": [
+          "\"AJS Model 18\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-18s",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:ajs:model-18s",
+        "queries": [
+          "\"AJS\" \"Model 18S\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "检索未证实Statesman为民间昵称；Jampot/Ajay不专指本车型。"
+      }
     },
     {
       "id": "model:ajs:model-18cs",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-18cs",
+        "queries": [
+          "\"AJS Model 18CS\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Ajay为品牌称呼，Jampot为部件/跨车型称呼，不强绑。"
+      }
     },
     {
       "id": "model:ajs:model-16ms",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-16ms",
+        "queries": [
+          "\"AJS\" \"Model 16MS\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "candlesticks为减震器部件昵称，不绑定整车。"
+      }
     },
     {
       "id": "model:ajs:model-16mc",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-16mc",
+        "queries": [
+          "\"AJS Model 16MC\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回型号历史，未核实新增俗称。"
+      }
     },
     {
       "id": "model:ajs:model-20",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-20",
+        "queries": [
+          "\"AJS Model 20\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-20csr",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-20csr",
+        "queries": [
+          "\"AJS Model 20CSR\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "未找到可靠新增车型昵称。"
+      }
     },
     {
       "id": "model:ajs:model-30",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-30",
+        "queries": [
+          "\"AJS\" \"Model 30\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:ajs:model-33",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-33",
+        "queries": [
+          "\"AJS Model 33\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回跨品牌同平台型号信息，未核实民间昵称。"
+      }
     },
     {
       "id": "model:ajs:porcupine",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:porcupine",
+        "queries": [
+          "\"AJS Porcupine\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Porcupine确由E90尖刺缸头散热片得昵称，已为库内主名称；未新增同名重复别名。"
+      }
     },
     {
       "id": "model:ajs:7r-boy-racer",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:ajs:7r-boy-racer",
+        "queries": [
+          "\"AJS\" \"7R Boy Racer\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "正文明确称Boy Racer为7R昵称，已开源核实。"
+      }
     },
     {
       "id": "model:ajs:7r3",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:7r3",
+        "queries": [
+          "\"AJS 7R3\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ajs:model-14",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:model-14",
+        "queries": [
+          "\"AJS\" \"Model 14\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索得到车型史料，未确认可入库民间昵称。"
+      }
     },
     {
       "id": "model:ajs:stormer",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ajs:stormer",
+        "queries": [
+          "\"AJS\" \"Stormer\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:ajs:h5",
       "brand": "AJS",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:ajs:h5",
+        "queries": [
+          "\"AJS\" \"H5\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "检索涉及电影中虚构Shuttleworth Snap名称，尚未确认真实车友通称。"
+      }
     },
     {
       "id": "model:ariel:square-four",
@@ -2815,117 +3855,324 @@
     {
       "id": "model:ariel:red-hunter",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:red-hunter",
+        "queries": [
+          "\"Ariel\" \"Red Hunter\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:black-ariel",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:black-ariel",
+        "queries": [
+          "\"Ariel\" \"Black Ariel\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:square-four-500",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:square-four-500",
+        "queries": [
+          "\"Ariel\" \"Square Four 500\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:square-four-600",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:ariel:square-four-600",
+        "queries": [
+          "\"Ariel\" \"Square Four 600\" nickname 俗称 愛称"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "Square Four 600的Squariel家族昵称已由博物馆正文明确覆盖。"
+      }
     },
     {
       "id": "model:ariel:square-four-1000",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:ariel:square-four-1000",
+        "queries": [
+          "\"Ariel Square Four 1000\" nickname"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "Squariel搜索摘要有俗称解释，但原文open失败，待审。"
+      }
     },
     {
       "id": "model:ariel:ng-250",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:ng-250",
+        "queries": [
+          "\"Ariel\" \"NG 250\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:vb-500",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:vb-500",
+        "queries": [
+          "\"Ariel\" \"VB 500\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:vh-500",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:vh-500",
+        "queries": [
+          "\"Ariel\" \"VH 500\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:wng-350",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:wng-350",
+        "queries": [
+          "\"Ariel W/NG 350\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:ariel:kg-500",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:kg-500",
+        "queries": [
+          "\"Ariel\" \"KG 500\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:kh-500",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:kh-500",
+        "queries": [
+          "\"Ariel\" \"KH 500\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:kha",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:kha",
+        "queries": [
+          "\"Ariel KHA\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:ariel:fh-huntmaster",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:fh-huntmaster",
+        "queries": [
+          "\"Ariel\" \"FH Huntmaster\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:trials-ht5",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:trials-ht5",
+        "queries": [
+          "\"Ariel Trials HT5\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:ariel:scrambles-hs",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:scrambles-hs",
+        "queries": [
+          "\"Ariel\" \"Scrambles HS\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:leader",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:leader",
+        "queries": [
+          "\"Ariel\" \"Leader\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:ariel:arrow",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:arrow",
+        "queries": [
+          "\"Ariel\" \"Arrow\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ariel:golden-arrow",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:golden-arrow",
+        "queries": [
+          "\"Ariel Golden Arrow\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:ariel:arrow-200",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:arrow-200",
+        "queries": [
+          "\"Ariel Arrow 200\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:ariel:pixie",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:ariel:pixie",
+        "queries": [
+          "\"Ariel Pixie\" nickname"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "Poxy Pixie检索摘要有历史经销商用法，但原文open失败，待审。"
+      }
     },
     {
       "id": "model:ariel:ariel-3",
       "brand": "Ariel",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ariel:ariel-3",
+        "queries": [
+          "\"Ariel\" \"Ariel 3\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bsa:sloper",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:sloper",
+        "queries": [
+          "\"BSA\" \"Sloper\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:blue-star",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:blue-star",
+        "queries": [
+          "BSA Blue Star (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:empire-star",
@@ -2940,7 +4187,16 @@
     {
       "id": "model:bsa:b31",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:b31",
+        "queries": [
+          "BSA B31 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:gold-star-b32",
@@ -2950,7 +4206,16 @@
     {
       "id": "model:bsa:b33",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:b33",
+        "queries": [
+          "\"BSA\" \"B33\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:gold-star-dbd34",
@@ -2960,92 +4225,254 @@
     {
       "id": "model:bsa:c15",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:c15",
+        "queries": [
+          "\"BSA\" \"C15\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:bantam-d1",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:bantam-d1",
+        "queries": [
+          "\"BSA\" \"Bantam D1\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:bantam-d7-super",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:bantam-d7-super",
+        "queries": [
+          "BSA Bantam D7 Super nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:dandy",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:dandy",
+        "queries": [
+          "BSA Dandy nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:b25-starfire",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:b25-starfire",
+        "queries": [
+          "BSA B25 Starfire nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:b44-victor",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:b44-victor",
+        "queries": [
+          "BSA B44 Victor nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:b50-gold-star",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:b50-gold-star",
+        "queries": [
+          "BSA B50 Gold Star (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a7",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a7",
+        "queries": [
+          "BSA A7 (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a10-golden-flash",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a10-golden-flash",
+        "queries": [
+          "\"BSA\" \"A10 Golden Flash\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a10-road-rocket",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a10-road-rocket",
+        "queries": [
+          "BSA A10 Road Rocket nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a10-rocket-gold-star",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a10-rocket-gold-star",
+        "queries": [
+          "BSA Rocket Gold Star (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a50-royal-star",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a50-royal-star",
+        "queries": [
+          "\"BSA\" \"A50 Royal Star\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a65-rocket",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a65-rocket",
+        "queries": [
+          "BSA A65 Rocket (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称检索；未核实可入库民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a65-lightning",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a65-lightning",
+        "queries": [
+          "BSA A65 Lightning nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a65-thunderbolt",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a65-thunderbolt",
+        "queries": [
+          "BSA A65 Thunderbolt nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a65-spitfire",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a65-spitfire",
+        "queries": [
+          "\"BSA\" \"A65 Spitfire\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:a75-rocket-3",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:a75-rocket-3",
+        "queries": [
+          "\"BSA\" \"A75 Rocket 3\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bsa:gold-star-650",
       "brand": "BSA",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bsa:gold-star-650",
+        "queries": [
+          "\"BSA\" \"Gold Star 650\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ccm:spitfire",
@@ -3055,7 +4482,16 @@
     {
       "id": "model:ccm:gp450",
       "brand": "CCM",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:ccm:gp450",
+        "queries": [
+          "\"CCM\" \"GP450\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ccm:ft35",
@@ -3565,72 +5001,198 @@
     {
       "id": "model:bajaj:pulsar-125",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-125",
+        "queries": [
+          "\"Bajaj\" \"Pulsar 125\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-ns200",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-ns200",
+        "queries": [
+          "\"Bajaj\" \"Pulsar NS200\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-n250",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-n250",
+        "queries": [
+          "\"Bajaj Pulsar N250\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-rs200",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-rs200",
+        "queries": [
+          "\"Bajaj\" \"Pulsar RS200\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-f250",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-f250",
+        "queries": [
+          "\"Bajaj\" \"Pulsar F250\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-150",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-150",
+        "queries": [
+          "\"Bajaj Pulsar 150\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:bajaj:pulsar-220f",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:pulsar-220f",
+        "queries": [
+          "\"Bajaj\" \"Pulsar 220 F\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bajaj:dominar-400",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:dominar-400",
+        "queries": [
+          "\"Bajaj Dominar 400\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:bajaj:dominar-250",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:dominar-250",
+        "queries": [
+          "\"Bajaj\" \"Dominar 250\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bajaj:avenger-street-160",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:avenger-street-160",
+        "queries": [
+          "\"Bajaj\" \"Avenger Street 160\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bajaj:avenger-cruise-220",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:avenger-cruise-220",
+        "queries": [
+          "\"Bajaj\" \"Avenger Cruise 220\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bajaj:ct-100",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:ct-100",
+        "queries": [
+          "\"Bajaj\" \"CT 100\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bajaj:platina-110",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:platina-110",
+        "queries": [
+          "\"Bajaj\" \"Platina 110\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:bajaj:chetak",
       "brand": "Bajaj",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bajaj:chetak",
+        "queries": [
+          "\"Bajaj Chetak\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:hero:splendor-plus",
@@ -3890,432 +5452,1208 @@
     {
       "id": "model:aprilia:tuono-660-factory",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-660-factory",
+        "queries": [
+          "\"Aprilia\" \"Tuono 660 Factory\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:aprilia:tuono-v4-factory",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-v4-factory",
+        "queries": [
+          "\"Aprilia\" \"Tuono V4 Factory\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rs-660",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-660",
+        "queries": [
+          "\"Aprilia RS 660\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rsv4-1100-factory",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rsv4-1100-factory",
+        "queries": [
+          "\"Aprilia RSV4 1100 Factory\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回试车和规格，未核实新增称呼。"
+      }
     },
     {
       "id": "model:aprilia:tuareg-660",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuareg-660",
+        "queries": [
+          "\"Aprilia\" \"Tuareg 660\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:dorsoduro-900",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:dorsoduro-900",
+        "queries": [
+          "\"Aprilia\" \"Dorsoduro 900\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:shiver-900",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:shiver-900",
+        "queries": [
+          "\"Aprilia\" \"Shiver 900\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:sr-gt-125",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:sr-gt-125",
+        "queries": [
+          "\"Aprilia SR GT 125\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "urban adventure为品类描述，未当作专属昵称。"
+      }
     },
     {
       "id": "model:aprilia:rs-125",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-125",
+        "queries": [
+          "\"Aprilia RS 125 / RS 250 SP\" nickname 俗称 愛称",
+          "\"Aprilia\" \"RS 125\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:caponord-1200-rally",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:caponord-1200-rally",
+        "queries": [
+          "\"Aprilia Caponord 1200 Rally\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回试驾及规格，未核实新增俗称。"
+      }
     },
     {
       "id": "model:aprilia:rsv4-xtrenta",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rsv4-xtrenta",
+        "queries": [
+          "\"Aprilia RSV4 XTrenta\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:tuareg-660-rally",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuareg-660-rally",
+        "queries": [
+          "\"Aprilia Tuareg 660 Rally\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:aprilia:rs-457",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-457",
+        "queries": [
+          "\"Aprilia RS 457\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:tuono-660",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-660",
+        "queries": [
+          "\"Aprilia Tuono 660\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:aprilia:sx-125",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:sx-125",
+        "queries": [
+          "\"Aprilia\" \"SX 125\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:aprilia:rx-125",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rx-125",
+        "queries": [
+          "\"Aprilia RX 125\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回官方RX125资料，未找到可靠昵称。"
+      }
     },
     {
       "id": "model:aprilia:dorsoduro-750",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:dorsoduro-750",
+        "queries": [
+          "\"Aprilia Dorsoduro 750\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "ASBO/PITA为单一车主个人命名，排除通用车型别称。"
+      }
     },
     {
       "id": "model:aprilia:mana-850",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:mana-850",
+        "queries": [
+          "\"Aprilia Mana 850\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回官方名含义和变速系统描述，未核实昵称。"
+      }
     },
     {
       "id": "model:aprilia:dani",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:dani",
+        "queries": [
+          "\"Aprilia Dani 50\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:colibri",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:colibri",
+        "queries": [
+          "\"Aprilia\" \"Colibrì\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:scarabeo-50",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:scarabeo-50",
+        "queries": [
+          "\"Aprilia Scarabeo 50\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Scarabeo为既有正式名称，未核实额外昵称。"
+      }
     },
     {
       "id": "model:aprilia:tl320",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tl320",
+        "queries": [
+          "\"Aprilia TL 320\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:aprilia:mx-50",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:mx-50",
+        "queries": [
+          "\"Aprilia MX 50\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rx-50",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rx-50",
+        "queries": [
+          "\"Aprilia\" \"RX 50\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:af1-50",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:af1-50",
+        "queries": [
+          "\"Aprilia\" \"AF1 50\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:af1-125",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:af1-125",
+        "queries": [
+          "\"Aprilia AF1 125\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "未找到可靠新增昵称；Futura等为版本名。"
+      }
     },
     {
       "id": "model:aprilia:tuareg-600",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuareg-600",
+        "queries": [
+          "\"Aprilia\" \"Tuareg 600\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:aprilia:amico",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:amico",
+        "queries": [
+          "\"Aprilia Amico\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:pegaso-600",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:pegaso-600",
+        "queries": [
+          "\"Aprilia Pegaso 600\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "未找到可靠新增车型昵称。"
+      }
     },
     {
       "id": "model:aprilia:rs-50",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-50",
+        "queries": [
+          "\"Aprilia\" \"RS 50\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:rs-125-2t",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-125-2t",
+        "queries": [
+          "\"Aprilia RS125 two stroke\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "改装车La Mama是单车命名，排除。"
+      }
     },
     {
       "id": "model:aprilia:rs-250",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-250",
+        "queries": [
+          "\"Aprilia\" \"RS 250\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:moto-6.5",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:moto-6.5",
+        "queries": [
+          "\"Aprilia\" \"Moto 6.5\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:pegaso-650",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:pegaso-650",
+        "queries": [
+          "\"Aprilia\" \"Pegaso 650\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:rsv-mille",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rsv-mille",
+        "queries": [
+          "\"Aprilia\" \"RSV Mille\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:sl1000-falco",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:sl1000-falco",
+        "queries": [
+          "\"Aprilia SL 1000 Falco\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rst1000-futura",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rst1000-futura",
+        "queries": [
+          "\"Aprilia RST1000 Futura\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "返回正式车型与资料，未核实新增俗称。"
+      }
     },
     {
       "id": "model:aprilia:etv1000-caponord",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:aprilia:etv1000-caponord",
+        "queries": [
+          "\"Aprilia ETV 1000 Caponord\" nickname 俗称 愛称"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "命中Caponord Mk1 Bat-ear昵称索引，尚待独立正文和版本核查。"
+      }
     },
     {
       "id": "model:aprilia:tuono-1000r",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-1000r",
+        "queries": [
+          "\"Aprilia\" \"Tuono 1000R\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；可读结果主要为车型名/厂商资料或评测，未核实独立民间昵称。"
+      }
     },
     {
       "id": "model:aprilia:rsv1000r",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "needs_source_review",
+      "individual_review": {
+        "id": "model:aprilia:rsv1000r",
+        "queries": [
+          "\"Aprilia RSV 1000R\" nickname 俗称 愛称"
+        ],
+        "outcome": "needs_source_review",
+        "checked_at": "2026-12-12",
+        "note": "命中RSVR/RSV2索引，需核实民间用法及与官方缩写的边界。"
+      }
     },
     {
       "id": "model:aprilia:sxv-450-550",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:sxv-450-550",
+        "queries": [
+          "\"Aprilia\" \"SXV 450\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rxv-450-550",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rxv-450-550",
+        "queries": [
+          "\"Aprilia RXV 450 / RXV 550\" nickname 俗称 愛称",
+          "\"Aprilia\" \"RXV 450\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行精确型号检索；本轮结果未确认可绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:tuono-457",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-457",
+        "queries": [
+          "\"Aprilia\" \"Tuono 457\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:aprilia:rs-457-gp-replica",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rs-457-gp-replica",
+        "queries": [
+          "\"Aprilia RS 457 GP Replica\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "GP Replica为正式版本名，Baby MotoGP Bike为单条宣传比喻，未收录。"
+      }
     },
     {
       "id": "model:aprilia:rsv4-factory-2026",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:rsv4-factory-2026",
+        "queries": [
+          "\"Aprilia\" \"RSV4 Factory (2026)\" motorcycle nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确型号昵称检索；本轮未核实可入库的非官方称呼。"
+      }
     },
     {
       "id": "model:aprilia:tuono-v4-factory-2026",
       "brand": "Aprilia",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:aprilia:tuono-v4-factory-2026",
+        "queries": [
+          "\"Aprilia Tuono V4 Factory 2026\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "单车型精确检索已执行，未核实新增可靠民间称呼；结果不代表不存在昵称。"
+      }
     },
     {
       "id": "model:benelli:trk-502",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:trk-502",
+        "queries": [
+          "\"Benelli\" \"TRK 502\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:trk-702",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:trk-702",
+        "queries": [
+          "\"Benelli\" \"TRK 702\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:leoncino-500",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:leoncino-500",
+        "queries": [
+          "\"Benelli\" \"Leoncino 500\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "幼狮是Leoncino的商品译名；未当作民间昵称。"
+      }
     },
     {
       "id": "model:benelli:leoncino-800",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:leoncino-800",
+        "queries": [
+          "\"Benelli\" \"Leoncino 800\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:imperiale-400",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:imperiale-400",
+        "queries": [
+          "\"Benelli\" \"Imperiale 400\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:tornado-302",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:tornado-302",
+        "queries": [
+          "\"Benelli Tornado 302\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:tnt-600",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:tnt-600",
+        "queries": [
+          "\"Benelli\" \"TNT 600\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:752s",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:752s",
+        "queries": [
+          "\"Benelli\" \"752S\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:175-gran-sport-monza",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:175-gran-sport-monza",
+        "queries": [
+          "\"Benelli\" \"175 Gran Sport Monza\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:250-bialbero-sport",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:250-bialbero-sport",
+        "queries": [
+          "\"Benelli\" \"250 Bialbero Sport\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:500-turismo",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:500-turismo",
+        "queries": [
+          "\"Benelli\" \"500 Turismo\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:250-4c-compressor",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:250-4c-compressor",
+        "queries": [
+          "\"Benelli 250 4C Compressor\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:letizia-125",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:letizia-125",
+        "queries": [
+          "\"Benelli Letizia 125\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:leoncino-125",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:leoncino-125",
+        "queries": [
+          "\"Benelli Leoncino 125\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:250-barracuda",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:250-barracuda",
+        "queries": [
+          "\"Benelli\" \"250 Barracuda\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:mojave-360",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:mojave-360",
+        "queries": [
+          "\"Benelli\" \"Mojave 360\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:250-sport-special",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:250-sport-special",
+        "queries": [
+          "\"Benelli 250 Sport Special\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:125-sport-special",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:125-sport-special",
+        "queries": [
+          "\"Benelli 125 Sport Special\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:tornado-650",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:tornado-650",
+        "queries": [
+          "\"Benelli\" \"Tornado 650\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:250-2c",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:250-2c",
+        "queries": [
+          "\"Benelli\" \"250 2C\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:500-quattro",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:500-quattro",
+        "queries": [
+          "\"Benelli 500 Quattro\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:750-sei",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:750-sei",
+        "queries": [
+          "\"Benelli 750 Sei\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Seikokiller为改装拖曳赛车单车命名，未当成750Sei通称。"
+      }
     },
     {
       "id": "model:benelli:125-2c",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:125-2c",
+        "queries": [
+          "\"Benelli\" \"125 2C\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:254",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:254",
+        "queries": [
+          "\"Benelli\" \"254\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:benelli:654",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:654",
+        "queries": [
+          "\"Benelli\" \"654\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:304",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:304",
+        "queries": [
+          "\"Benelli\" \"304\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:900-sei",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:900-sei",
+        "queries": [
+          "\"Benelli\" \"900 Sei\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:k2",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:k2",
+        "queries": [
+          "\"Benelli\" \"K2\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:velvet",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:velvet",
+        "queries": [
+          "\"Benelli Velvet\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:adiva",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:adiva",
+        "queries": [
+          "\"Benelli Adiva\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:benelli:tornado-tre-900",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:tornado-tre-900",
+        "queries": [
+          "\"Benelli\" \"Tornado Tre 900\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:benelli:tre-1130-k",
       "brand": "Benelli",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:benelli:tre-1130-k",
+        "queries": [
+          "\"Benelli Tre 1130 K\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:beta:rr-300",
       "brand": "Beta",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:beta:rr-300",
+        "queries": [
+          "\"Beta RR 300\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:beta:evo-300",
       "brand": "Beta",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:beta:evo-300",
+        "queries": [
+          "\"Beta\" \"EVO 300\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:beta:xtrainer-300",
       "brand": "Beta",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:beta:xtrainer-300",
+        "queries": [
+          "\"Beta\" \"Xtrainer 300\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:beta:alp-4.0",
       "brand": "Beta",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:beta:alp-4.0",
+        "queries": [
+          "\"Beta\" \"Alp 4.0\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "完成精确车型昵称查询；未确认可入库民间称呼。"
+      }
     },
     {
       "id": "model:bimota:tesi-h2",
       "brand": "Bimota",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bimota:tesi-h2",
+        "queries": [
+          "\"Bimota\" \"Tesi H2\" (nickname OR 俗称 OR 愛称)"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "Luisa指车架测试设备，未误录为Tesi H2昵称。"
+      }
     },
     {
       "id": "model:bimota:kb4",
       "brand": "Bimota",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bimota:kb4",
+        "queries": [
+          "\"Bimota KB4\" nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型精确检索，未核实新增可靠民间称呼。"
+      }
     },
     {
       "id": "model:bimota:db11",
       "brand": "Bimota",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bimota:db11",
+        "queries": [
+          "\"Bimota\" \"DB11\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:bimota:yb4",
       "brand": "Bimota",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:bimota:yb4",
+        "queries": [
+          "\"Bimota\" \"YB4\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:cagiva:mito-125",
@@ -4335,7 +6673,16 @@
     {
       "id": "model:cagiva:river-600",
       "brand": "Cagiva",
-      "status": "pending_individual_review"
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:cagiva:river-600",
+        "queries": [
+          "\"Cagiva\" \"River 600\" nickname 俗称 愛称"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已执行单车型检索；未确认可精确绑定的民间称呼。"
+      }
     },
     {
       "id": "model:ducati:monster-937",
@@ -8291,6 +10638,65 @@
       "id": "model:zero:dsr",
       "brand": "Zero",
       "status": "pending_individual_review"
+    },
+    {
+      "id": "model:suzuki:saluto-125",
+      "brand": "Suzuki",
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:suzuki:saluto-125",
+        "queries": [
+          "\"Suzuki\" \"Saluto 125\" 俗稱 綽號"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "官方车型和评测已核对，作者单次小女友比喻未当稳定通称入库。"
+      }
+    },
+    {
+      "id": "model:suzuki:sui-125",
+      "brand": "Suzuki",
+      "status": "sourced_alias",
+      "individual_review": {
+        "id": "model:suzuki:sui-125",
+        "queries": [
+          "\"Suzuki\" \"SUI 125\" 俗稱 綽號",
+          "SUI125 \"小鴨鴨\" -site:yahoo.com -site:facebook.com",
+          "\"SUI 125\" \"小鴨\" -site:yahoo.com"
+        ],
+        "outcome": "sourced_alias",
+        "checked_at": "2026-12-12",
+        "note": "汽车线上报道与专用配件厂商正文分别确认小鴨鴨和可達鴨用法，保留原文，不自动转简。"
+      }
+    },
+    {
+      "id": "model:suzuki:swish-125",
+      "brand": "Suzuki",
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:suzuki:swish-125",
+        "queries": [
+          "\"Suzuki\" \"Swish 125\" 愛称 nickname"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "已核对车型和官方资料，本次未确认独立民间昵称。"
+      }
+    },
+    {
+      "id": "model:suzuki:nex-125",
+      "brand": "Suzuki",
+      "status": "searched_no_confirmed_alias",
+      "individual_review": {
+        "id": "model:suzuki:nex-125",
+        "queries": [
+          "\"Suzuki\" \"NEX 125\" 俗稱 綽號",
+          "\"NEX125\" \"星艦\" 暱稱"
+        ],
+        "outcome": "searched_no_confirmed_alias",
+        "checked_at": "2026-12-12",
+        "note": "检索出现星舰、GSR及Address配件共用内容，不将其他车型名误当NEX昵称。"
+      }
     }
   ],
   "review_notes": [

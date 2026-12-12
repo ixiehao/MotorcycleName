@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "meta": {
     "schema_version": "1.0.0",
-    "database_version": "1.1.1",
-    "updated": "2026-10-16",
+    "database_version": "1.1.2",
+    "updated": "2026-12-12",
     "title": "多语言摩托车车名资料库 Multilingual Motorcycle Name Database",
     "repository": "https://github.com/ixiehao/MotorcycleName",
     "languages": [
@@ -18,7 +18,7 @@
       "glossary_categories": 10,
       "glossary_terms": 116,
       "brands": 90,
-      "models": 1592,
+      "models": 1596,
       "cross_market_aliases": 77
     },
     "sources": [
@@ -2883,7 +2883,19 @@
         "status": "discontinued",
         "years": "1948–1963",
         "note": "AJS最著名的348cc单顶置凸轮轴单缸赛车，绰号少年赛车手，曼岛TT与私人车队赛的传奇车型，1957年比尔·尼尔森改装7R赢得首届500cc越野世界锦标赛",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Boy Racer",
+            "language": "en",
+            "region": "GB",
+            "scope": "AJS 7R (1948–1963)",
+            "source_url": "https://www.carandclassic.com/car/C1796596",
+            "source_title": "1961 AJS 7R Black — Car & Classic / H&H auction description",
+            "evidence": "拍卖车型说明正文明确称1948–1963年350cc AJS 7R很快被昵称为Boy Racer。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:ajs:7r3",
@@ -3155,7 +3167,19 @@
         "status": "discontinued",
         "years": "1949–1968",
         "note": "646cc并列双缸摩托车，与Matchless G11/G12同平台，AJS战后期最大排量公路车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Coffee Shop Racer",
+            "language": "en",
+            "region": "GB",
+            "scope": "Model 31 CSR",
+            "source_url": "https://www.southwardcarmuseum.co.nz/motorbike/ajs-model-31-csr",
+            "source_title": "AJS Model 31 CSR — Southward Car Museum",
+            "evidence": "馆藏说明明确记载竞争对手把CSR版本戏称为Coffee Shop Racer。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:ajs:model-33",
@@ -4492,7 +4516,19 @@
         "status": "discontinued",
         "years": "1936–1937",
         "note": "500cc版中期扩缸至600cc的过渡版本，为1937年995cc的4G改款铺路",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Squariel",
+            "language": "en",
+            "region": "GB",
+            "scope": "Square Four 600 (4F)",
+            "source_url": "https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/",
+            "source_title": "Ariel 4F Square Four — National Motor Museum",
+            "evidence": "馆藏介绍将Square Four称为Squariel，并明确提到1932年加入的600cc车型。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:ariel:trials-ht5",
@@ -4807,7 +4843,19 @@
         "status": "discontinued",
         "years": "1985–1995",
         "note": "宝马唯一的直列三缸车型，740cc水冷，带平衡轴运转平顺，K系列中最均衡的车款",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Brick",
+            "language": "en",
+            "region": "US",
+            "scope": "K75; shared nickname of early inline-engine K-series including K100",
+            "source_url": "https://forums.bmwmoa.org/threads/help-me-buy-a-bike.96639/",
+            "source_title": "Help me buy a bike | BMW MOA",
+            "evidence": "论坛#9明确Brick为早期直列发动机K系昵称并举K75/K100；#12再次称K75及K100为brick bikes。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bmw-motorrad:m-1000-xr",
@@ -4853,7 +4901,19 @@
           "source_title": "BMW Motorrad – 100 years of success",
           "source_url": "https://www.bmwgroup.com/en/news/general/2023/100-years-bmw-motorrad.html",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "Bumblebee",
+            "language": "en",
+            "region": "AU",
+            "scope": "R 100 GS black/yellow livery",
+            "source_url": "https://www.bmw-motorrad.com.au/en/experience/news-gallery/40-years-gs.html",
+            "source_title": "40 Years GS — BMW Motorrad Australia",
+            "evidence": "官方回顾明言黑黄R100GS以Bumblebee这个昵称为人所知，40周年新车借用其配色。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bmw-motorrad:r-100-rs",
@@ -5333,7 +5393,19 @@
           "source_title": "BMW Motorrad – 100 years of success",
           "source_url": "https://www.bmwgroup.com/en/news/general/2023/100-years-bmw-motorrad.html",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "スラッシュ・ジーエス",
+            "language": "ja",
+            "region": "JP",
+            "scope": "R80G/S (1980–1987)",
+            "source_url": "https://www.virginbmw.com/models/r80gs-1980/",
+            "source_title": "R80G/S（1980-）— バージンBMW",
+            "evidence": "车型目录正文将1980年R80G/S的俗称写为スラッシュ・ジーエス。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bmw-motorrad:r-90-6",
@@ -5597,7 +5669,19 @@
           "source_title": "BMW Motorrad – 100 years of success",
           "source_url": "https://www.bmwgroup.com/en/news/general/2023/100-years-bmw-motorrad.html",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "Baby GS",
+            "language": "en",
+            "region": "JP",
+            "scope": "G 310 GS (2017 launch)",
+            "source_url": "https://www.mr-bike.jp/?p=135953",
+            "source_title": "BMW G 310 GS試乗 — WEB Mr.BIKE",
+            "evidence": "日本试驾正文将Baby GS明确称为G310GS的爱称，说明发布试驾时相关人士的实际用法。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bmw:g-310-r",
@@ -5842,7 +5926,18 @@
         "status": "current",
         "years": "2019–present",
         "note": "999cc四缸ShiftCam，210马力，WSBK赛车技术下放，超级跑车标杆",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "双R",
+            "language": "zh-CN",
+            "region": "CN",
+            "source_url": "https://www.autohome.com.cn/news/202308/1287650.html",
+            "source_title": "宝马新任机皇上市！S 1000 RR/M 1000 R — 汽车之家",
+            "evidence": "中文媒体正文在S1000RR章节直接使用新双R称呼，并与单R车型区别。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bsa:a10-golden-flash",
@@ -23332,74 +23427,6 @@
         "verified": "verified"
       },
       {
-        "id": "model:qingqi:ue125",
-        "brand": "Qingqi",
-        "names": {
-          "en": "UE125",
-          "zh-CN": "优驿UE125 踏板车",
-          "zh-TW": "優驛UE125 踏板車",
-          "ja": "UE125"
-        },
-        "segment": "class:disp:125cc",
-        "body_style": "body:scooter",
-        "powertrain": "pt:ice",
-        "status": "current",
-        "years": "2022–present",
-        "note": "济南轻骑铃木优驿UE125T，搭载铃木超级芯发动机，UU和UY之后的又一力作",
-        "verified": "verified"
-      },
-      {
-        "id": "model:qingqi:us125",
-        "brand": "Qingqi",
-        "names": {
-          "en": "US125",
-          "zh-CN": "US125 复古踏板",
-          "zh-TW": "US125 復古踏板",
-          "ja": "US125"
-        },
-        "segment": "class:disp:125cc",
-        "body_style": "body:scooter",
-        "powertrain": "pt:ice",
-        "status": "current",
-        "years": "2023–present",
-        "note": "济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力",
-        "verified": "verified"
-      },
-      {
-        "id": "model:qingqi:uu125",
-        "brand": "Qingqi",
-        "names": {
-          "en": "UU125",
-          "zh-CN": "优友UU125 踏板车",
-          "zh-TW": "優友UU125 踏板車",
-          "ja": "UU125"
-        },
-        "segment": "class:disp:125cc",
-        "body_style": "body:scooter",
-        "powertrain": "pt:ice",
-        "status": "current",
-        "years": "2017–present",
-        "note": "济南轻骑铃木优友UU125，铃木超级芯发动机，皮实省油，外卖骑手群体的口碑神车",
-        "verified": "verified"
-      },
-      {
-        "id": "model:qingqi:uy125",
-        "brand": "Qingqi",
-        "names": {
-          "en": "UY125",
-          "zh-CN": "UY125 踏板车",
-          "zh-TW": "UY125 踏板車",
-          "ja": "UY125"
-        },
-        "segment": "class:disp:125cc",
-        "body_style": "body:scooter",
-        "powertrain": "pt:ice",
-        "status": "current",
-        "years": "2018–present",
-        "note": "济南轻骑铃木UY125，搭载铃木超级芯发动机，国内万元级踏板销量冠军车型之一",
-        "verified": "verified"
-      },
-      {
         "id": "model:rieju:marathon-300",
         "brand": "Rieju",
         "names": {
@@ -24641,6 +24668,86 @@
         "status": "current",
         "years": "2010–present",
         "note": "新大洲本田Wave110弯梁车，本田经典弯梁平台，省油耐用，城乡通勤利器",
+        "verified": "verified"
+      },
+      {
+        "id": "model:qingqi:ue125",
+        "brand": "Suzuki",
+        "manufacturer": "济南轻骑铃木",
+        "market": "CN",
+        "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
+        "names": {
+          "en": "UE125",
+          "zh-CN": "优驿UE125 踏板车",
+          "zh-TW": "優驛UE125 踏板車",
+          "ja": "UE125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2022–present",
+        "note": "济南轻骑铃木优驿UE125T，搭载铃木超级芯发动机，UU和UY之后的又一力作",
+        "verified": "verified"
+      },
+      {
+        "id": "model:qingqi:us125",
+        "brand": "Suzuki",
+        "manufacturer": "济南轻骑铃木",
+        "market": "CN",
+        "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
+        "names": {
+          "en": "US125",
+          "zh-CN": "US125 复古踏板",
+          "zh-TW": "US125 復古踏板",
+          "ja": "US125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2024–present",
+        "note": "济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力",
+        "verified": "verified"
+      },
+      {
+        "id": "model:qingqi:uu125",
+        "brand": "Suzuki",
+        "manufacturer": "济南轻骑铃木",
+        "market": "CN",
+        "source_url": "https://www.mee.gov.cn/ywgz/dqhjbh/ydyhjgl/202411/W020241105564023695111.pdf",
+        "names": {
+          "en": "UU125",
+          "zh-CN": "优友UU125 踏板车",
+          "zh-TW": "優友UU125 踏板車",
+          "ja": "UU125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2017–present",
+        "note": "济南轻骑铃木优友UU125，铃木超级芯发动机，皮实省油，外卖骑手群体的口碑神车",
+        "verified": "verified"
+      },
+      {
+        "id": "model:qingqi:uy125",
+        "brand": "Suzuki",
+        "manufacturer": "济南轻骑铃木",
+        "market": "CN",
+        "source_url": "https://www.qssuzuki.com.cn/static/upfile/20220224/97134edd54e955ea8062619c3cd8b95b.pdf",
+        "names": {
+          "en": "UY125",
+          "zh-CN": "UY125 踏板车",
+          "zh-TW": "UY125 踏板車",
+          "ja": "UY125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2018–present",
+        "note": "济南轻骑铃木UY125，搭载铃木超级芯发动机，国内万元级踏板销量冠军车型之一",
         "verified": "verified"
       },
       {
@@ -26266,6 +26373,26 @@
         }
       },
       {
+        "id": "model:suzuki:nex-125",
+        "brand": "Suzuki",
+        "manufacturer": "台鈴工業",
+        "market": "TW",
+        "names": {
+          "en": "NEX 125 / New NEX 125",
+          "zh-CN": "NEX 125 / New NEX 125 踏板车",
+          "zh-TW": "NEX 125 / New NEX 125 速克達",
+          "ja": "NEX 125 / New NEX 125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2009–present",
+        "verified": "verified",
+        "note": "台湾铃木NEX 125，现行认证型号UT125XDA，124cc气冷单缸；NEX于2009年上市，2016年官方发布New NEX改款。",
+        "source_url": "https://www.suzukimotor.com.tw/product/nex-125_22/style_price.html"
+      },
+      {
         "id": "model:suzuki:power-free",
         "brand": "Suzuki",
         "names": {
@@ -26618,6 +26745,26 @@
         "verified": "verified"
       },
       {
+        "id": "model:suzuki:saluto-125",
+        "brand": "Suzuki",
+        "manufacturer": "台鈴工業",
+        "market": "TW",
+        "names": {
+          "en": "Saluto 125",
+          "zh-CN": "Saluto 125 复古踏板",
+          "zh-TW": "Saluto 125 復古速克達",
+          "ja": "Saluto 125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2020–present",
+        "verified": "verified",
+        "note": "台湾铃木Saluto 125，认证型号UC125DA，124cc气冷单缸CVT；2020年2月在台湾上市。",
+        "source_url": "https://www.suzukimotor.com.tw/product/Saluto-125/style_price.html"
+      },
+      {
         "id": "model:suzuki:sp370",
         "brand": "Suzuki",
         "names": {
@@ -26635,6 +26782,46 @@
         "verified": "verified"
       },
       {
+        "id": "model:suzuki:sui-125",
+        "brand": "Suzuki",
+        "manufacturer": "台鈴工業",
+        "market": "TW",
+        "names": {
+          "en": "SUI 125",
+          "zh-CN": "SUI 125 踏板车",
+          "zh-TW": "SUI 125 速克達",
+          "ja": "SUI 125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2023–present",
+        "verified": "verified",
+        "note": "台湾铃木SUI 125，认证型号UQ125DA，124cc气冷单缸CVT；2023年3月在台湾上市。",
+        "source_url": "https://www.suzukimotor.com.tw/product/sui_125/style_price.html",
+        "nicknames": [
+          {
+            "name": "小鴨鴨",
+            "language": "zh-TW",
+            "region": "TW",
+            "source_url": "https://www.auto-online.com.tw/news/40337",
+            "source_title": "SUZUKI SUI 125 與 Saluto 125 全新繽紛色系上市",
+            "evidence": "正文明确称车友将SUI125昵称为小鴨鴨，厂商随后推出蜜柚黄色呼应。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "可達鴨",
+            "language": "zh-TW",
+            "region": "TW",
+            "source_url": "https://www.crafitstore.com/collections/sui125-in-stock/products/suzuki-sui-125-ducktail-taillight-cover",
+            "source_title": "SUZUKI SUI 125 尾燈飾蓋小鴨尾組 — CRAFIT",
+            "evidence": "SUI125专用配件产品正文明确写有可達鴨暱稱的SUI。",
+            "checked_at": "2026-12-12"
+          }
+        ]
+      },
+      {
         "id": "model:suzuki:sv650",
         "brand": "Suzuki",
         "names": {
@@ -26650,6 +26837,26 @@
         "years": "1999–present",
         "note": "645cc 90度V缸，新手友好，改装潜力大，铃木MSF教官指定用车",
         "verified": "verified"
+      },
+      {
+        "id": "model:suzuki:swish-125",
+        "brand": "Suzuki",
+        "manufacturer": "台鈴工業",
+        "market": "TW",
+        "names": {
+          "en": "Swish 125",
+          "zh-CN": "Swish 125 踏板车",
+          "zh-TW": "Swish 125 速克達",
+          "ja": "スウィッシュ125"
+        },
+        "segment": "class:disp:125cc",
+        "body_style": "body:scooter",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2018–present",
+        "verified": "verified",
+        "note": "台湾铃木Swish 125，认证型号UG125DA，124cc气冷单缸CVT；2018年3月在台湾上市。",
+        "source_url": "https://www.suzukimotor.com.tw/product/swish-125/style_price.html"
       },
       {
         "id": "model:suzuki:t20-super-six",

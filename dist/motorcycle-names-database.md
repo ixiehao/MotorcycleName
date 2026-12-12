@@ -1,7 +1,7 @@
 # 多语言摩托车车名资料库(Multilingual Motorcycle Name Database)
 
-> 更新日期: 2026-10-16<br>
-> 数据库版本: v1.1.1<br>
+> 更新日期: 2026-12-12<br>
+> 数据库版本: v1.1.2<br>
 > 许可证: CC BY-SA 4.0
 
 ---
@@ -9,7 +9,7 @@
 ## 0. 覆盖概览
 
 - 品牌: **90**
-- 车型: **1592**
+- 车型: **1596**
 - 级别分类子类: **41**
 - 术语条目: **116**
 - 跨市场异名: **77**
@@ -1810,16 +1810,12 @@
 | model:qjmotor:zhui600 | SRK 600 Street (Zhui 600) | 追600 四缸街车 | 追600 四缸街車 | SRK 600 Street | class:disp:600cc | body:naked | pt:ice | current | 2019–present | QJMOTOR追系列四缸街车，600cc并列四缸，贝纳利TNT600同平台，国产四缸街车元老 |
 | model:qjmotor:zhui921 | SRK 921 (Zhui 921) | 追921 准公升级街车 | 追921 準公升級街車 | ツイ921 | class:disp:1000cc | body:naked | pt:ice | current | 2025–present | QJMOTOR 2025年9月中国摩博会上市的准公升级四缸街车，921cc并列四缸，最大功率95kW，配双向快排，追系列旗舰车型 |
 
-### 4.Qingqi (6款)
+### 4.Qingqi (2款)
 
 | ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
 |----|---------|----------|----------|--------|------|------|------|------|----------|------|
 | model:qingqi:gixxer-155 | Gixxer 155 | 极客飒Gixxer 155 街车 | 極客颯Gixxer 155 街車 | ジクサー155 | class:disp:250cc | body:naked | pt:ice | current | 2019–present | 济南轻骑铃木极客飒Gixxer 155，155cc单缸全球同步车型，提供NK街车与SF仿赛版本 |
 | model:qingqi:gs125 | GS125 | 铃木王GS125 跨骑 | 鈴木王GS125 跨騎 | GS125 | class:disp:125cc | body:naked | pt:ice | current | 1985–present | 济南轻骑铃木生产经典铃木王GS125，中国摩托车普及时代的神车，皮实耐用的一代经典 |
-| model:qingqi:ue125 | UE125 | 优驿UE125 踏板车 | 優驛UE125 踏板車 | UE125 | class:disp:125cc | body:scooter | pt:ice | current | 2022–present | 济南轻骑铃木优驿UE125T，搭载铃木超级芯发动机，UU和UY之后的又一力作 |
-| model:qingqi:us125 | US125 | US125 复古踏板 | US125 復古踏板 | US125 | class:disp:125cc | body:scooter | pt:ice | current | 2023–present | 济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力 |
-| model:qingqi:uu125 | UU125 | 优友UU125 踏板车 | 優友UU125 踏板車 | UU125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 济南轻骑铃木优友UU125，铃木超级芯发动机，皮实省油，外卖骑手群体的口碑神车 |
-| model:qingqi:uy125 | UY125 | UY125 踏板车 | UY125 踏板車 | UY125 | class:disp:125cc | body:scooter | pt:ice | current | 2018–present | 济南轻骑铃木UY125，搭载铃木超级芯发动机，国内万元级踏板销量冠军车型之一 |
 
 ### 4.Rieju (3款)
 
@@ -1920,10 +1916,14 @@
 | model:sundiro-honda:rx125 | RX125 | 裂行RX125 踏板车 | 裂行RX125 踏板車 | RX125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 新大洲本田裂行RX125，125cc运动风格踏板车，外观锐利动感，当红合资踏板之一 |
 | model:sundiro-honda:wave110 | Wave 110 | Wave110 弯梁车 | Wave110 彎梁車 | ウェーブ110 | class:disp:125cc | body:underbone | pt:ice | current | 2010–present | 新大洲本田Wave110弯梁车，本田经典弯梁平台，省油耐用，城乡通勤利器 |
 
-### 4.Suzuki (121款)
+### 4.Suzuki (129款)
 
 | ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
 |----|---------|----------|----------|--------|------|------|------|------|----------|------|
+| model:qingqi:ue125 | UE125 | 优驿UE125 踏板车 | 優驛UE125 踏板車 | UE125 | class:disp:125cc | body:scooter | pt:ice | current | 2022–present | 济南轻骑铃木优驿UE125T，搭载铃木超级芯发动机，UU和UY之后的又一力作 |
+| model:qingqi:us125 | US125 | US125 复古踏板 | US125 復古踏板 | US125 | class:disp:125cc | body:scooter | pt:ice | current | 2024–present | 济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力 |
+| model:qingqi:uu125 | UU125 | 优友UU125 踏板车 | 優友UU125 踏板車 | UU125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 济南轻骑铃木优友UU125，铃木超级芯发动机，皮实省油，外卖骑手群体的口碑神车 |
+| model:qingqi:uy125 | UY125 | UY125 踏板车 | UY125 踏板車 | UY125 | class:disp:125cc | body:scooter | pt:ice | current | 2018–present | 济南轻骑铃木UY125，搭载铃木超级芯发动机，国内万元级踏板销量冠军车型之一 |
 | model:suzuki:a100 | A100 | A100 二冲程通勤车 | A100 二衝程通勤車 | A100 | class:disp:125cc | body:naked | pt:ice | discontinued | 1970–1985 | 98cc风冷二冲程单缸通勤车，结构简单，轻便省油，七十年代亚洲市场畅销经典 |
 | model:suzuki:address | Address / Let's series | Address 踏板车 | Address 踏板車 | アドレス/レッツ | class:disp:125cc | body:scooter | pt:ice | current | 1992–present | 日系通勤踏板代表，50/110/125cc多排量，日本本土畅销省油 |
 | model:suzuki:avenis-125 | Avenis 125 | Avenis 125 踏板车 | Avenis 125 踏板車 | アベニス125 | class:disp:125cc | body:scooter | pt:ice | current | 2022–present | 124cc单缸运动风格通勤踏板，印度市场开发，油耗低配置全 |
@@ -1999,6 +1999,7 @@
 | model:suzuki:katana | Katana | Katana 刀 复古街车（复刻版） | Katana 刀 復古街車（復刻版） | カタナ | class:disp:1000cc | body:naked | pt:ice | current | 2019–present | 1980年代经典Katana复刻，GSX-S1000同平台四缸，复古外观现代内核 |
 | model:suzuki:ls650-savage | LS650 Savage | LS650 Savage 单缸巡航车 | LS650 Savage 單缸巡航車 | LS650 サベージ | class:disp:750cc | body:cruiser | pt:ice | discontinued | 1986–2004 | 652cc风冷单缸巡航车，S40 Boulevard，结构简单，皮带传动，入门巡航经典，超长生命周期 |
 | model:suzuki:m109r-boulevard | M109R Boulevard | M109R Boulevard 肌肉巡航车 | M109R Boulevard 肌肉巡航車 | M109R ブールバード | class:disp:1000cc | body:cruiser | pt:ice | current | 2006–present | 1783cc V型双缸肌肉巡航车，铃木最大排量巡航，粗犷美式风格，超强扭矩 |
+| model:suzuki:nex-125 | NEX 125 / New NEX 125 | NEX 125 / New NEX 125 踏板车 | NEX 125 / New NEX 125 速克達 | NEX 125 / New NEX 125 | class:disp:125cc | body:scooter | pt:ice | current | 2009–present | 台湾铃木NEX 125，现行认证型号UT125XDA，124cc气冷单缸；NEX于2009年上市，2016年官方发布New NEX改款。 |
 | model:suzuki:power-free | Power Free | Power Free 50cc二冲程助力摩托 | Power Free 50cc二衝程助力摩托 | パワーフリー | class:disp:50cc | body:underbone | pt:ice | discontinued | 1952–1954 | 1952年推出的铃木首款量产摩托车，50cc二冲程发动机装在自行车上，开创铃木摩托历史 |
 | model:suzuki:re5 | RE5 | RE5 转子发动机摩托（停产） | RE5 轉子發動機摩托（停產） | RE5 | class:disp:600cc | body:naked | pt:ice | discontinued | 1974–1976 | 497cc汪克尔转子发动机量产摩托，技术前卫但销量惨淡，现为收藏珍品 |
 | model:suzuki:rf600r | RF600R | RF600R 运动旅行跑车 | RF600R 運動旅行跑車 | RF600R | class:disp:600cc | body:sport-touring | pt:ice | discontinued | 1993–1997 | 599cc水冷四冲程四缸，RF系列中量级，全整流罩运动旅行设计，操控平衡口碑好 |
@@ -2019,8 +2020,11 @@
 | model:suzuki:rm80 | RM80 | RM80 二冲程青少年越野 | RM80 二衝程青少年越野 | RM80 | class:disp:125cc | body:motocross | pt:ice | discontinued | 1975–2008 | 79cc二冲程单缸青少年场地越野赛车，RM系列长青树，培养无数职业车手 |
 | model:suzuki:rm85 | RM85 | RM85 青少年场地越野 | RM85 青少年場地越野 | RM85 | class:disp:125cc | body:motocross | pt:ice | current | 2002–present | 84cc二冲程青少年场地越野赛车，Mini组进阶首选，至今仍在产 |
 | model:suzuki:rmx450z | RMX450Z | RMX450Z 耐力越野（停产） | RMX450Z 耐力越野（停產） | RMX450Z | class:disp:600cc | body:enduro | pt:ice | discontinued | 2010–2017 | 449cc四冲程耐力越野车，RM-Z450同款发动机越野化调校，电启动加持 |
+| model:suzuki:saluto-125 | Saluto 125 | Saluto 125 复古踏板 | Saluto 125 復古速克達 | Saluto 125 | class:disp:125cc | body:scooter | pt:ice | current | 2020–present | 台湾铃木Saluto 125，认证型号UC125DA，124cc气冷单缸CVT；2020年2月在台湾上市。 |
 | model:suzuki:sp370 | SP370 | SP370 单缸越野两用车 | SP370 單缸越野兩用車 | SP370 | class:disp:400cc | body:enduro | pt:ice | discontinued | 1978–1981 | 367cc风冷单缸越野两用车，DR系列前身，结构简单皮实耐造 |
+| model:suzuki:sui-125 | SUI 125 | SUI 125 踏板车 | SUI 125 速克達 | SUI 125 | class:disp:125cc | body:scooter | pt:ice | current | 2023–present | 台湾铃木SUI 125，认证型号UQ125DA，124cc气冷单缸CVT；2023年3月在台湾上市。 |
 | model:suzuki:sv650 | SV650 | SV650 V缸街车 | SV650 V缸街車 | SV650 | class:disp:600cc | body:naked | pt:ice | current | 1999–present | 645cc 90度V缸，新手友好，改装潜力大，铃木MSF教官指定用车 |
+| model:suzuki:swish-125 | Swish 125 | Swish 125 踏板车 | Swish 125 速克達 | スウィッシュ125 | class:disp:125cc | body:scooter | pt:ice | current | 2018–present | 台湾铃木Swish 125，认证型号UG125DA，124cc气冷单缸CVT；2018年3月在台湾上市。 |
 | model:suzuki:t20-super-six | T20 Super Six | T20 Super Six 二冲程跑车 | T20 Super Six 二衝程跑車 | T20 スーパーシックス | class:disp:250cc | body:sport | pt:ice | discontinued | 1965–1967 | 247cc风冷二冲程并列双缸，X6 Hustler的前身，六档变速器，六十年代铃木运动车代表作 |
 | model:suzuki:t250 | T250 | T250 二冲程双缸运动车 | T250 二衝程雙缸運動車 | T250 | class:disp:250cc | body:naked | pt:ice | discontinued | 1968–1970 | 247cc风冷二冲程并列双缸，T20 Super Six的后继车型，六十年代末铃木主力运动车 |
 | model:suzuki:t305 | T305 | T305 二冲程双缸运动车 | T305 二衝程雙缸運動車 | T305 | class:disp:400cc | body:naked | pt:ice | discontinued | 1969–1971 | 305cc风冷二冲程并列双缸，T250的加大排量版，T350的前身，短命但经典 |
@@ -2514,11 +2518,19 @@
 
 | 车型 ID | 民间俗称（原文、地区与范围） |
 | --- | --- |
+| model:ajs:7r-boy-racer | [Boy Racer](https://www.carandclassic.com/car/C1796596) (en, GB, AJS 7R (1948–1963)) |
+| model:ajs:model-31 | [Coffee Shop Racer](https://www.southwardcarmuseum.co.nz/motorbike/ajs-model-31-csr) (en, GB, Model 31 CSR) |
 | model:ariel:square-four | [Squariel](https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/) (en, GB, Square Four family) |
+| model:ariel:square-four-600 | [Squariel](https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/) (en, GB, Square Four 600 (4F)) |
 | model:bmw-motorrad:k-100 | [Flying Brick](https://ckb.kbikeparts.com/ckb/5.arts.web/BMWON.K.Bikes.25.Years.pdf) (en, US, K 100 longitudinal flat-four engine generation) |
+| model:bmw-motorrad:k-75 | [Brick](https://forums.bmwmoa.org/threads/help-me-buy-a-bike.96639/) (en, US, K75; shared nickname of early inline-engine K-series including K100) |
+| model:bmw-motorrad:r-100-gs | [Bumblebee](https://www.bmw-motorrad.com.au/en/experience/news-gallery/40-years-gs.html) (en, AU, R 100 GS black/yellow livery) |
 | model:bmw-motorrad:r-1200-gs | [油鸟](https://m.58moto.com/news/8198739) (zh-CN, CN, R 1200 GS air/oil-cooled generation (before 2013)) |
+| model:bmw-motorrad:r-80-g-s | [スラッシュ・ジーエス](https://www.virginbmw.com/models/r80gs-1980/) (ja, JP, R80G/S (1980–1987)) |
+| model:bmw:g-310-gs | [Baby GS](https://www.mr-bike.jp/?p=135953) (en, JP, G 310 GS (2017 launch)) |
 | model:bmw:r-1250-gs | [水鸟](https://m.58moto.com/news/10907826?share=1) (zh-CN, CN) |
 | model:bmw:r-1250-gs-adventure | [水鸟](https://m.58moto.com/news/8198739) (zh-CN, CN) |
+| model:bmw:s-1000-rr | [双R](https://www.autohome.com.cn/news/202308/1287650.html) (zh-CN, CN) |
 | model:bsa:gold-star-dbd34 | [Goldie](https://www.motorcycleclassics.com/classic-british-motorcycles/bsa-gold-star-zmmz11sozraw/) (en, US, Classic Gold Star DBD34) |
 | model:cfmoto:250sr | [漏油风](https://m.58moto.com/news/9152536) (zh-CN, CN, 早期250SR的历史绰号；非现款故障结论) |
 | model:haojue:gsx250r | [小小R](https://m.58moto.com/news/11360839) (zh-CN, CN, 豪爵铃木GSX250R，与Suzuki条目属于同一车型的重复品牌记录) |
@@ -2547,6 +2559,7 @@
 | model:suzuki:gsx400e | [ザリ](https://bike-news.jp/post/445071) (ja, JP, GSX400E early angular-body generation); [ゴキ](https://bike-news.jp/post/445071) (ja, JP, GSX400E KATANA later rounded-body generation) |
 | model:suzuki:gt380 | [サンパチ](https://www.autoby.jp/_ct/17487273) (ja, JP) |
 | model:suzuki:gt750 | [Water Buffalo](https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_003.php) (en, US); [Kettle](https://www.suzukigtclub.nl/wp-content/uploads/2017/11/GT750_specs.pdf) (en, GB) |
+| model:suzuki:sui-125 | [小鴨鴨](https://www.auto-online.com.tw/news/40337) (zh-TW, TW); [可達鴨](https://www.crafitstore.com/collections/sui125-in-stock/products/suzuki-sui-125-ducktail-taillight-cover) (zh-TW, TW) |
 | model:tvs:apache-rr-310 | [Desi Ducati](https://www.team-bhp.com/news/my-tvs-apache-rr310-ownership-running-costs-after-4-years) (en, IN, Apache RR310) |
 | model:triumph:speed-triple-1200-rs-2025 | [大青蛙](https://www.chooseauto.com.cn/news/503245.shtml) (zh-CN, CN, Speed Triple 1200 RS (2025)) |
 | model:triumph:street-triple-765-rs | [青蛙王子](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family); [小青蛙](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family) |

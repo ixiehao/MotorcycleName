@@ -16,7 +16,7 @@
   const copy = {
     en: {
       meta: "MotorcycleName | Four-language motorcycle model index",
-      desc: "Search 1,592 motorcycle model names across English, Simplified Chinese, Traditional Chinese, and Japanese.",
+      desc: "Search motorcycle model names across English, Simplified Chinese, Traditional Chinese, and Japanese.",
       eyebrow: "MOTORCYCLE NAME INDEX · FOUR LANGUAGES",
       title: "One motorcycle. Four names. One search.",
       intro: "Compare model names across English, Simplified Chinese, Traditional Chinese, and Japanese by model, brand, or record ID.",
@@ -72,7 +72,7 @@
     },
     "zh-CN": {
       meta: "摩托车名称资料库｜MotorcycleName 四语车型速查",
-      desc: "四语摩托车名称资料库，收录 1,592 款车型，支持英文、简体中文、繁体中文与日文检索。",
+      desc: "四语摩托车名称资料库，支持英文、简体中文、繁体中文与日文检索。",
       eyebrow: "全球摩托车名称索引 · 四种语言",
       title: "一台摩托车，四种语言名，一次查清。",
       intro: "按车型、品牌或数据编号检索，直接对照英文、简体中文、繁体中文与日文名称。",
@@ -128,7 +128,7 @@
     },
     "zh-TW": {
       meta: "摩托車名稱資料庫｜MotorcycleName 四語車型速查",
-      desc: "四語摩托車名稱資料庫，收錄 1,592 款車型，支援英文、簡體中文、繁體中文與日文搜尋。",
+      desc: "四語摩托車名稱資料庫，支援英文、簡體中文、繁體中文與日文搜尋。",
       eyebrow: "全球摩托車名稱索引 · 四種語言",
       title: "一輛摩托車，四種語言名，一次查清。",
       intro: "依車型、品牌或資料編號搜尋，直接對照英文、簡體中文、繁體中文與日文名稱。",
@@ -184,7 +184,7 @@
     },
     ja: {
       meta: "MotorcycleName｜4言語対応のバイク名データベース",
-      desc: "英語・簡体字中国語・繁体字中国語・日本語で1,592車種を検索できる多言語バイク名データベース。",
+      desc: "英語・簡体字中国語・繁体字中国語・日本語で車種を検索できる多言語バイク名データベース。",
       eyebrow: "MOTORCYCLE NAME INDEX · 4 LANGUAGES",
       title: "バイクの名前を、4言語でまとめて検索。",
       intro: "車種名、ブランド名、またはデータ ID から、英語・簡体字中国語・繁体字中国語・日本語の名称を照合できます。",
@@ -311,7 +311,7 @@
     "#license-link": t.license,
     "#previous": t.previous,
     "#next": t.next,
-    "#table-caption": t.tableCaption("1,592")
+    "#table-caption": t.tableCaption("…")
   };
   Object.entries(labels).forEach(([selector, value]) => setText(selector, value));
   document.querySelector("#query").placeholder = t.placeholder;

@@ -10,6 +10,9 @@ on:
       - 'scripts/build_pages_languages.py'
       - 'scripts/build.py'
       - 'scripts/test_nicknames.py'
+      - 'scripts/import_nickname_reviews.py'
+      - 'scripts/test_nickname_reviews.py'
+      - 'scripts/test_model_inventory.py'
       - 'data/model_nicknames.json'
       - '.github/workflows/deploy-pages.yml'
   pull_request:
@@ -39,6 +42,8 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/test_nicknames.py
+          python3 scripts/test_nickname_reviews.py
+          python3 scripts/test_model_inventory.py
           mkdir -p _site/data
           cp -R website/. _site/
           cp dist/motorcycle-names-database.json _site/data/motorcycle-names-database.json
