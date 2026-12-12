@@ -8,6 +8,9 @@ on:
       - 'dist/motorcycle-names-database.json'
       - 'scripts/build_pages_preview.py'
       - 'scripts/build_pages_languages.py'
+      - 'scripts/build.py'
+      - 'scripts/test_nicknames.py'
+      - 'data/model_nicknames.json'
       - '.github/workflows/deploy-pages.yml'
   pull_request:
     paths:
@@ -35,6 +38,7 @@ jobs:
       - name: Validate data and generate site preview
         run: |
           python3 scripts/validate.py
+          python3 scripts/test_nicknames.py
           mkdir -p _site/data
           cp -R website/. _site/
           cp dist/motorcycle-names-database.json _site/data/motorcycle-names-database.json

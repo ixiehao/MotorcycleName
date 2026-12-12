@@ -391,8 +391,6 @@ tbody tr:not(.loading-row):not(.empty-row):hover { background: #fbf8f5; }
 .year { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .missing-value { color: #929b95; font-size: 12px; font-style: italic; }
 .nickname-list { margin-top: 6px; color: var(--muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
-.nickname-list a { color: var(--accent-deep); text-decoration: underline dotted; text-underline-offset: 2px; }
-.nickname-source { font-size: 11px; }
 .name-origin { display: inline-block; margin-left: 5px; color: var(--quiet); vertical-align: baseline; }
 .name-origin > summary { display: inline; color: #818c87; cursor: pointer; font-size: 10px; line-height: 1.3; list-style: none; text-decoration: underline dotted; text-decoration-color: #ccd3cc; text-underline-offset: 2px; }
 .name-origin > summary::-webkit-details-marker { display: none; }

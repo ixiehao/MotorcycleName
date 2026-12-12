@@ -81,11 +81,12 @@ def apply_name_origins(models):
     return models
 
 
-def apply_nicknames(models):
+def apply_nicknames(models, entries=None):
     """Attach independently sourced, informal names by exact model ID."""
     from urllib.parse import urlparse
 
-    entries = load_json(os.path.join(DATA_DIR, "model_nicknames.json"))["models"]
+    if entries is None:
+        entries = load_json(os.path.join(DATA_DIR, "model_nicknames.json"))["models"]
     by_id = {model["id"]: model for model in models}
     seen = set()
     for entry in entries:
@@ -100,7 +101,8 @@ def apply_nicknames(models):
         for alias in aliases:
             name = alias.get("name")
             parsed = urlparse(alias.get("source_url", ""))
-            if not isinstance(name, str) or not name.strip() or name in names:
+            identity = (name, alias.get("language"), alias.get("region"), alias.get("scope"))
+            if not isinstance(name, str) or not name.strip() or identity in names:
                 raise ValueError(f"昵称缺失或重复: {mid}")
             if alias.get("language") not in LANGS or not re.fullmatch(r"[A-Z]{2}", alias.get("region", "")):
                 raise ValueError(f"昵称语言或地区无效: {mid}")
@@ -108,7 +110,15 @@ def apply_nicknames(models):
                 raise ValueError(f"昵称来源必须是 HTTPS: {mid}")
             if "scope" in alias and (not isinstance(alias["scope"], str) or not alias["scope"].strip()):
                 raise ValueError(f"昵称适用范围无效: {mid}")
-            names.add(name)
+            for field in ("source_title", "evidence", "checked_at"):
+                if not isinstance(alias.get(field), str) or not alias[field].strip():
+                    raise ValueError(f"昵称缺少 {field}: {mid}")
+            from datetime import date
+            try:
+                date.fromisoformat(alias["checked_at"])
+            except ValueError as exc:
+                raise ValueError(f"昵称核验日期无效: {mid}") from exc
+            names.add(identity)
         by_id[mid]["nicknames"] = aliases
     return models
 
@@ -281,12 +291,12 @@ def render_markdown(merged):
     lines.append("")
     lines.append("昵称为特定地区的非正式用法；括号内为适用范围，来源链接用于核验。")
     lines.append("")
-    lines.append("| 车型 ID | 民间俗称（中国大陆） |")
+    lines.append("| 车型 ID | 民间俗称（原文、地区与范围） |")
     lines.append("| --- | --- |")
     for model in models:
         if model.get("nicknames"):
             aliases = "; ".join(
-                f"[{a['name']}]({a['source_url']})" + (f" ({a['scope']})" if a.get("scope") else "")
+                f"[{a['name']}]({a['source_url']}) ({a['language']}, {a['region']}" + (f", {a['scope']}" if a.get("scope") else "") + ")"
                 for a in model["nicknames"]
             )
             lines.append(f"| {model['id']} | {aliases} |")

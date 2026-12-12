@@ -18,12 +18,17 @@
 
 民间昵称单独维护在 `data/model_nicknames.json`，与官方名称及官方车名由来分开；每项记录原文、语言、地区、可核验来源，适用单一版本时填写 `scope`。昵称可能随地区和年代变化，不推断跨语种译名。构建时按车型 ID 加入 `nicknames`；同一个昵称可能指向多个车型，检索应展示所有匹配结果。
 
+每个昵称还须提供 `source_title`、简短转述的 `evidence` 及 ISO 日期 `checked_at`，用于复核称呼与具体车型的对应。车系合并条目须限定代际或版本；官方商品名、品牌通称与没有明确车型对应的梗不作为民间昵称入库。审计清单记录逐车待查状态；品牌批量检索不等于逐车查阅，无搜索结果不等于不存在昵称。
+
+官网在昵称原文对应的语言列内仅显示“民间俗称：称呼”，不显示地区、范围括号或来源链接；详细出处与版本限定保留在数据文件中。
+
 ## 验证与构建
 
 从仓库根目录运行：
 
 ```sh
 python3 scripts/validate.py
+python3 scripts/test_nicknames.py
 python3 scripts/build.py
 git diff -- dist
 git diff --check

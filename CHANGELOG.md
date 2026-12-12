@@ -4,6 +4,12 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+补充可追溯的地区民间昵称，记录来源、核验日期和适用代际；官网按昵称原文语言分栏显示并支持搜索。全量车型审计区分已核实昵称与仍待逐车检索的条目。
+
+Added sourced regional nicknames with review dates and generation scopes, searchable and displayed in their original-language columns. The audit distinguishes supported nicknames from models awaiting individual research.
+
 ## [1.1.1] — 2026-10-16
 
 补充 2025、2026 中国摩博会已确认的新车：Honda CB500 SUPER FOUR、CBR500R FOUR，奔达吉普赛系列，以及张雪机车 600V 和 820RR-RC；同时修订张雪机车本届已发布车型的信息。P51 Concept 因公开规格尚不完整，列入待核验清单。新增/更新车型现可带 `source_url`，校验脚本会检查其为有效 HTTP(S) 地址。

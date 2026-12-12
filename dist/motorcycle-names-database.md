@@ -2512,15 +2512,47 @@
 
 昵称为特定地区的非正式用法；括号内为适用范围，来源链接用于核验。
 
-| 车型 ID | 民间俗称（中国大陆） |
+| 车型 ID | 民间俗称（原文、地区与范围） |
 | --- | --- |
-| model:honda:cb1300sf | [十三姨](https://m.58moto.com/news/8410182) (CB1300) |
-| model:kawasaki:ninja-250-400 | [忍4](https://m.58moto.com/news/9152536) (Ninja 400) |
-| model:suzuki:gsx-r1000-r | [大R](https://m.58moto.com/news/11544347) |
-| model:suzuki:gsx-r600 | [小R](https://m.58moto.com/news/11544347) |
-| model:suzuki:gsx-r750 | [中R](https://m.58moto.com/news/11544347) |
-| model:suzuki:gsx250r | [小小R](https://m.58moto.com/news/12168630) |
-| model:yamaha:fzr250 | [小板骨](https://m.58moto.com/news/9476568) (FZR250 2KR); [大板骨](https://m.58moto.com/news/9476568) (FZR250R 3LN) |
-| model:yamaha:yzf-r1-r1m | [阿姨](https://m.58moto.com/news/8410182) (YZF-R1) |
+| model:ariel:square-four | [Squariel](https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/) (en, GB, Square Four family) |
+| model:bmw-motorrad:k-100 | [Flying Brick](https://ckb.kbikeparts.com/ckb/5.arts.web/BMWON.K.Bikes.25.Years.pdf) (en, US, K 100 longitudinal flat-four engine generation) |
+| model:bmw-motorrad:r-1200-gs | [油鸟](https://m.58moto.com/news/8198739) (zh-CN, CN, R 1200 GS air/oil-cooled generation (before 2013)) |
+| model:bmw:r-1250-gs | [水鸟](https://m.58moto.com/news/10907826?share=1) (zh-CN, CN) |
+| model:bmw:r-1250-gs-adventure | [水鸟](https://m.58moto.com/news/8198739) (zh-CN, CN) |
+| model:bsa:gold-star-dbd34 | [Goldie](https://www.motorcycleclassics.com/classic-british-motorcycles/bsa-gold-star-zmmz11sozraw/) (en, US, Classic Gold Star DBD34) |
+| model:cfmoto:250sr | [漏油风](https://m.58moto.com/news/9152536) (zh-CN, CN, 早期250SR的历史绰号；非现款故障结论) |
+| model:haojue:gsx250r | [小小R](https://m.58moto.com/news/11360839) (zh-CN, CN, 豪爵铃木GSX250R，与Suzuki条目属于同一车型的重复品牌记录) |
+| model:honda:cb1300sf | [十三姨](https://m.58moto.com/news/8410182) (zh-CN, CN, CB1300) |
+| model:honda:cb400f | [ヨンフォア](https://www.bikebros.co.jp/catalog/1/7_14/2386/) (ja, JP, CB400FOUR (1974 air-cooled original)) |
+| model:honda:cbr400rr | [Baby Blade](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR400RR (1992-era)) |
+| model:honda:cbr600f | [Jelly mould](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR600F first generation (1987–1990)) |
+| model:honda:cx500 | [Plastic Maggot](https://www.pistonheads.com/gassing/topic.asp?f=74&h=0&i=0&t=637323) (en, GB) |
+| model:ktm:1290-super-adventure-r | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
+| model:ktm:1290-super-adventure-s | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
+| model:kawasaki:h2-750 | [Widow Maker](https://www.bennetts.co.uk/bikesocial/news-and-views/news/archive/history-of-kawasaki-h2) (en, GB, H2 750 Mach IV (1972–1975)) |
+| model:kawasaki:ninja-250-400 | [忍4](https://m.58moto.com/news/9152536) (zh-CN, CN, Ninja 400) |
+| model:kawasaki:ninja-zx-14r | [六眼魔神](https://www.sohu.com/a/335190172_221890) (zh-CN, CN) |
+| model:kawasaki:z1000-2003 | [大蟒蛇](https://m.58moto.com/news/10845309) (zh-CN, CN, Z1000 (2014-generation styling)) |
+| model:kawasaki:zx-10r-zx-10rr | [大牛](https://www.2smoto.cn/huifu/830.html) (zh-CN, CN, ZX-10R) |
+| model:kawasaki:zx-6r-636 | [小牛](https://m.58moto.com/news/10747163) (zh-CN, CN, ZX-6R (636cc)) |
+| model:norton:commando-750 | [Yellow Peril](https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/) (en, GB, Commando 750 Production Racer only (1970–1972)) |
+| model:royal-enfield:continental-gt-535 | [Conti GT](https://www.rushlane.com/royal-enfield-continental-gt-abs-launch-12179449.html) (en, IN, Continental GT 535) |
+| model:royal-enfield:continental-gt-650 | [Conti GT](https://www.autocarindia.com/bike-reviews-amp/royal-enfield-continental-gt-650-bs6-it-only-gets-better-423962) (en, IN, Continental GT 650) |
+| model:royal-enfield:himalayan-450 | [Himmy](https://www.irishnews.com/life/long-term-report-can-the-royal-enfield-himalayan-450-live-up-to-its-name-P3JIKZMBTRPH3KZRXQDEENS6XI/) (en, GB, Himalayan 450) |
+| model:royal-enfield:himalayan-old | [Himmy](https://www.irishnews.com/life/long-term-report-can-the-royal-enfield-himalayan-450-live-up-to-its-name-P3JIKZMBTRPH3KZRXQDEENS6XI/) (en, GB, Himalayan 411) |
+| model:suzuki:gsx-r1000-r | [大R](https://m.58moto.com/news/11544347) (zh-CN, CN) |
+| model:suzuki:gsx-r600 | [小R](https://m.58moto.com/news/11544347) (zh-CN, CN) |
+| model:suzuki:gsx-r750 | [中R](https://m.58moto.com/news/11544347) (zh-CN, CN); [Slabby](https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/30-anniversary-suzuki-gsxr750) (en, GB, GSX-R750F/G/H (1985–1987)) |
+| model:suzuki:gsx250r | [小小R](https://m.58moto.com/news/12168630) (zh-CN, CN) |
+| model:suzuki:gsx400e | [ザリ](https://bike-news.jp/post/445071) (ja, JP, GSX400E early angular-body generation); [ゴキ](https://bike-news.jp/post/445071) (ja, JP, GSX400E KATANA later rounded-body generation) |
+| model:suzuki:gt380 | [サンパチ](https://www.autoby.jp/_ct/17487273) (ja, JP) |
+| model:suzuki:gt750 | [Water Buffalo](https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_003.php) (en, US); [Kettle](https://www.suzukigtclub.nl/wp-content/uploads/2017/11/GT750_specs.pdf) (en, GB) |
+| model:tvs:apache-rr-310 | [Desi Ducati](https://www.team-bhp.com/news/my-tvs-apache-rr310-ownership-running-costs-after-4-years) (en, IN, Apache RR310) |
+| model:triumph:speed-triple-1200-rs-2025 | [大青蛙](https://www.chooseauto.com.cn/news/503245.shtml) (zh-CN, CN, Speed Triple 1200 RS (2025)) |
+| model:triumph:street-triple-765-rs | [青蛙王子](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family); [小青蛙](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family) |
+| model:yamaha:fzr250 | [小板骨](https://m.58moto.com/news/9476568) (zh-CN, CN, FZR250 2KR); [大板骨](https://m.58moto.com/news/9476568) (zh-CN, CN, FZR250R 3LN) |
+| model:yamaha:rd350lc | [Elsie](https://www.rd350lc.net/introduction.htm) (en, GB, RD350LC (1980–1982, 4L0)) |
+| model:yamaha:ya-1 | [赤トンボ](https://global.yamaha-motor.com/jp/showroom/cp/collection/ya-1/) (ja, JP) |
+| model:yamaha:yzf-r1-r1m | [阿姨](https://m.58moto.com/news/8410182) (zh-CN, CN, YZF-R1) |
 
 *本文件由 scripts/build.py 生成,请勿手动编辑。修改请在 data/ 目录下进行。*

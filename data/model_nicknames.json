@@ -1,12 +1,642 @@
 {
   "models": [
-    {"id":"model:suzuki:gsx250r","aliases":[{"name":"小小R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/12168630"}]},
-    {"id":"model:suzuki:gsx-r600","aliases":[{"name":"小R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
-    {"id":"model:suzuki:gsx-r750","aliases":[{"name":"中R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
-    {"id":"model:suzuki:gsx-r1000-r","aliases":[{"name":"大R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
-    {"id":"model:kawasaki:ninja-250-400","aliases":[{"name":"忍4","language":"zh-CN","region":"CN","scope":"Ninja 400","source_url":"https://m.58moto.com/news/9152536"}]},
-    {"id":"model:yamaha:fzr250","aliases":[{"name":"小板骨","language":"zh-CN","region":"CN","scope":"FZR250 2KR","source_url":"https://m.58moto.com/news/9476568"},{"name":"大板骨","language":"zh-CN","region":"CN","scope":"FZR250R 3LN","source_url":"https://m.58moto.com/news/9476568"}]},
-    {"id":"model:honda:cb1300sf","aliases":[{"name":"十三姨","language":"zh-CN","region":"CN","scope":"CB1300","source_url":"https://m.58moto.com/news/8410182"}]},
-    {"id":"model:yamaha:yzf-r1-r1m","aliases":[{"name":"阿姨","language":"zh-CN","region":"CN","scope":"YZF-R1","source_url":"https://m.58moto.com/news/8410182"}]}
+    {
+      "id": "model:ariel:square-four",
+      "aliases": [
+        {
+          "name": "Squariel",
+          "language": "en",
+          "region": "GB",
+          "scope": "Square Four family",
+          "source_url": "https://nationalmotormuseum.org.uk/collections/vehicles/ariel-4f-square-four/",
+          "source_title": "Ariel 4F Square Four — National Motor Museum",
+          "evidence": "英国国家汽车博物馆明确说明Square Four的亲昵称呼为Squariel，并介绍4F与后继4G车型。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw-motorrad:k-100",
+      "aliases": [
+        {
+          "name": "Flying Brick",
+          "language": "en",
+          "region": "US",
+          "scope": "K 100 longitudinal flat-four engine generation",
+          "source_url": "https://ckb.kbikeparts.com/ckb/5.arts.web/BMWON.K.Bikes.25.Years.pdf",
+          "source_title": "THE 25TH ANNIVERSARY OF THE K Bike 1983–2008 — BMW Owners News, July 2008",
+          "evidence": "车主协会文章介绍1983年裸车K100及其平置纵向发动机，明确说明Flying Brick外号来自发动机外观。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw-motorrad:r-1200-gs",
+      "aliases": [
+        {
+          "name": "油鸟",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "R 1200 GS air/oil-cooled generation (before 2013)",
+          "source_url": "https://m.58moto.com/news/8198739",
+          "source_title": "宝马“水鸟”进化史",
+          "evidence": "正文将2004至2009年的1200GS与GS-ADV称作二代油鸟，并区分2013年后的水冷代际。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw:r-1250-gs",
+      "aliases": [
+        {
+          "name": "水鸟",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/10907826?share=1",
+          "source_title": "宝马水鸟R1250GS：ADV领域的“全能偶像”是如何炼成的？",
+          "evidence": "正文开头明确写出R1250GS的俗称水鸟。仅取称呼对应证据，不采纳文章中的销量或性能评价。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bmw:r-1250-gs-adventure",
+      "aliases": [
+        {
+          "name": "水鸟",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/8198739",
+          "source_title": "宝马“水鸟”进化史",
+          "evidence": "正文开头把1250 GS ADV与水鸟明确对应；此称呼并非Adventure版专属。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:bsa:gold-star-dbd34",
+      "aliases": [
+        {
+          "name": "Goldie",
+          "language": "en",
+          "region": "US",
+          "scope": "Classic Gold Star DBD34",
+          "source_url": "https://www.motorcycleclassics.com/classic-british-motorcycles/bsa-gold-star-zmmz11sozraw/",
+          "source_title": "1962 BSA Gold Star DBD34 — Motorcycle Classics",
+          "evidence": "美国经典摩托杂志以DBD34为专题，反复使用Goldie作为Gold Star的熟称。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:cfmoto:250sr",
+      "aliases": [
+        {
+          "name": "漏油风",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "早期250SR的历史绰号；非现款故障结论",
+          "source_url": "https://m.58moto.com/news/9152536",
+          "source_title": "盘点7月购买意愿TOP前10名，钱江占了3席，春风/凯越各占俩！",
+          "evidence": "文章具体讨论春风250SR，并将漏油风标为初期绰号，接着说明之后持续改进；不可扩展为全部春风产品或当代品质判断。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:haojue:gsx250r",
+      "aliases": [
+        {
+          "name": "小小R",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "豪爵铃木GSX250R，与Suzuki条目属于同一车型的重复品牌记录",
+          "source_url": "https://m.58moto.com/news/11360839",
+          "source_title": "通勤好车当然选小小R喽",
+          "evidence": "GSX250R认证车主文章称豪爵铃木GSX250R人送外号小小R；仓库另有model:suzuki:gsx250r，需保留跨记录一致性。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cb1300sf",
+      "aliases": [
+        {
+          "name": "十三姨",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "CB1300",
+          "source_url": "https://m.58moto.com/news/8410182",
+          "source_title": "盘点16个有绰号/外号的神车，你知道几个？顺便说说来历",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将CB1300称为“十三姨”。"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cb400f",
+      "aliases": [
+        {
+          "name": "ヨンフォア",
+          "language": "ja",
+          "region": "JP",
+          "scope": "CB400FOUR (1974 air-cooled original)",
+          "source_url": "https://www.bikebros.co.jp/catalog/1/7_14/2386/",
+          "source_title": "ホンダ CB400FOUR 新登場 (1974年) の型式・スペック",
+          "evidence": "BikeBros 1974车款页面指出后世ヨンフォア狭义指这款原始CB400FOUR；排除1997同名车款。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cbr400rr",
+      "aliases": [
+        {
+          "name": "Baby Blade",
+          "language": "en",
+          "region": "GB",
+          "scope": "CBR400RR (1992-era)",
+          "source_url": "https://www.visordown.com/features/top-10-best-honda-cbr-models",
+          "source_title": "Top 10 Best Honda CBR Models",
+          "evidence": "Visordown 的1992 CBR400RR章节将其称为Baby Blade并说明英国灰色进口语境。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cbr600f",
+      "aliases": [
+        {
+          "name": "Jelly mould",
+          "language": "en",
+          "region": "GB",
+          "scope": "CBR600F first generation (1987–1990)",
+          "source_url": "https://www.visordown.com/features/top-10-best-honda-cbr-models",
+          "source_title": "Top 10 Best Honda CBR Models",
+          "evidence": "Visordown 在原始CBR600F与1991 F2的对比中使用jelly mould称呼；限定初代。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cx500",
+      "aliases": [
+        {
+          "name": "Plastic Maggot",
+          "language": "en",
+          "region": "GB",
+          "source_url": "https://www.pistonheads.com/gassing/topic.asp?f=74&h=0&i=0&t=637323",
+          "source_title": "Honda CX500 (otherwise known as the 'Plastic Maggot'...) — PistonHeads",
+          "evidence": "英国车友论坛帖标题直接将Honda CX500与Plastic Maggot对应，其他英国车友讨论亦交叉印证。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:h2-750",
+      "aliases": [
+        {
+          "name": "Widow Maker",
+          "language": "en",
+          "region": "GB",
+          "scope": "H2 750 Mach IV (1972–1975)",
+          "source_url": "https://www.bennetts.co.uk/bikesocial/news-and-views/news/archive/history-of-kawasaki-h2",
+          "source_title": "The original Kawasaki H2 aka The Widow Maker",
+          "evidence": "BikeSocial标题和正文均使用该昵称，并明确对象是1972–75年750cc二冲程H2，排除现代增压Ninja H2。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:ninja-250-400",
+      "aliases": [
+        {
+          "name": "忍4",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Ninja 400",
+          "source_url": "https://m.58moto.com/news/9152536",
+          "source_title": "盘点7月购买意愿TOP前10名",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将Ninja 400称为“忍4”。"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:ninja-zx-14r",
+      "aliases": [
+        {
+          "name": "六眼魔神",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://www.sohu.com/a/335190172_221890",
+          "source_title": "一代传奇告别，川崎六眼魔神ZX-14R将迎来退役，H2 SX系列接棒！",
+          "evidence": "文章明确说明国内因车头灯组布局数量而赠予ZX-14R/ZZR1400该昵称。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:z1000-2003",
+      "aliases": [
+        {
+          "name": "大蟒蛇",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Z1000 (2014-generation styling)",
+          "source_url": "https://m.58moto.com/news/10845309",
+          "source_title": "二轮考古学：川崎Z1000编年史合集精校版-下篇",
+          "evidence": "编年史明确将2014年造型更新的Z1000称为大蟒蛇；不泛指1970年代同名Z1000。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:zx-10r-zx-10rr",
+      "aliases": [
+        {
+          "name": "大牛",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "ZX-10R",
+          "source_url": "https://www.2smoto.cn/huifu/830.html",
+          "source_title": "川崎大牛小牛都是些什么车，川崎摩托车还有其他的别称吗？",
+          "evidence": "摩托车问答将大牛精准对应ZX-10R，同时区别ZX-6R小牛。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:zx-6r-636",
+      "aliases": [
+        {
+          "name": "小牛",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "ZX-6R (636cc)",
+          "source_url": "https://m.58moto.com/news/10747163",
+          "source_title": "为什么ZX-6R会被称之为小牛？",
+          "evidence": "摩托范文章标题和正文将636cc ZX-6R与小牛直接对应。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:ktm:1290-super-adventure-r",
+      "aliases": [
+        {
+          "name": "大野驴",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "1290 Super Adventure family (S/R)",
+          "source_url": "https://m.58moto.com/news/10904162?share=1",
+          "source_title": "2025年KTM国内市场车型规划：你关心的答案都在这里！1290卖一台少一台么？",
+          "evidence": "该证据对整个Super Adventure车系用大野驴，不将称呼扩展到Super Duke。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:ktm:1290-super-adventure-s",
+      "aliases": [
+        {
+          "name": "大野驴",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "1290 Super Adventure family (S/R)",
+          "source_url": "https://m.58moto.com/news/10904162?share=1",
+          "source_title": "2025年KTM国内市场车型规划：你关心的答案都在这里！1290卖一台少一台么？",
+          "evidence": "正文直接将大野驴与1290 Super Adventure车系对应，并另列Super Duke，故不泛化到所有1290车型。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:norton:commando-750",
+      "aliases": [
+        {
+          "name": "Yellow Peril",
+          "language": "en",
+          "region": "GB",
+          "scope": "Commando 750 Production Racer only (1970–1972)",
+          "source_url": "https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/",
+          "source_title": "Yellow Peril: Norton Commando Production Racer — Motorcycle Classics",
+          "evidence": "正文说明黄色车身的Production Racer获得此历史外号，不能泛用于普通Commando750。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:royal-enfield:continental-gt-535",
+      "aliases": [
+        {
+          "name": "Conti GT",
+          "language": "en",
+          "region": "IN",
+          "scope": "Continental GT 535",
+          "source_url": "https://www.rushlane.com/royal-enfield-continental-gt-abs-launch-12179449.html",
+          "source_title": "Royal Enfield Continental GT with dual channel ABS launched",
+          "evidence": "报道英国ABS版GT，正文用 Conti GT，末段明确为535cc单缸，不能误绑650。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:royal-enfield:continental-gt-650",
+      "aliases": [
+        {
+          "name": "Conti GT",
+          "language": "en",
+          "region": "IN",
+          "scope": "Continental GT 650",
+          "source_url": "https://www.autocarindia.com/bike-reviews-amp/royal-enfield-continental-gt-650-bs6-it-only-gets-better-423962",
+          "source_title": "Royal Enfield Continental GT 650 BS6: It only gets better",
+          "evidence": "GT650 BS6测试文章用 Conti GT 指代测试车型。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:royal-enfield:himalayan-450",
+      "aliases": [
+        {
+          "name": "Himmy",
+          "language": "en",
+          "region": "GB",
+          "scope": "Himalayan 450",
+          "source_url": "https://www.irishnews.com/life/long-term-report-can-the-royal-enfield-himalayan-450-live-up-to-its-name-P3JIKZMBTRPH3KZRXQDEENS6XI/",
+          "source_title": "Long-term report: Can the Royal Enfield Himalayan 450 live up to its name?",
+          "evidence": "450长期测试的副标题及正文使用 Himmy 简称，同时明确区分初代与新450。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:royal-enfield:himalayan-old",
+      "aliases": [
+        {
+          "name": "Himmy",
+          "language": "en",
+          "region": "GB",
+          "scope": "Himalayan 411",
+          "source_url": "https://www.irishnews.com/life/long-term-report-can-the-royal-enfield-himalayan-450-live-up-to-its-name-P3JIKZMBTRPH3KZRXQDEENS6XI/",
+          "source_title": "Long-term report: Can the Royal Enfield Himalayan 450 live up to its name?",
+          "evidence": "报道回顾2016年推出的初代 Himalayan，并称其为 original Himmy。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx-r1000-r",
+      "aliases": [
+        {
+          "name": "大R",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/11544347",
+          "source_title": "铃木发布2026款“大R”GSX-R：GSX-R三兄弟",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将gsx-r1000-r称为“大R”。"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx-r600",
+      "aliases": [
+        {
+          "name": "小R",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/11544347",
+          "source_title": "铃木发布2026款“大R”GSX-R：GSX-R三兄弟",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将gsx-r600称为“小R”。"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx-r750",
+      "aliases": [
+        {
+          "name": "中R",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/11544347",
+          "source_title": "铃木发布2026款“大R”GSX-R：GSX-R三兄弟",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将gsx-r750称为“中R”。"
+        },
+        {
+          "name": "Slabby",
+          "language": "en",
+          "region": "GB",
+          "scope": "GSX-R750F/G/H (1985–1987)",
+          "source_url": "https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/30-anniversary-suzuki-gsxr750",
+          "source_title": "30 Years of the Suzuki GSX-R750: Top 10 Models",
+          "evidence": "BikeSocial 在首代1985 GSX-R750F及其G/H后续段落明确使用 Slabby 昵称。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx250r",
+      "aliases": [
+        {
+          "name": "小小R",
+          "language": "zh-CN",
+          "region": "CN",
+          "source_url": "https://m.58moto.com/news/12168630",
+          "source_title": "平凡中的伟大：豪爵铃木GSX250R，一个时代的入门信仰",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将gsx250r称为“小小R”。"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx400e",
+      "aliases": [
+        {
+          "name": "ザリ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "GSX400E early angular-body generation",
+          "source_url": "https://bike-news.jp/post/445071",
+          "source_title": "昭和の個性派バイク【スズキ編】",
+          "evidence": "专业作者回顾明确将1980年前期GSX400E与ザリ联系，源于角形外观；同称也用于250E。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "ゴキ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "GSX400E KATANA later rounded-body generation",
+          "source_url": "https://bike-news.jp/post/445071",
+          "source_title": "昭和の個性派バイク【スズキ編】",
+          "evidence": "同文将圆润后期GSX400E KATANA的油箱及黑金配色与ゴキ昵称对应；不固定首次车型年。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gt380",
+      "aliases": [
+        {
+          "name": "サンパチ",
+          "language": "ja",
+          "region": "JP",
+          "source_url": "https://www.autoby.jp/_ct/17487273",
+          "source_title": "名車『GTサンパチ』登場！…GT380（1972年）",
+          "evidence": "webオートバイ明确介绍 GT380 的日语爱称サンパチ。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gt750",
+      "aliases": [
+        {
+          "name": "Water Buffalo",
+          "language": "en",
+          "region": "US",
+          "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_003.php",
+          "source_title": "Suzuki Digital Library — 1971 GT750",
+          "evidence": "铃木官方历史明确称美国车友将 GT750 昵称为 Water Buffalo。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "Kettle",
+          "language": "en",
+          "region": "GB",
+          "source_url": "https://www.suzukigtclub.nl/wp-content/uploads/2017/11/GT750_specs.pdf",
+          "source_title": "Suzuki GT Club — GT750 specifications",
+          "evidence": "GT750 俱乐部参数资料的 Bijnaam 一栏将 Kettle 标为 UK 用法。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:triumph:speed-triple-1200-rs-2025",
+      "aliases": [
+        {
+          "name": "大青蛙",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Speed Triple 1200 RS (2025)",
+          "source_url": "https://www.chooseauto.com.cn/news/503245.shtml",
+          "source_title": "【新车速递】凯旋发布2025 Speed Triple 1200 RS：性能与科技再攀新高（摩托车杂志）",
+          "evidence": "2025年车型报道开头明确称Speed Triple1200RS为大青蛙。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:triumph:street-triple-765-rs",
+      "aliases": [
+        {
+          "name": "青蛙王子",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Street Triple 765 family",
+          "source_url": "https://www.2smoto.cn/news/46508.html",
+          "source_title": "凯旋青蛙王子Street Triple765二手车选购参考（骑士网）",
+          "evidence": "骑士网作者自述拥有过765，正文开头把Street Triple765与青蛙王子直接对应。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "小青蛙",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Street Triple 765 family",
+          "source_url": "https://www.2smoto.cn/news/46508.html",
+          "source_title": "凯旋青蛙王子Street Triple765二手车选购参考（骑士网）",
+          "evidence": "同一文说明Speed Triple1200RS推出后，Street Triple765也称小青蛙。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:tvs:apache-rr-310",
+      "aliases": [
+        {
+          "name": "Desi Ducati",
+          "language": "en",
+          "region": "IN",
+          "scope": "Apache RR310",
+          "source_url": "https://www.team-bhp.com/news/my-tvs-apache-rr310-ownership-running-costs-after-4-years",
+          "source_title": "My TVS Apache RR310: Ownership & running costs after 4 years",
+          "evidence": "四年使用报告明确说RR310早期获得Desi Ducati这个nickname。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:fzr250",
+      "aliases": [
+        {
+          "name": "小板骨",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "FZR250 2KR",
+          "source_url": "https://m.58moto.com/news/9476568",
+          "source_title": "那抹远去的青涩——YAMAHA FZR250车系浅析",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将FZR250 2KR称为“小板骨”。"
+        },
+        {
+          "name": "大板骨",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "FZR250R 3LN",
+          "source_url": "https://m.58moto.com/news/9476568",
+          "source_title": "那抹远去的青涩——YAMAHA FZR250车系浅析",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将FZR250R 3LN称为“大板骨”。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:rd350lc",
+      "aliases": [
+        {
+          "name": "Elsie",
+          "language": "en",
+          "region": "GB",
+          "scope": "RD350LC (1980–1982, 4L0)",
+          "source_url": "https://www.rd350lc.net/introduction.htm",
+          "source_title": "RD350LC.net — Introduction",
+          "evidence": "RD/RZ350LC车友档案明确称Elsie为英国叫法，并将首款4L0作为1980–82年核心范围。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:ya-1",
+      "aliases": [
+        {
+          "name": "赤トンボ",
+          "language": "ja",
+          "region": "JP",
+          "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/ya-1/",
+          "source_title": "1955年 YA-1 — ヤマハ コミュニケーションプラザ",
+          "evidence": "雅马哈馆藏说明确认YA-1因栗茶色纤细车身而被称为赤トンボ。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:yzf-r1-r1m",
+      "aliases": [
+        {
+          "name": "阿姨",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "YZF-R1",
+          "source_url": "https://m.58moto.com/news/8410182",
+          "source_title": "盘点16个有绰号/外号的神车，你知道几个？顺便说说来历",
+          "checked_at": "2026-12-12",
+          "evidence": "来源将YZF-R1称为“阿姨”。"
+        }
+      ]
+    }
   ]
 }
