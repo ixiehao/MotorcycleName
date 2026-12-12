@@ -12051,7 +12051,16 @@
         "status": "discontinued",
         "years": "1998–2020",
         "note": "1284cc气冷四缸公升级街车，CB家族旗舰，日本本土大型二轮市场经典常青树",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "十三姨",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "CB1300",
+            "source_url": "https://m.58moto.com/news/8410182"
+          }
+        ]
       },
       {
         "id": "model:honda:cb200",
@@ -18078,7 +18087,16 @@
           "source_title": "Ninja(ニンジャ)の名前の由来は何ですか。",
           "source_url": "https://faq.kawasaki-motors.com/faq/show/5891",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "忍4",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "Ninja 400",
+            "source_url": "https://m.58moto.com/news/9152536"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:ninja-500",
@@ -25201,7 +25219,15 @@
         "status": "current",
         "years": "2017–present",
         "note": "铃木旗舰公升仿赛，R版配电子悬挂+双向快排，MotoGP技术下放",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "大R",
+            "language": "zh-CN",
+            "region": "CN",
+            "source_url": "https://m.58moto.com/news/11544347"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gsx-r1100",
@@ -25286,7 +25312,15 @@
         "status": "discontinued",
         "years": "1992–2022",
         "note": "GSX-R系列中量级，短轴距赛道取向，2022年停产未更新国四",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "小R",
+            "language": "zh-CN",
+            "region": "CN",
+            "source_url": "https://m.58moto.com/news/11544347"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gsx-r750",
@@ -25303,7 +25337,15 @@
         "status": "discontinued",
         "years": "1985–2022",
         "note": "750cc仿赛鼻祖，GSX-R系列开山之作，赛道传奇近40年",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "中R",
+            "language": "zh-CN",
+            "region": "CN",
+            "source_url": "https://m.58moto.com/news/11544347"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gsx-s1000",
@@ -25434,7 +25476,15 @@
         "status": "current",
         "years": "2016–present",
         "note": "250cc并列双缸入门仿赛，GSX-R家族外观，豪爵铃木国产",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "小小R",
+            "language": "zh-CN",
+            "region": "CN",
+            "source_url": "https://m.58moto.com/news/12168630"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gsx250s-katana",
@@ -29893,7 +29943,23 @@
         "status": "discontinued",
         "years": "1987–1990",
         "note": "249cc水冷四缸，250cc排量搭载四缸18,000rpm高转引擎，EXUP可变排气，日本本土250cc仿赛黄金时代代表作",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "小板骨",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "FZR250 2KR",
+            "source_url": "https://m.58moto.com/news/9476568"
+          },
+          {
+            "name": "大板骨",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "FZR250R 3LN",
+            "source_url": "https://m.58moto.com/news/9476568"
+          }
+        ]
       },
       {
         "id": "model:yamaha:fzr400",
@@ -31810,7 +31876,16 @@
         "status": "current",
         "years": "2015–present",
         "note": "公升级四缸旗舰仿赛，十字曲轴发动机，R1M配Ohlins+碳纤维MotoGP技术",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "阿姨",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "YZF-R1",
+            "source_url": "https://m.58moto.com/news/8410182"
+          }
+        ]
       },
       {
         "id": "model:yamaha:yzf-r125",

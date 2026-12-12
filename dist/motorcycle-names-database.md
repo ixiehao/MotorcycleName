@@ -2508,4 +2508,19 @@
 
 ---
 
+## 6. 民间俗称 (Informal Nicknames)
+
+昵称为特定地区的非正式用法；括号内为适用范围，来源链接用于核验。
+
+| 车型 ID | 民间俗称（中国大陆） |
+| --- | --- |
+| model:honda:cb1300sf | [十三姨](https://m.58moto.com/news/8410182) (CB1300) |
+| model:kawasaki:ninja-250-400 | [忍4](https://m.58moto.com/news/9152536) (Ninja 400) |
+| model:suzuki:gsx-r1000-r | [大R](https://m.58moto.com/news/11544347) |
+| model:suzuki:gsx-r600 | [小R](https://m.58moto.com/news/11544347) |
+| model:suzuki:gsx-r750 | [中R](https://m.58moto.com/news/11544347) |
+| model:suzuki:gsx250r | [小小R](https://m.58moto.com/news/12168630) |
+| model:yamaha:fzr250 | [小板骨](https://m.58moto.com/news/9476568) (FZR250 2KR); [大板骨](https://m.58moto.com/news/9476568) (FZR250R 3LN) |
+| model:yamaha:yzf-r1-r1m | [阿姨](https://m.58moto.com/news/8410182) (YZF-R1) |
+
 *本文件由 scripts/build.py 生成,请勿手动编辑。修改请在 data/ 目录下进行。*

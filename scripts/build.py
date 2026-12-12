@@ -81,6 +81,38 @@ def apply_name_origins(models):
     return models
 
 
+def apply_nicknames(models):
+    """Attach independently sourced, informal names by exact model ID."""
+    from urllib.parse import urlparse
+
+    entries = load_json(os.path.join(DATA_DIR, "model_nicknames.json"))["models"]
+    by_id = {model["id"]: model for model in models}
+    seen = set()
+    for entry in entries:
+        mid = entry["id"]
+        if mid not in by_id or mid in seen:
+            raise ValueError(f"昵称车型 ID 不存在或重复: {mid}")
+        seen.add(mid)
+        aliases = entry.get("aliases")
+        if not isinstance(aliases, list) or not aliases:
+            raise ValueError(f"昵称不能为空: {mid}")
+        names = set()
+        for alias in aliases:
+            name = alias.get("name")
+            parsed = urlparse(alias.get("source_url", ""))
+            if not isinstance(name, str) or not name.strip() or name in names:
+                raise ValueError(f"昵称缺失或重复: {mid}")
+            if alias.get("language") not in LANGS or not re.fullmatch(r"[A-Z]{2}", alias.get("region", "")):
+                raise ValueError(f"昵称语言或地区无效: {mid}")
+            if parsed.scheme != "https" or not parsed.hostname:
+                raise ValueError(f"昵称来源必须是 HTTPS: {mid}")
+            if "scope" in alias and (not isinstance(alias["scope"], str) or not alias["scope"].strip()):
+                raise ValueError(f"昵称适用范围无效: {mid}")
+            names.add(name)
+        by_id[mid]["nicknames"] = aliases
+    return models
+
+
 def coverage_counts(meta, n_models, n_brands, n_glossary, n_classes, n_cross):
     counts = dict(meta.get("coverage", {}))
     counts["brands"] = n_brands
@@ -245,6 +277,20 @@ def render_markdown(merged):
 
     lines.append("---")
     lines.append("")
+    lines.append("## 6. 民间俗称 (Informal Nicknames)")
+    lines.append("")
+    lines.append("昵称为特定地区的非正式用法；括号内为适用范围，来源链接用于核验。")
+    lines.append("")
+    lines.append("| 车型 ID | 民间俗称（中国大陆） |")
+    lines.append("| --- | --- |")
+    for model in models:
+        if model.get("nicknames"):
+            aliases = "; ".join(
+                f"[{a['name']}]({a['source_url']})" + (f" ({a['scope']})" if a.get("scope") else "")
+                for a in model["nicknames"]
+            )
+            lines.append(f"| {model['id']} | {aliases} |")
+    lines.append("")
     lines.append(f"*本文件由 scripts/build.py 生成,请勿手动编辑。修改请在 data/ 目录下进行。*")
     lines.append("")
     return "\n".join(lines)
@@ -261,7 +307,7 @@ def main():
     brands = load_json(os.path.join(DATA_DIR, "brands.json"))
     cross_market = load_json(os.path.join(MODELS_DIR, "cross_market.json"))
     pending = load_json(os.path.join(DATA_DIR, "pending_verification.json"))
-    models = apply_name_origins(collect_models())
+    models = apply_nicknames(apply_name_origins(collect_models()))
 
     # 统计分类条目数
     n_classes = 0

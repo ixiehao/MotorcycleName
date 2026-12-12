@@ -1,0 +1,12 @@
+{
+  "models": [
+    {"id":"model:suzuki:gsx250r","aliases":[{"name":"小小R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/12168630"}]},
+    {"id":"model:suzuki:gsx-r600","aliases":[{"name":"小R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
+    {"id":"model:suzuki:gsx-r750","aliases":[{"name":"中R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
+    {"id":"model:suzuki:gsx-r1000-r","aliases":[{"name":"大R","language":"zh-CN","region":"CN","source_url":"https://m.58moto.com/news/11544347"}]},
+    {"id":"model:kawasaki:ninja-250-400","aliases":[{"name":"忍4","language":"zh-CN","region":"CN","scope":"Ninja 400","source_url":"https://m.58moto.com/news/9152536"}]},
+    {"id":"model:yamaha:fzr250","aliases":[{"name":"小板骨","language":"zh-CN","region":"CN","scope":"FZR250 2KR","source_url":"https://m.58moto.com/news/9476568"},{"name":"大板骨","language":"zh-CN","region":"CN","scope":"FZR250R 3LN","source_url":"https://m.58moto.com/news/9476568"}]},
+    {"id":"model:honda:cb1300sf","aliases":[{"name":"十三姨","language":"zh-CN","region":"CN","scope":"CB1300","source_url":"https://m.58moto.com/news/8410182"}]},
+    {"id":"model:yamaha:yzf-r1-r1m","aliases":[{"name":"阿姨","language":"zh-CN","region":"CN","scope":"YZF-R1","source_url":"https://m.58moto.com/news/8410182"}]}
+  ]
+}

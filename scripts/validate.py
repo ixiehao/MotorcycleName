@@ -291,6 +291,13 @@ def main():
             ):
                 errors.append(f"车名释义 {mid} 的来源必须是该品牌许可的 HTTPS 官方域名")
 
+    # 民间昵称来源与车型引用独立于官方车名由来校验。
+    try:
+        from build import apply_nicknames
+        apply_nicknames(models)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        errors.append(f"民间昵称数据错误: {exc}")
+
     # --- 结果输出 ---
     print("=" * 60)
     print(f"校验结果: {len(errors)} 错误, {len(warnings)} 警告")

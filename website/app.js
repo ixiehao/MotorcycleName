@@ -73,6 +73,7 @@
       const searchable = [
         model.id, model.brand, model.note, model.years,
         model.segment, model.body_style, model.powertrain,
+        ...(model.nicknames || []).flatMap((alias) => [alias.name, alias.scope]),
         ...languages.map((key) => model.names?.[key])
       ].map(normalise).join(" ");
       return searchable.includes(term);
@@ -104,6 +105,18 @@
       ? model.name_origin.canonical_name_column : "en";
   }
 
+  function nicknamesMarkup(model) {
+    const entries = (model.nicknames || []).filter((item) => item.language === "zh-CN" && item.name && item.source_url);
+    if (!entries.length) return "";
+    const label = { en: "Informal names (mainland China)", "zh-CN": "民间俗称（中国大陆）", "zh-TW": "民間俗稱（中國大陸）", ja: "中国本土での通称" }[lang];
+    const source = { en: "Source", "zh-CN": "来源", "zh-TW": "來源", ja: "出典" }[lang];
+    return '<div class="nickname-list"><span>' + escapeHtml(label) + '：</span>' + entries.map((item) =>
+      '<a href="' + escapeHtml(item.source_url) + '" target="_blank" rel="noreferrer">' +
+      escapeHtml(item.name) + (item.scope ? ' (' + escapeHtml(item.scope) + ')' : '') +
+      '<span class="nickname-source"> ↗ ' + escapeHtml(source) + '</span></a>'
+    ).join(' · ') + '</div>';
+  }
+
   function updateSummary(found, start, end) {
     if (previewActive && found === 0) {
       summary.textContent = fullFailed ? copy.previewEmptyFailed : copy.previewEmptyLoading;
@@ -133,7 +146,7 @@
       '<span class="model-id">' + escapeHtml(model.id) + "</span>" +
       '<span class="status ' + state + '">' + escapeHtml(stateLabel) + "</span></td>" +
       '<td class="name-cell" data-label="' + escapeHtml(labels[0]) + '">' + displayName(model.names?.en) + (originColumn === "en" ? nameOriginMarkup(model) : "") + "</td>" +
-      '<td class="name-cell" data-label="' + escapeHtml(labels[1]) + '">' + displayName(model.names?.["zh-CN"]) + (originColumn === "zh-CN" ? nameOriginMarkup(model) : "") + "</td>" +
+      '<td class="name-cell" data-label="' + escapeHtml(labels[1]) + '">' + displayName(model.names?.["zh-CN"]) + (originColumn === "zh-CN" ? nameOriginMarkup(model) : "") + nicknamesMarkup(model) + "</td>" +
       '<td class="name-cell" data-label="' + escapeHtml(labels[2]) + '">' + displayName(model.names?.["zh-TW"]) + (originColumn === "zh-TW" ? nameOriginMarkup(model) : "") + "</td>" +
       '<td class="name-cell" data-label="' + escapeHtml(labels[3]) + '">' + displayName(model.names?.ja) + (originColumn === "ja" ? nameOriginMarkup(model) : "") + "</td>" +
       '<td class="year" data-label="' + escapeHtml(copy.years) + '">' + displayName(model.years) + "</td></tr>";
