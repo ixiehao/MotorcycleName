@@ -24,6 +24,8 @@
 
 逐车检索批次通过 `python3 scripts/import_nickname_reviews.py BATCH.json ...` 合入。每条须记录独立的精确型号检索词；结果分为 `sourced_alias`、`searched_no_confirmed_alias`、`needs_source_review`。后两者均不表示该车型没有昵称。导入会检查车型 ID、来源及重复记录，保留 `individual_review`；未处理条目维持 `pending_individual_review`。
 
+完整查询、逐批审查和 QA 日志保存在受控位置；默认审查账本为已忽略的 `.research/nickname-research-2026-12-12.json`，也可用 `--audit-path PATH` 指定受控文件。新检出会从车型源数据初始化本地账本；公开仓库保留正式昵称的出处和核验摘要，不发布逐轮过程记录。推送前检查暂存内容；官网产物只含 `website/` 与生成的两份数据 JSON。
+
 ## 验证与构建
 
 从仓库根目录运行：

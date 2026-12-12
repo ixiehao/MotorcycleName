@@ -79,9 +79,7 @@ a { color: inherit; }
   width: 40px;
   height: 40px;
   place-items: center;
-  border-radius: 13px;
-  color: #fff;
-  background: var(--night);
+  color: var(--accent-deep);
 }
 .tabler-icon {
   display: inline-block;

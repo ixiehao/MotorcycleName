@@ -2,7 +2,9 @@
 
 ## Tabler Icons Outline
 
-`tabler-icons.svg` and `favicon.svg` contain icon paths from [Tabler Icons Outline v3.49.0](https://github.com/tabler/tabler-icons/tree/v3.49.0), licensed under the MIT License. Sprite paths are reused unchanged; the favicon uses the same outline path with project colors.
+`tabler-icons.svg` and `favicon.svg` contain icon paths from [Tabler Icons Outline v3.57.0](https://github.com/tabler/tabler-icons/tree/v3.57.0), licensed under the MIT License. Sprite paths are reused unchanged; the favicon uses the same outline path with project colors.
+
+Only these upstream outline icons are bundled: `motorbike` (project identity), `brand-github` (source repository), `search` (model search), `database` (data overview), `chevron-down` (filter choices), and `file-info` (data documentation). Decorative SVGs are hidden from assistive technology; controls retain localized text or accessible names. Icon source: `icons/outline/` at the pinned release above.
 
 Copyright (c) 2020-2026 Paweł Kuna
 

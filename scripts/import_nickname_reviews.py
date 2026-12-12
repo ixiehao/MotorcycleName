@@ -9,11 +9,13 @@ from build import apply_nicknames
 OUTCOMES = {"sourced_alias", "searched_no_confirmed_alias", "needs_source_review"}
 
 
-def merge_batches(root, batches):
+def merge_batches(root, batches, audit_path=None):
     nickname_path = root / "data/model_nicknames.json"
-    audit_path = root / "docs/nickname-research-2026-12-12.json"
+    audit_path = Path(audit_path) if audit_path else Path(".research/nickname-research-2026-12-12.json")
+    if not audit_path.is_absolute():
+        audit_path = root / audit_path
     nicknames = json.loads(nickname_path.read_text())
-    audit = json.loads(audit_path.read_text())
+    audit = json.loads(audit_path.read_text()) if audit_path.exists() else {"models": []}
     inventory = {entry["id"]: entry for entry in audit["models"]}
     model_dir = root / "data/models"
     for path in sorted(model_dir.glob("*.json")):
@@ -27,6 +29,9 @@ def merge_batches(root, batches):
             else:
                 inventory[model["id"]]["brand"] = model["brand"]
     aliases = {entry["id"]: entry for entry in nicknames["models"]}
+    for mid in aliases:
+        if mid in inventory and "individual_review" not in inventory[mid]:
+            inventory[mid]["status"] = "sourced_alias"
     updates = 0
     for batch in batches:
         reviews = batch.get("reviews", [])
@@ -63,6 +68,7 @@ def merge_batches(root, batches):
         "models_with_sourced_aliases": len(aliases),
         "alias_count": sum(len(entry["aliases"]) for entry in aliases.values()),
     }
+    audit_path.parent.mkdir(parents=True, exist_ok=True)
     for path, data in ((nickname_path, nicknames), (audit_path, audit)):
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     print(f"Merged {updates} individual reviews; {len(aliases)} models with sourced aliases")
@@ -72,5 +78,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("batches", nargs="+", type=Path)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--audit-path", type=Path, help="Controlled local ledger path; defaults to ignored .research/")
     args = parser.parse_args()
-    merge_batches(args.root, [json.loads(path.read_text()) for path in args.batches])
+    merge_batches(args.root, [json.loads(path.read_text()) for path in args.batches], args.audit_path)

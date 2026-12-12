@@ -27,6 +27,12 @@
 - `scripts/build_pages_languages.py` 在发布目录生成 `en.html`、`zh-CN.html`、`zh-TW.html`、`ja.html`，从 `promotion.js` 读取标题与描述，写入各语言的静态分享元数据。分享时使用这些地址；旧 `?lang=` 链接在浏览器中跳转，静态托管无法为旧查询链接向不执行脚本的抓取器提供不同元数据。
 - 当前首页首屏与正文没有位图：品牌标识均为内联 SVG 或 `tabler-icons.svg` 精灵，故没有不必要的首屏图片请求。后续加入首屏主图时，必须声明 `width`、`height`，使用 `fetchpriority="high"`；首屏以下的 `<img>` 使用 `loading="lazy" decoding="async"`。
 
+## 界面图标
+
+官网固定使用 Tabler Icons Outline **v3.57.0** 的六个图标，仅打包实际用到的路径：`motorbike` 为项目标识，`brand-github` 链接源码，`search` 表示搜索，`database` 表示资料概览，`chevron-down` 展开筛选选项，`file-info` 链接数据说明。上游路径与 MIT 许可见 [`THIRD-PARTY-NOTICES.md`](../website/THIRD-PARTY-NOTICES.md)。更新版本时同步精灵、favicon、许可说明和资源版本参数。
+
+界面中的装饰 SVG 不进入辅助功能树；手机端纯图标的 GitHub 链接保留各语言辅助功能名称。图标按位置显示为14–24px，页眉项目标识使用透明背景。当前网站采用固定浅色主题；验收同时检查系统浅色和深色偏好下的呈现。
+
 ## 本地预览
 
 以下命令从仓库根目录运行。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：

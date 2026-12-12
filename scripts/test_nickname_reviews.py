@@ -12,9 +12,9 @@ class ReviewImportTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         (self.root / "data").mkdir()
-        (self.root / "docs").mkdir()
+        (self.root / ".research").mkdir()
         self.nicknames = self.root / "data/model_nicknames.json"
-        self.audit = self.root / "docs/nickname-research-2026-12-12.json"
+        self.audit = self.root / ".research/nickname-research-2026-12-12.json"
         self.nicknames.write_text('{"models": []}')
         self.audit.write_text(json.dumps({"models": [{"id": "model:test:one", "status": "pending_individual_review"}]}))
         self.batch = {"reviews": [{"id": "model:test:one", "queries": ["Test One motorcycle nickname"],
@@ -41,6 +41,15 @@ class ReviewImportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             merge_batches(self.root, [self.batch])
         self.assertEqual(json.loads(self.audit.read_text())["models"][0]["status"], "pending_individual_review")
+
+    def test_new_checkout_creates_local_ledger_from_inventory(self):
+        self.audit.unlink()
+        models = self.root / "data/models"
+        models.mkdir()
+        (models / "test.json").write_text(json.dumps({"models": [{"id": "model:test:one", "brand": "Test"}]}))
+        merge_batches(self.root, [self.batch])
+        self.assertEqual(json.loads(self.audit.read_text())["progress"]["individually_searched_models"], 1)
+        self.assertFalse((self.root / "docs").exists())
 
 
 if __name__ == "__main__":
