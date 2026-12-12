@@ -1810,13 +1810,6 @@
 | model:qjmotor:zhui600 | SRK 600 Street (Zhui 600) | 追600 四缸街车 | 追600 四缸街車 | SRK 600 Street | class:disp:600cc | body:naked | pt:ice | current | 2019–present | QJMOTOR追系列四缸街车，600cc并列四缸，贝纳利TNT600同平台，国产四缸街车元老 |
 | model:qjmotor:zhui921 | SRK 921 (Zhui 921) | 追921 准公升级街车 | 追921 準公升級街車 | ツイ921 | class:disp:1000cc | body:naked | pt:ice | current | 2025–present | QJMOTOR 2025年9月中国摩博会上市的准公升级四缸街车，921cc并列四缸，最大功率95kW，配双向快排，追系列旗舰车型 |
 
-### 4.Qingqi (2款)
-
-| ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
-|----|---------|----------|----------|--------|------|------|------|------|----------|------|
-| model:qingqi:gixxer-155 | Gixxer 155 | 极客飒Gixxer 155 街车 | 極客颯Gixxer 155 街車 | ジクサー155 | class:disp:250cc | body:naked | pt:ice | current | 2019–present | 济南轻骑铃木极客飒Gixxer 155，155cc单缸全球同步车型，提供NK街车与SF仿赛版本 |
-| model:qingqi:gs125 | GS125 | 铃木王GS125 跨骑 | 鈴木王GS125 跨騎 | GS125 | class:disp:125cc | body:naked | pt:ice | current | 1985–present | 济南轻骑铃木生产经典铃木王GS125，中国摩托车普及时代的神车，皮实耐用的一代经典 |
-
 ### 4.Rieju (3款)
 
 | ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
@@ -1916,10 +1909,12 @@
 | model:sundiro-honda:rx125 | RX125 | 裂行RX125 踏板车 | 裂行RX125 踏板車 | RX125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 新大洲本田裂行RX125，125cc运动风格踏板车，外观锐利动感，当红合资踏板之一 |
 | model:sundiro-honda:wave110 | Wave 110 | Wave110 弯梁车 | Wave110 彎梁車 | ウェーブ110 | class:disp:125cc | body:underbone | pt:ice | current | 2010–present | 新大洲本田Wave110弯梁车，本田经典弯梁平台，省油耐用，城乡通勤利器 |
 
-### 4.Suzuki (130款)
+### 4.Suzuki (132款)
 
 | ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
 |----|---------|----------|----------|--------|------|------|------|------|----------|------|
+| model:qingqi:gixxer-155 | Gixxer 155 | 极客飒Gixxer 155 街车 | 極客颯Gixxer 155 街車 | ジクサー155 | class:disp:250cc | body:naked | pt:ice | current | 2019–present | 济南轻骑铃木极客飒Gixxer 155，155cc单缸全球同步车型，提供NK街车与SF仿赛版本 |
+| model:qingqi:gs125 | GS125 | 铃木王GS125 跨骑 | 鈴木王GS125 跨騎 | GS125 | class:disp:125cc | body:naked | pt:ice | current | 1985–present | 济南轻骑铃木生产经典铃木王GS125，中国摩托车普及时代的神车，皮实耐用的一代经典 |
 | model:qingqi:ue125 | UE125 | 优驿UE125 踏板车 | 優驛UE125 踏板車 | UE125 | class:disp:125cc | body:scooter | pt:ice | current | 2022–present | 济南轻骑铃木优驿UE125T，搭载铃木超级芯发动机，UU和UY之后的又一力作 |
 | model:qingqi:us125 | US125 | US125 复古踏板 | US125 復古踏板 | US125 | class:disp:125cc | body:scooter | pt:ice | current | 2024–present | 济南轻骑铃木US125，125cc复古风格踏板，颜值出众配色多样，铃木超级芯动力 |
 | model:qingqi:uu125 | UU125 | 优友UU125 踏板车 | 優友UU125 踏板車 | UU125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 济南轻骑铃木优友UU125，铃木超级芯发动机，皮实省油，外卖骑手群体的口碑神车 |

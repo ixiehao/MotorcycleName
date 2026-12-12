@@ -1,0 +1,220 @@
+{
+  "checked_at": "2026-12-12",
+  "catalog_admission": "仅纳入待核验清单。四款均具备独立商品身份，但本轮未从可读官方正文确认current/discontinued/concept中任一现行状态，不直接新增到正式models。",
+  "history_vs_discontinued": "官方沿革只确认历史上市事件，原厂旧型录和旧促销只确认当时存在或销售；没有停售声明，不能自动标discontinued。待核实字段为现行销售状态与停售时间；V125G还待台湾具体上市年。",
+  "repository_audit": {
+    "only_generic_address": true,
+    "address_id": "model:suzuki:address",
+    "address_names_en": "Address / Let's series",
+    "missing_independent_models": [
+      "GSR 125",
+      "MUSIC 125",
+      "Address V125G",
+      "Address V125SS"
+    ],
+    "existing_tw_models": [
+      "Saluto 125",
+      "SUI 125",
+      "Swish 125",
+      "NEX 125 / New NEX 125"
+    ],
+    "method": "已对data/models全部文件rg查找GSR125/MUSIC125/V125G/V125SS/UZ125/UT125，并读取jp_suzuki.json泛Address条目及tw_suzuki.json。未改仓库。"
+  },
+  "models": [
+    {
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "segment": "class:disp:125cc",
+      "body_style": "body:scooter",
+      "powertrain": "pt:ice",
+      "checked_at": "2026-12-12",
+      "suggested_id": "model:suzuki:gsr-125",
+      "names": {
+        "en": "GSR 125",
+        "zh-CN": "GSR 125",
+        "zh-TW": "GSR 125",
+        "ja": "GSR 125"
+      },
+      "can_independently_catalog": true,
+      "launch_year": 2006,
+      "launch_evidence": {
+        "url": "https://www.suzukimotor.com.tw/milestones.html",
+        "body": "官方沿革2006年条下列GSR125上市。"
+      },
+      "discontinuation_year": null,
+      "status_recommendation": "pending（现行/停产状态未获可读官方证明）",
+      "verified_type_codes": [
+        "UT125D2",
+        "UT125D3"
+      ],
+      "type_code_evidence": [
+        {
+          "url": "https://www.moeaea.gov.tw/ecw/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=219",
+          "title": "車輛油耗指南（中華民國100年2月）",
+          "body": "国産机车油耗表将GSR125 UT125D2和UT125D3分别列出，均124.1cc；NEX GSR125 UT125X另列。",
+          "printed_page": 51,
+          "pdf_page": 61
+        },
+        {
+          "url": "https://suzukimotor.com.tw/images/download/manual/manual_nex_gsr.pdf#page=65",
+          "title": "UT125X/D3 車主手冊",
+          "body": "正文主要规格明确列NEX GSR125 / GSR125、UT125X/D3，灯具表再分UT125X和UT125D3。"
+        }
+      ],
+      "note": "只描述2006年后台湾125cc踏板GSR；不与1980年代同名战马挡车混合，也不把NEX营销名称中的GSR当作全系完全相同。"
+    },
+    {
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "segment": "class:disp:125cc",
+      "body_style": "body:scooter",
+      "powertrain": "pt:ice",
+      "checked_at": "2026-12-12",
+      "suggested_id": "model:suzuki:music-125",
+      "names": {
+        "en": "MUSIC 125",
+        "zh-CN": "MUSIC 125",
+        "zh-TW": "MUSIC 125",
+        "ja": "MUSIC 125"
+      },
+      "can_independently_catalog": true,
+      "launch_year": 2011,
+      "launch_evidence": {
+        "url": "https://www.suzukimotor.com.tw/milestones.html",
+        "body": "官方沿革2011年明确MUSIC125上市。"
+      },
+      "discontinuation_year": null,
+      "status_recommendation": "pending（未核实停售年份）",
+      "verified_type_codes": [
+        "UZ125X5"
+      ],
+      "type_code_evidence": [
+        {
+          "url": "https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=1414#page=54",
+          "title": "車輛油耗指南：105年測試合格銷售車型（2017年4月編印）",
+          "body": "可读正文台铃条列MUSIC125 UZ125X5，124.1cc、CVT，制造厂台铃工业。",
+          "printed_page": 46
+        }
+      ],
+      "manual_index": {
+        "url": "https://www.suzukimotor.com.tw/download_manual_beta.html",
+        "body": "2016.02版手册合列ADDRESS V125G & MUSIC125及UZ125-D5/X3；无法仅靠合列顺序确定每个旧版本，UZ125X3不作为已独立核实认证码。"
+      },
+      "product_evidence": [
+        {
+          "url": "https://suzukimotor.com.tw/images/download/catalog_music-125.pdf#page=4",
+          "title": "SUZUKI MUSIC 125 原厂型录（2013.04）",
+          "body": "正文独立商品名MUSIC125，台铃制造、前碟后鼓、95kg乾重及125cc发动机。"
+        },
+        {
+          "url": "https://www.suzukimotor.com.tw/index.php?a=show&id=99&m=News",
+          "title": "MUSIC有機可乘56,800元,優惠專案實施中!",
+          "body": "2017.04.01官方独立促销正文可证明当时在售，不能推断停产日。"
+        }
+      ]
+    },
+    {
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "segment": "class:disp:125cc",
+      "body_style": "body:scooter",
+      "powertrain": "pt:ice",
+      "checked_at": "2026-12-12",
+      "suggested_id": "model:suzuki:address-v125g",
+      "names": {
+        "en": "Address V125G",
+        "zh-CN": "Address V125G",
+        "zh-TW": "Address V125G",
+        "ja": "Address V125G"
+      },
+      "can_independently_catalog": true,
+      "launch_year": null,
+      "launch_evidence": {
+        "url": "https://www.suzukimotor.com.tw/milestones.html",
+        "body": "台湾官方沿革2006年只写Address125上市，并未具体V125G后缀，因此不将2006直接当V125G上市年。"
+      },
+      "earliest_verified_official_dated_catalog": "2011-11",
+      "discontinuation_year": null,
+      "status_recommendation": "pending（上市、停售具体年份未核实）",
+      "verified_type_codes": [
+        "UZ125D2",
+        "UZ125D3",
+        "UZ125D5",
+        "UZ125D5Z"
+      ],
+      "type_code_evidence": [
+        {
+          "url": "https://www.moeaea.gov.tw/ecw/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=219",
+          "title": "車輛油耗指南（2011年2月編印）",
+          "body": "可读正文列AddressV125G UZ125D2、UZ125D3，均124.1cc、CVT。",
+          "printed_page": 51
+        },
+        {
+          "url": "https://suzukimotor.com.tw/images/download/catalog_address-v125g.pdf#page=2",
+          "title": "Address V125G 原厂型录（2011年11月）",
+          "body": "可读正文能源效率标示明确AddressV125G (UZ125D5)，台铃工业制造。"
+        },
+        {
+          "url": "https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=1414#page=54",
+          "title": "車輛油耗指南：105年測試合格銷售車型（2017年4月編印）",
+          "body": "可读正文列AddressV125G UZ125D5Z，124.1cc、CVT。",
+          "printed_page": 46
+        }
+      ],
+      "note": "这些是台湾市场型号；不替换成日本BC-CF46A/EBJ-CF4EA认证码。"
+    },
+    {
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "segment": "class:disp:125cc",
+      "body_style": "body:scooter",
+      "powertrain": "pt:ice",
+      "checked_at": "2026-12-12",
+      "suggested_id": "model:suzuki:address-v125ss",
+      "names": {
+        "en": "Address V125SS",
+        "zh-CN": "Address V125SS",
+        "zh-TW": "Address V125SS",
+        "ja": "Address V125SS"
+      },
+      "can_independently_catalog": true,
+      "launch_year": 2013,
+      "launch_evidence": {
+        "url": "https://www.suzukimotor.com.tw/milestones.html",
+        "body": "官方沿革2013年明确AddressV125SS上市。"
+      },
+      "discontinuation_year": null,
+      "status_recommendation": "pending（未核实停售年份）",
+      "verified_type_codes": [
+        "UZ125SD"
+      ],
+      "type_code_evidence": [
+        {
+          "url": "https://www.suzukimotor.com.tw/download_manual_beta.html",
+          "title": "台鈴車主手冊下載",
+          "body": "可读网页独立列UZ125-SD / ADDRESSV125SS，2015.01版。"
+        },
+        {
+          "url": "https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=1414#page=54",
+          "title": "車輛油耗指南：105年測試合格銷售車型（2017年4月編印）",
+          "body": "可读正文列AddressV125SS UZ125SD，124.1cc、CVT。",
+          "printed_page": 46
+        }
+      ],
+      "product_evidence": [
+        {
+          "url": "https://www.suzukimotor.com.tw/images/download/catalog_address-v125ss.pdf#page=4",
+          "title": "Address V125SS 原厂型录（2013.5）",
+          "body": "正文独立商品名称AddressV125SS，制造台铃工业，燃油箱6.5L。"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "没有核实任何上述车型的准确停产年份，不以官网未列、手册仍可下载或能源标章证书失效推断现售/停产。",
+    "四语建议均保留原始型号拼写；没有虚构地区昵称、日语假名或中文商品名。",
+    "台湾手册索引以2016.01/2016.02标示版本，PDF正文版权页版次未核实；上市年依据沿革而非上传或搜索抓取时间。",
+    "原厂手册PDF有初次打开失败，NEX/GSR经具体搜索引用成功读取正文；V125G/MUSIC和V125SS手册正文未成功读取，相关认证码改以政府油耗指南正文和官方型录核实。",
+    "能源署2017指南覆盖的是2016年测试合格销售车型，不能把2017编印日等同上市日或停售日。"
+  ]
+}

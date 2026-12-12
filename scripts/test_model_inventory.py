@@ -13,6 +13,11 @@ class RegionalInventoryTests(unittest.TestCase):
                 self.assertEqual(model["brand"], "Suzuki")
                 self.assertEqual(model["manufacturer"], "济南轻骑铃木")
                 self.assertTrue(model["source_url"].startswith("https://"))
+        for code in ("gixxer-155", "gs125"):
+            with self.subTest(code=code):
+                model = models["model:qingqi:" + code]
+                self.assertEqual(model["brand"], "Suzuki")
+                self.assertTrue(model["source_url"].startswith("https://"))
 
     def test_taiwan_scooters_have_individual_records_and_sources(self):
         models = {model["id"]: model for model in collect_models()}

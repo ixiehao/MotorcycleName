@@ -82,7 +82,8 @@
     },
     {
       "id": "model:qingqi:gixxer-155",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "source_url": "https://www.globalsuzuki.com/globalnews/2015/1028.html",
       "names": {
         "en": "Gixxer 155",
         "zh-CN": "极客飒Gixxer 155 街车",
@@ -99,7 +100,8 @@
     },
     {
       "id": "model:qingqi:gs125",
-      "brand": "Qingqi",
+      "brand": "Suzuki",
+      "source_url": "https://www.suzuki.com.co/node/575",
       "names": {
         "en": "GS125",
         "zh-CN": "铃木王GS125 跨骑",

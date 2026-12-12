@@ -10,6 +10,86 @@
       },
       "reason": "已确认于2026中国摩博会首秀，但厂家公开材料尚未给出可用于本库分类的量产状态、排量、车身形式和动力系统完整规格；待官方车型页或技术参数发布后再建正式车型条目。",
       "source_url": "https://www.bendamotor.cn/ConsultationDetails/4b36b38fabf111f1814502428b871a41"
+    },
+    {
+      "id": "model:suzuki:gsr-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {
+        "en": "GSR 125",
+        "zh-CN": "GSR 125",
+        "zh-TW": "GSR 125",
+        "ja": "GSR 125"
+      },
+      "reason": "已由官方沿革、型录或手册核实独立车型身份及125cc踏板分类；现行销售/停售状态未核实，不猜测停产。官方确认2006年上市。",
+      "source_url": "https://www.suzukimotor.com.tw/milestones.html",
+      "checked_at": "2026-12-12",
+      "verified_type_codes": [
+        "UT125D2",
+        "UT125D3"
+      ],
+      "evidence_record": "docs/tw-suzuki-model-candidates-2026-12-12.json"
+    },
+    {
+      "id": "model:suzuki:music-125",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {
+        "en": "MUSIC 125",
+        "zh-CN": "MUSIC 125",
+        "zh-TW": "MUSIC 125",
+        "ja": "MUSIC 125"
+      },
+      "reason": "已由官方沿革、型录或手册核实独立车型身份及125cc踏板分类；现行销售/停售状态未核实，不猜测停产。官方确认2011年上市。",
+      "source_url": "https://www.suzukimotor.com.tw/milestones.html",
+      "checked_at": "2026-12-12",
+      "verified_type_codes": [
+        "UZ125X5"
+      ],
+      "evidence_record": "docs/tw-suzuki-model-candidates-2026-12-12.json"
+    },
+    {
+      "id": "model:suzuki:address-v125g",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {
+        "en": "Address V125G",
+        "zh-CN": "Address V125G",
+        "zh-TW": "Address V125G",
+        "ja": "Address V125G"
+      },
+      "reason": "已由官方沿革、型录或手册核实独立车型身份及125cc踏板分类；现行销售/停售状态未核实，不猜测停产。台湾上市年尚未确认。",
+      "source_url": "https://suzukimotor.com.tw/images/download/catalog_address-v125g.pdf#page=2",
+      "checked_at": "2026-12-12",
+      "verified_type_codes": [
+        "UZ125D2",
+        "UZ125D3",
+        "UZ125D5",
+        "UZ125D5Z"
+      ],
+      "evidence_record": "docs/tw-suzuki-model-candidates-2026-12-12.json"
+    },
+    {
+      "id": "model:suzuki:address-v125ss",
+      "brand": "Suzuki",
+      "manufacturer": "台鈴工業",
+      "market": "TW",
+      "names": {
+        "en": "Address V125SS",
+        "zh-CN": "Address V125SS",
+        "zh-TW": "Address V125SS",
+        "ja": "Address V125SS"
+      },
+      "reason": "已由官方沿革、型录或手册核实独立车型身份及125cc踏板分类；现行销售/停售状态未核实，不猜测停产。官方确认2013年上市。",
+      "source_url": "https://www.suzukimotor.com.tw/milestones.html",
+      "checked_at": "2026-12-12",
+      "verified_type_codes": [
+        "UZ125SD"
+      ],
+      "evidence_record": "docs/tw-suzuki-model-candidates-2026-12-12.json"
     }
   ]
 }
