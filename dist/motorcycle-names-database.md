@@ -2544,23 +2544,37 @@
 | model:harley-davidson:wla | [Liberator](https://theveteransmuseum.org/the-liberator-1942-harley-davidson-the-ride-of-soldiers-liberating-occupied-europe/) (en, US, WLA military model) |
 | model:honda:cb1300sf | [十三姨](https://m.58moto.com/news/8410182) (zh-CN, CN, CB1300) |
 | model:honda:cb400f | [ヨンフォア](https://www.bikebros.co.jp/catalog/1/7_14/2386/) (ja, JP, CB400FOUR (1974 air-cooled original)) |
+| model:honda:cb750-four | [Sandcast](https://motorcyclemojo.com/2019/10/still-legend-50-years/) (en, CA, 1969 年早期 CB750 K0，粗糙铸造发动机壳批次) |
+| model:honda:cb92-benly-super-sport | [ベンスパ](https://lrnc.cc/_ct/17167327) (ja, JP, 1959 年起的 CB92 Benly Super Sport) |
 | model:honda:cbr250rr | [ニダボ](https://ascii.jp/elem/000/004/021/4021028/2/) (ja, JP, CBR250RR) |
 | model:honda:cbr400rr | [Baby Blade](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR400RR (1992-era)) |
 | model:honda:cbr600f | [Jelly mould](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR600F first generation (1987–1990)) |
 | model:honda:cx500 | [Plastic Maggot](https://www.pistonheads.com/gassing/topic.asp?f=74&h=0&i=0&t=637323) (en, GB) |
+| model:honda:forza-nss350 | [佛沙350](https://m.58moto.com/news/10907920?share=1) (zh-CN, CN, Forza 350 / 中国市场 NSS350) |
 | model:honda:helix-cn250 | [本田大船](https://m.58moto.com/news/7214855) (zh-CN, CN, Honda CN250 / FUSION250 原厂车型); [本田艇王](https://m.58moto.com/news/7214855) (zh-CN, CN, Honda CN250 / FUSION250 原厂车型) |
+| model:honda:nsr250r | [ハチハチ](https://lovemota.vistanet.co.jp/museum/2/honda-2/000102.html) (ja, JP, 1988 年 NSR250R MC18) |
 | model:honda:nt650-deauville | [Dullville](https://www.bennetts.co.uk/bikesocial/reviews/bikes/honda/nt650v-deauville-1998-used-review) (en, GB, NT650V Deauville (1998–2006); historical teasing nickname) |
+| model:honda:nt700-deauville | [Dullville](https://www.motorcyclistonline.com/news/first-look-2010-hondas/) (en, GB, NT700V Deauville，含2010美规年款) |
+| model:honda:xr650r | [Big Red Pig](https://www.bike-urious.com/never-ridden-2002-honda-xr650r/) (en, US, XR650R); [BRP](https://www.bike-urious.com/never-ridden-2002-honda-xr650r/) (en, US, XR650R) |
 | model:ktm:1290-super-adventure-r | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
 | model:ktm:1290-super-adventure-s | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
+| model:kawasaki:concours-14-gtr1400 | [Connie](https://www.autoweek.com/drives/a2148511/kawasaki-concours-14-abs-ride-review-still-king-sport-tourers/) (en, US, Concours 14 / 1400GTR；1352cc 世代) |
+| model:kawasaki:h1-500 | [Widowmaker](https://www.revzilla.com/common-tread/retrospective-review-1969-kawasaki-h1-mach-iii-500) (en, US, 1969 年起的 H1 500 Mach III；并非只指后来的H2) |
 | model:kawasaki:h2-750 | [Widow Maker](https://www.bennetts.co.uk/bikesocial/news-and-views/news/archive/history-of-kawasaki-h2) (en, GB, H2 750 Mach IV (1972–1975)) |
+| model:kawasaki:klr650 | [Pig](https://www.unwoundandbound.com/2019/03/09/klr650-the-end-of-kawasakis-bulletproof-steed-1987-2018/) (en, US, KLR650 第一、二代 (1987–2018); shared dual-sport affectionate nickname) |
 | model:kawasaki:ninja-250-400 | [忍4](https://m.58moto.com/news/9152536) (zh-CN, CN, Ninja 400) |
 | model:kawasaki:ninja-zx-14r | [六眼魔神](https://www.sohu.com/a/335190172_221890) (zh-CN, CN) |
 | model:kawasaki:w1 | [ダブワン](https://trilltrill.jp/articles/4658764) (ja, JP, W1) |
 | model:kawasaki:z1000-2003 | [大蟒蛇](https://m.58moto.com/news/10845309) (zh-CN, CN, Z1000 (2014-generation styling)) |
+| model:kawasaki:z2-750rs | [ゼッツー](https://motoinfo.jama.or.jp/?p=8986) (ja, JP, 1973 年 750RS / Z2) |
+| model:kawasaki:z650-1976 | [ザッパー](https://lrnc.cc/_ct/17031891) (ja, JP, 1976 年起 652cc 空冷四缸 Z650；非2017双缸车型) |
 | model:kawasaki:zx-10r-zx-10rr | [大牛](https://www.2smoto.cn/huifu/830.html) (zh-CN, CN, ZX-10R) |
 | model:kawasaki:zx-6r-636 | [小牛](https://m.58moto.com/news/10747163) (zh-CN, CN, ZX-6R (636cc)) |
+| model:kawasaki:zzr1100 | [ジージーアール](https://motoinfo.jama.or.jp/?p=8986) (ja, JP, ZZ-R1100；ZZ-R系列通用口语称呼); [ダブルジーアール](https://motoinfo.jama.or.jp/?p=8986) (ja, JP, ZZ-R1100；ZZ-R系列通用口语称呼) |
+| model:kawasaki:zzr400 | [ジージーアール](https://motoinfo.jama.or.jp/?p=8986) (ja, JP, ZZ-R400；ZZ-R系列通用口语称呼); [ダブルジーアール](https://motoinfo.jama.or.jp/?p=8986) (ja, JP, ZZ-R400；ZZ-R系列通用口语称呼) |
 | model:matchless:g50 | [Golden Eagle](https://silodrome.com/matchless-g50/) (en, GB, G50) |
 | model:norton:commando-750 | [Yellow Peril](https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/) (en, GB, Commando 750 Production Racer only (1970–1972)) |
+| model:norton:es2 | [Easy Two](https://revivaler.com/norton-es2-1948/) (en, GB, Norton ES2 历史车型) |
 | model:norton:international-model-30 | [Cammy Norton](https://www.carandclassic.com/auctions/1950-norton-international-model-30-nvWBG4) (en, GB, International Model 30) |
 | model:royal-enfield:continental-gt-535 | [Conti GT](https://www.rushlane.com/royal-enfield-continental-gt-abs-launch-12179449.html) (en, IN, Continental GT 535) |
 | model:royal-enfield:continental-gt-650 | [Conti GT](https://www.autocarindia.com/bike-reviews-amp/royal-enfield-continental-gt-650-bs6-it-only-gets-better-423962) (en, IN, Continental GT 650) |
@@ -2573,12 +2587,18 @@
 | model:suzuki:gsx400e | [ザリ](https://bike-news.jp/post/445071) (ja, JP, GSX400E early angular-body generation); [ゴキ](https://bike-news.jp/post/445071) (ja, JP, GSX400E KATANA later rounded-body generation) |
 | model:suzuki:gt380 | [サンパチ](https://www.autoby.jp/_ct/17487273) (ja, JP) |
 | model:suzuki:gt750 | [Water Buffalo](https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_003.php) (en, US); [Kettle](https://www.suzukigtclub.nl/wp-content/uploads/2017/11/GT750_specs.pdf) (en, GB) |
+| model:suzuki:hayabusa-gsx1300r | [Busa](https://www.oklahomabiker.us/2021/5.pdf) (en, US, Hayabusa GSX1300R) |
 | model:suzuki:sui-125 | [小鴨鴨](https://www.auto-online.com.tw/news/40337) (zh-TW, TW); [可達鴨](https://www.crafitstore.com/collections/sui125-in-stock/products/suzuki-sui-125-ducktail-taillight-cover) (zh-TW, TW) |
+| model:suzuki:tl1000s | [The Widow Maker](https://pipeburn.com/suzuki-tl1000s-rajputana/) (en, AU, TL1000S（1997–2001）) |
 | model:tvs:apache-rr-310 | [Desi Ducati](https://www.team-bhp.com/news/my-tvs-apache-rr310-ownership-running-costs-after-4-years) (en, IN, Apache RR310) |
 | model:triumph:speed-triple-1200-rs-2025 | [大青蛙](https://www.chooseauto.com.cn/news/503245.shtml) (zh-CN, CN, Speed Triple 1200 RS (2025)) |
 | model:triumph:street-triple-765-rs | [青蛙王子](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family); [小青蛙](https://www.2smoto.cn/news/46508.html) (zh-CN, CN, Street Triple 765 family) |
 | model:yamaha:fzr250 | [小板骨](https://m.58moto.com/news/9476568) (zh-CN, CN, FZR250 2KR); [大板骨](https://m.58moto.com/news/9476568) (zh-CN, CN, FZR250R 3LN) |
 | model:yamaha:rd350lc | [Elsie](https://www.rd350lc.net/introduction.htm) (en, GB, RD350LC (1980–1982, 4L0)) |
+| model:yamaha:sdr200 | [The Whippet](https://www.yamaha-motor.com.au/about-yamaha/motor-life-passion/2025/petes-sdr200) (en, AU, SDR200) |
+| model:yamaha:tdm850 | [Tedium](https://ridermagazine.com/retrospective-1992-1993-yamaha-tdm850/) (en, GB, TDM850) |
+| model:yamaha:xjr400 | [ペケジェー](https://trilltrill.jp/articles/4658764) (ja, JP, XJR 系列（正文配图 XJR400）); [ペケジェイアール](https://trilltrill.jp/articles/4658764) (ja, JP, XJR 系列（正文配图 XJR400）) |
+| model:yamaha:xs650 | [ペケエス](https://trilltrill.jp/articles/4658764) (ja, JP, XS 系列（正文配图 XS650）) |
 | model:yamaha:ya-1 | [赤トンボ](https://global.yamaha-motor.com/jp/showroom/cp/collection/ya-1/) (ja, JP) |
 | model:yamaha:yzf-r1-r1m | [阿姨](https://m.58moto.com/news/8410182) (zh-CN, CN, YZF-R1) |
 

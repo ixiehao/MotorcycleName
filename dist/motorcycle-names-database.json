@@ -12621,7 +12621,19 @@
         "status": "discontinued",
         "years": "1969–1978",
         "note": "史上首款量产直列四缸摩托车，1969年问世改写摩托史，CB车系鼻祖",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Sandcast",
+            "language": "en",
+            "region": "CA",
+            "scope": "1969 年早期 CB750 K0，粗糙铸造发动机壳批次",
+            "source_url": "https://motorcyclemojo.com/2019/10/still-legend-50-years/",
+            "source_title": "Still a Legend after 50 Years — Motorcycle Mojo",
+            "evidence": "正文说明早期CB750 K0因发动机壳铸造表面被叫作sandcast，区别于后来批次。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:cb750-hornet",
@@ -12735,7 +12747,19 @@
         "status": "discontinued",
         "years": "1959–1961",
         "note": "首款冠以CB之名的小排量双缸运动车，曼岛TT等赛事常用基础车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ベンスパ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1959 年起的 CB92 Benly Super Sport",
+            "source_url": "https://lrnc.cc/_ct/17167327",
+            "source_title": "ホンダ“CB”伝説の幕開け！はじまりは「ベンスパ」だった。 — LAWRENCE",
+            "evidence": "正文及图片说明均解释CB92在车友间以Benly Super Sport缩略爱称ベンスパ受到欢迎。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:cbr1000f",
@@ -13506,7 +13530,19 @@
         "status": "current",
         "years": "2021–present",
         "note": "中高端大踏板，电动风挡，大容量储物箱，兼顾通勤与长途",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "佛沙350",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "Forza 350 / 中国市场 NSS350",
+            "source_url": "https://m.58moto.com/news/10907920?share=1",
+            "source_title": "2025款佛沙（NSS350),更换了TFT液晶屏仪表，智能手机互联",
+            "evidence": "正文区分中国官方名NSS350与车友习惯称呼佛沙350。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:ftr223",
@@ -13834,7 +13870,19 @@
         "status": "discontinued",
         "years": "1987–1999",
         "note": "249cc V型双缸二冲程GP复刻仿赛，后期版铝合金车架，两冲程时代的传奇名车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ハチハチ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1988 年 NSR250R MC18",
+            "source_url": "https://lovemota.vistanet.co.jp/museum/2/honda-2/000102.html",
+            "source_title": "NSR250R SP — 四国自動車博物館",
+            "evidence": "博物馆展示正文称1988年MC18通称ハチハチ。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:nt1100",
@@ -13897,7 +13945,19 @@
         "status": "discontinued",
         "years": "2006–2013",
         "note": "NT650升级版，680cc V型双缸+ABS标配，轴传动+大容量边箱，实用旅行车代表",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Dullville",
+            "language": "en",
+            "region": "GB",
+            "scope": "NT700V Deauville，含2010美规年款",
+            "source_url": "https://www.motorcyclistonline.com/news/first-look-2010-hondas/",
+            "source_title": "First Look 2010 Hondas — Motorcyclist",
+            "evidence": "2009年介绍2010款NT700V的正文指出部分骑士以Dullville称呼Deauville。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:pcx",
@@ -14465,7 +14525,29 @@
         "status": "discontinued",
         "years": "2000–2007",
         "note": "644cc水冷单缸竞技耐力赛车，XR系列最终进化，达喀尔冠军血统，强悍性能至今被追捧",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Big Red Pig",
+            "language": "en",
+            "region": "US",
+            "scope": "XR650R",
+            "source_url": "https://www.bike-urious.com/never-ridden-2002-honda-xr650r/",
+            "source_title": "Never Ridden – 2002 Honda XR650R",
+            "evidence": "正文开头直接称Honda XR650R又称Big Red Pig，并在后文使用BRP缩写；不是XR650L的型号推定。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "BRP",
+            "language": "en",
+            "region": "US",
+            "scope": "XR650R",
+            "source_url": "https://www.bike-urious.com/never-ridden-2002-honda-xr650r/",
+            "source_title": "Never Ridden – 2002 Honda XR650R",
+            "evidence": "正文开头直接称Honda XR650R又称Big Red Pig，并在后文使用BRP缩写；不是XR650L的型号推定。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:zoomer-ruckus",
@@ -17369,7 +17451,19 @@
         "status": "discontinued",
         "years": "2007–2022",
         "note": "ZZR1400同款四缸运动旅行，轴传动+可变气门，旗舰长途车15年未大改",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Connie",
+            "language": "en",
+            "region": "US",
+            "scope": "Concours 14 / 1400GTR；1352cc 世代",
+            "source_url": "https://www.autoweek.com/drives/a2148511/kawasaki-concours-14-abs-ride-review-still-king-sport-tourers/",
+            "source_title": "Kawasaki Concours 14 ABS ride review: Still king of the sport tourers? — Autoweek",
+            "evidence": "正文称Connie为车主对Concours14的爱称。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:d-tracker-250",
@@ -17786,7 +17880,19 @@
         "status": "discontinued",
         "years": "1969–1972",
         "note": "499cc二冲程三缸，1969年问世极速超200km/h，震惊全球的暴力机器",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Widowmaker",
+            "language": "en",
+            "region": "US",
+            "scope": "1969 年起的 H1 500 Mach III；并非只指后来的H2",
+            "source_url": "https://www.revzilla.com/common-tread/retrospective-review-1969-kawasaki-h1-mach-iii-500",
+            "source_title": "Retrospective review: The Kawasaki H1 Mach III 500 ushered in a new era of performance — RevZilla",
+            "evidence": "正文访问原测试车手，明确该昵称先用于H1，后来更常与H2关联。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:h2-750",
@@ -18002,7 +18108,19 @@
         "status": "current",
         "years": "1987–present",
         "note": "652cc大单缸两用车，结构简单耐造，停产3年后2022年复活，配ABS+EFI",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Pig",
+            "language": "en",
+            "region": "US",
+            "scope": "KLR650 第一、二代 (1987–2018); shared dual-sport affectionate nickname",
+            "source_url": "https://www.unwoundandbound.com/2019/03/09/klr650-the-end-of-kawasakis-bulletproof-steed-1987-2018/",
+            "source_title": "KLR650: The End of Kawasaki's Bulletproof Steed 1987-2018",
+            "evidence": "KLR650车主正文先界定1987–2007与2008–2018两代，再明确说明KLR社区以pigs作爱称；并非仅为作者私车取名。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:klx",
@@ -19470,7 +19588,19 @@
           "source_title": "Z(ゼット)の名前の由来は何ですか。",
           "source_url": "https://faq.kawasaki-motors.com/faq/show/5892",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "ゼッツー",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1973 年 750RS / Z2",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "日本自工会媒体把ゼッツー列为Z2的口语爱称，解释由型号发音缩略而来。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:z250-z400",
@@ -19644,7 +19774,19 @@
           "source_title": "Z(ゼット)の名前の由来は何ですか。",
           "source_url": "https://faq.kawasaki-motors.com/faq/show/5892",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "ザッパー",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1976 年起 652cc 空冷四缸 Z650；非2017双缸车型",
+            "source_url": "https://lrnc.cc/_ct/17031891",
+            "source_title": "Kawasaki【Z】の名を持つバイク達 第6回：Z650（'76年） — LAWRENCE",
+            "evidence": "正文明确把ザッパー列为1976年Z650的通称，解释为切开风的敏捷行驶感。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:z7-hybrid",
@@ -20077,7 +20219,29 @@
         "status": "discontinued",
         "years": "1990–2001",
         "note": "1052cc水冷四缸，90年代初最快量产车，极速超300km/h先驱",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ジージーアール",
+            "language": "ja",
+            "region": "JP",
+            "scope": "ZZ-R1100；ZZ-R系列通用口语称呼",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文在覆盖250至1400cc的ZZ-R系列下解释这两种口语称呼。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "ダブルジーアール",
+            "language": "ja",
+            "region": "JP",
+            "scope": "ZZ-R1100；ZZ-R系列通用口语称呼",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文在覆盖250至1400cc的ZZ-R系列下解释这两种口语称呼。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:zzr1200",
@@ -20128,7 +20292,29 @@
         "status": "discontinued",
         "years": "1990–2005",
         "note": "398cc水冷四缸运动旅行车，ZZR400于1990年推出，日本本土400cc市场长销经典，四缸高转声浪迷人",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ジージーアール",
+            "language": "ja",
+            "region": "JP",
+            "scope": "ZZ-R400；ZZ-R系列通用口语称呼",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文在覆盖250至1400cc的ZZ-R系列下解释这两种口语称呼。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "ダブルジーアール",
+            "language": "ja",
+            "region": "JP",
+            "scope": "ZZ-R400；ZZ-R系列通用口语称呼",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文在覆盖250至1400cc的ZZ-R系列下解释这两种口语称呼。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:zzr600",
@@ -22490,7 +22676,19 @@
         "status": "discontinued",
         "years": "1928–1964",
         "note": "490cc OHV单缸，Norton生命周期最长的单缸车型之一，战后延续生产至1960年代中期",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Easy Two",
+            "language": "en",
+            "region": "GB",
+            "scope": "Norton ES2 历史车型",
+            "source_url": "https://revivaler.com/norton-es2-1948/",
+            "source_title": "Norton ES2 1948",
+            "evidence": "历史车型文章正文明确说ES2获得Easy Two昵称，并解释与车辆易骑、易维护的口碑有关。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:norton:f1-sport",
@@ -26420,7 +26618,19 @@
           "source_title": "スズキ二輪車 車名の由来",
           "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "Busa",
+            "language": "en",
+            "region": "US",
+            "scope": "Hayabusa GSX1300R",
+            "source_url": "https://www.oklahomabiker.us/2021/5.pdf",
+            "source_title": "Oklahoma Biker May 2021 — Biker Slang",
+            "evidence": "杂志第51页Biker Slang词条直接把Busa解释为Suzuki GSX1300R Hayabusa的昵称。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:inazuma",
@@ -27159,7 +27369,19 @@
         "status": "discontinued",
         "years": "1997–2001",
         "note": "996cc 90度V型双缸跑车，旋转式后减震黑科技，铃木首款公升V缸跑车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "The Widow Maker",
+            "language": "en",
+            "region": "AU",
+            "scope": "TL1000S（1997–2001）",
+            "source_url": "https://pipeburn.com/suzuki-tl1000s-rajputana/",
+            "source_title": "MAMA’S BOY: Suzuki TL1000S by Rajputana Customs",
+            "evidence": "正文开头回顾TL1000S原车被称The Widow Maker及召回背景，另将单辆改装后的Mama’s Boy名字区分。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:tm400",
@@ -31233,7 +31455,19 @@
         "status": "discontinued",
         "years": "1986–1990",
         "note": "195cc二冲程水冷单缸，轻量化运动街车，绰号'二冲程单缸暴徒'，操控灵活加速迅猛",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "The Whippet",
+            "language": "en",
+            "region": "AU",
+            "scope": "SDR200",
+            "source_url": "https://www.yamaha-motor.com.au/about-yamaha/motor-life-passion/2025/petes-sdr200",
+            "source_title": "Pete’s Whippet | Yamaha SDR200",
+            "evidence": "雅马哈澳洲正文明确说明SDR200在爱好者之间被称The Whippet，并解释其轻量灵活的由来。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:sr400",
@@ -31347,7 +31581,19 @@
         "status": "discontinued",
         "years": "1991–2001",
         "note": "849cc水冷双缸，公路型冒险车先驱，发动机源自达喀尔冠军XTZ750，后期改270度曲轴低扭充沛",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Tedium",
+            "language": "en",
+            "region": "GB",
+            "scope": "TDM850",
+            "source_url": "https://ridermagazine.com/retrospective-1992-1993-yamaha-tdm850/",
+            "source_title": "Retrospective: 1992–1993 Yamaha TDM850",
+            "evidence": "专业媒体正文说TDM850在欧洲常被叫Tedium850，并在优缺点栏再次说明此昵称。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:tdm900",
@@ -31842,7 +32088,29 @@
         "status": "discontinued",
         "years": "1993–2007",
         "note": "399cc风冷直列四缸，XJR系列400cc版，气冷四缸复古街车，日本本土400cc大排量驾照经典之选",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "source_url": "https://trilltrill.jp/articles/4658764",
+            "source_title": "ペケジェー、ゼックス、ジスペケ…なぜこう呼ぶ？バイクの“俗称”に見るストリート文化",
+            "checked_at": "2026-12-12",
+            "name": "ペケジェー",
+            "scope": "XJR 系列（正文配图 XJR400）",
+            "evidence": "正文将ペケジェー列作XJR俗称，说明X读作ペケ的来历，并配XJR400图。"
+          },
+          {
+            "language": "ja",
+            "region": "JP",
+            "source_url": "https://trilltrill.jp/articles/4658764",
+            "source_title": "ペケジェー、ゼックス、ジスペケ…なぜこう呼ぶ？バイクの“俗称”に見るストリート文化",
+            "checked_at": "2026-12-12",
+            "name": "ペケジェイアール",
+            "scope": "XJR 系列（正文配图 XJR400）",
+            "evidence": "正文说明XJR也常被叫ペケジェイアール，并配XJR400图。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:xmax",
@@ -31944,7 +32212,19 @@
         "status": "discontinued",
         "years": "1970–1983",
         "note": "653cc风冷双缸复古街车，咖啡馆改装圈经典底子，雅马哈70年代功臣",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "source_url": "https://trilltrill.jp/articles/4658764",
+            "source_title": "ペケジェー、ゼックス、ジスペケ…なぜこう呼ぶ？バイクの“俗称”に見るストリート文化",
+            "checked_at": "2026-12-12",
+            "name": "ペケエス",
+            "scope": "XS 系列（正文配图 XS650）",
+            "evidence": "正文将ペケエス说明为XS系列的民间读法，并配Yamaha XS650图。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:xs750",

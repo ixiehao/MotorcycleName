@@ -55,6 +55,14 @@ def merge_batches(root, batches):
             inventory[mid]["status"] = "sourced_alias"
     nicknames["models"] = sorted(aliases.values(), key=lambda entry: entry["id"])
     apply_nicknames([{"id": mid} for mid in inventory], nicknames["models"])
+    audit["method"] = "Initial brand/family discovery followed by exact-model queries. Individual queries and outcomes are stored under each model's individual_review. No confirmed alias is not a claim that no nickname exists."
+    audit["progress"] = {
+        "inventory_models": len(inventory),
+        "individually_searched_models": sum("individual_review" in entry for entry in inventory.values()),
+        "pending_individual_review": sum(entry["status"] == "pending_individual_review" for entry in inventory.values()),
+        "models_with_sourced_aliases": len(aliases),
+        "alias_count": sum(len(entry["aliases"]) for entry in aliases.values()),
+    }
     for path, data in ((nickname_path, nicknames), (audit_path, audit)):
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     print(f"Merged {updates} individual reviews; {len(aliases)} models with sourced aliases")
