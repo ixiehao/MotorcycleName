@@ -384,6 +384,26 @@
           "source_title": "Still a Legend after 50 Years — Motorcycle Mojo",
           "evidence": "正文说明早期CB750 K0因发动机壳铸造表面被叫作sandcast，区别于后来批次。",
           "checked_at": "2026-12-12"
+        },
+        {
+          "name": "ナナハン",
+          "language": "ja",
+          "region": "JP",
+          "scope": "1969 年起 CB750 Four；750cc 类别也有此通称",
+          "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+          "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+          "evidence": "正文把CB750Four列为ナナハン爱称起点，说明来自750cc排量。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "ケーゼロ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "1969 年 CB750 Four K0",
+          "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+          "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+          "evidence": "正文把初代CB750Four K0的日本口语读法列为爱称。",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -598,6 +618,16 @@
           "source_title": "Retrospective review: The Kawasaki H1 Mach III 500 ushered in a new era of performance — RevZilla",
           "evidence": "正文访问原测试车手，明确该昵称先用于H1，后来更常与H2关联。",
           "checked_at": "2026-12-12"
+        },
+        {
+          "name": "マッパ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "500SS Mach III / H1 500",
+          "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+          "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+          "evidence": "正文在500SS MachIII条下记载简称マッパ。",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -612,6 +642,21 @@
           "source_url": "https://www.bennetts.co.uk/bikesocial/news-and-views/news/archive/history-of-kawasaki-h2",
           "source_title": "The original Kawasaki H2 aka The Widow Maker",
           "evidence": "BikeSocial标题和正文均使用该昵称，并明确对象是1972–75年750cc二冲程H2，排除现代增压Ninja H2。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:kh250-kh400",
+      "aliases": [
+        {
+          "name": "ケッチ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "1976 年起 KH250 / KH400；KH系列通称",
+          "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+          "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+          "evidence": "正文列出KH250和KH400等，并解释ケッチ来自KH读音缩略。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -831,6 +876,21 @@
       ]
     },
     {
+      "id": "model:matchless:g12csr",
+      "aliases": [
+        {
+          "name": "Coffee Shop Racer",
+          "language": "en",
+          "region": "GB",
+          "scope": "G12 CSR；对CSR缩写的戏称",
+          "source_url": "https://en.wikipedia.org/wiki/Matchless_G12",
+          "source_title": "Matchless G12 — Wikipedia",
+          "evidence": "G12CSR小节将戏称与正式缩写区分，称对手如此称呼，并引Frank Westworth的英国经典摩托指南。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:matchless:g50",
       "aliases": [
         {
@@ -856,6 +916,21 @@
           "source_url": "https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/",
           "source_title": "Yellow Peril: Norton Commando Production Racer — Motorcycle Classics",
           "evidence": "正文说明黄色车身的Production Racer获得此历史外号，不能泛用于普通Commando750。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:norton:cs1",
+      "aliases": [
+        {
+          "name": "Cricket Bat",
+          "language": "en",
+          "region": "GB",
+          "scope": "1927–1929 Walter Moore 设计的初代CS1；源于发动机正时机构外形",
+          "source_url": "https://thegirderclub.com/2025/09/09/the-story-of-the-unapproachable-norton/",
+          "source_title": "The Story of the Unapproachable Norton — The Girder Club",
+          "evidence": "正文在初代CS1段落解释Cricket Bat昵称来自竖轴和下正时壳形似板球拍；MCNews相应介绍亦可读并佐证。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -951,6 +1026,51 @@
       ]
     },
     {
+      "id": "model:sundiro-honda:ns125la-2025",
+      "aliases": [
+        {
+          "name": "小LA",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "新大洲本田 NS125LA（2025）",
+          "source_url": "https://m.58moto.com/news/10846780?share=1",
+          "source_title": "本田小LA出新款啦，2025款新大洲本田NS125LA正式上市，标准版狂降1420元。",
+          "evidence": "摩托车爱好者署名文章标题和正文均将2025款NS125LA简写为本田小LA，并对应该年款ABS配置；不是个体车辆取名。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:burgman",
+      "aliases": [
+        {
+          "name": "漢堡人",
+          "language": "zh-TW",
+          "region": "TW",
+          "scope": "Burgman 650 / AN650 Executive；台湾车友称呼",
+          "source_url": "https://www.auto-online.com.tw/news/149-23869",
+          "source_title": "【國內試駕】SUZUKI BURGMAN EXECUTIVE — 汽車線上",
+          "evidence": "试驾正文明确称Burgman被台湾车友昵称漢堡人，并识别AN650及2013年Executive版本。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gs1000s",
+      "aliases": [
+        {
+          "name": "Wes Cooley replica",
+          "language": "en",
+          "region": "US",
+          "scope": "Suzuki GS1000S (1979–1980); 非官方复刻车名称",
+          "source_url": "https://www.motorcycleclassics.com/classic-japanese-motorcycles/suzuki-gs1000s-zmwz12mazbea/",
+          "source_title": "The Super Suzuki GS1000S",
+          "evidence": "正文明确将1979–1980 GS1000S与Wes Cooley replica昵称对应，并强调铃木没有用这个品牌名正式销售。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:suzuki:gsx-r1000-r",
       "aliases": [
         {
@@ -961,6 +1081,41 @@
           "source_title": "铃木发布2026款“大R”GSX-R：GSX-R三兄弟",
           "checked_at": "2026-12-12",
           "evidence": "来源将gsx-r1000-r称为“大R”。"
+        }
+      ]
+    },
+    {
+      "id": "model:suzuki:gsx-r1100",
+      "aliases": [
+        {
+          "name": "Slabside",
+          "language": "en",
+          "region": "GB",
+          "scope": "GSX-R1100 第一代 G/H/J (1986–1988); 与同期GSX-R750共享",
+          "source_url": "https://www.bikebound.com/2023/04/06/slabside/",
+          "source_title": "Slabside Thunderbike: ’88 Suzuki GSX-R1100 Racer",
+          "evidence": "正文解释早期GSX-R的Slabside/Slabby昵称源自座位下大块侧板，并明确1988 J是1100第一代最后年份。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "Slabby",
+          "language": "en",
+          "region": "GB",
+          "scope": "GSX-R1100 第一代 G/H/J (1986–1988); 与同期GSX-R750共享",
+          "source_url": "https://www.bikebound.com/2023/04/06/slabside/",
+          "source_title": "Slabside Thunderbike: ’88 Suzuki GSX-R1100 Racer",
+          "evidence": "正文解释早期GSX-R的Slabside/Slabby昵称源自座位下大块侧板，并明确1988 J是1100第一代最后年份。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "Slingshot",
+          "language": "en",
+          "region": "US",
+          "scope": "GSX-R1100 第二代；本来源具体核实1989 K",
+          "source_url": "https://raresportbikesforsale.com/literally-found-barn-1989-suzuki-gsx-r1100-sale/",
+          "source_title": "Literally Found in a Barn: 1989 Suzuki GSX-R1100 for Sale",
+          "evidence": "正文将1989 GSX-R1100K称为Slingshot，并明确第二代昵称来自Mikuni Slingshot化油器，未泛化到全部年份。",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -1117,6 +1272,21 @@
       ]
     },
     {
+      "id": "model:suzuki:sv650",
+      "aliases": [
+        {
+          "name": "Curvy",
+          "language": "en",
+          "region": "GB",
+          "scope": "第一代化油器 SV650（1999–2002）",
+          "source_url": "https://www.laguna.co.uk/suzuki/news/the-suzuki-sv650-two-decades-and-counting",
+          "source_title": "The Suzuki SV650 - Two decades and counting",
+          "evidence": "铃木经销商历史文章把第一代化油器SV650的曲面外观与Curvy昵称明确关联，区分后代与Gladius。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:suzuki:tl1000s",
       "aliases": [
         {
@@ -1172,6 +1342,36 @@
       ]
     },
     {
+      "id": "model:triumph:tiger-110",
+      "aliases": [
+        {
+          "name": "Bathtub",
+          "language": "en",
+          "region": "GB",
+          "scope": "Tiger T110 后期配后轮包覆整流罩版本；约1959–1961",
+          "source_url": "https://en.wikipedia.org/wiki/Triumph_Tiger_T110",
+          "source_title": "Triumph Tiger T110",
+          "evidence": "正文明确T110后期采用源自3TA的后包覆车体，该外形获得Bathtub昵称；没有泛化至最初无包覆版本。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:triumph:tr6-trophy",
+      "aliases": [
+        {
+          "name": "The Desert Sled",
+          "language": "en",
+          "region": "US",
+          "scope": "TR6 Trophy 历史美国沙漠越野语境；与同类改装越野车共享称呼",
+          "source_url": "https://silodrome.com/triumph-tr6-trophy-desert-sled-motorcycle/",
+          "source_title": "1960 Triumph TR6 Trophy – The Iconic Desert Sled",
+          "evidence": "正文开头直接确认TR6 Trophy的The Desert Sled昵称，随后说明其越野赛事和沙漠比赛背景；不作为现代官方车型名。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:tvs:apache-rr-310",
       "aliases": [
         {
@@ -1182,6 +1382,31 @@
           "source_url": "https://www.team-bhp.com/news/my-tvs-apache-rr310-ownership-running-costs-after-4-years",
           "source_title": "My TVS Apache RR310: Ownership & running costs after 4 years",
           "evidence": "四年使用报告明确说RR310早期获得Desi Ducati这个nickname。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:vespa:p150x",
+      "aliases": [
+        {
+          "name": "雙拉勾px",
+          "language": "zh-TW",
+          "region": "TW",
+          "scope": "台灣市場後期P150X；左右側蓋以拉勾固定版本",
+          "source_url": "https://alandada.blogspot.com/2021/10/p-seriespx2.html",
+          "source_title": "P series：台灣PX聖經(2)",
+          "evidence": "台灣車友詳解明確說後期P150X的兩側蓋固定方式，使這一代被國內玩家稱為雙拉勾px，並與PX150E分開。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "奶奶箱P150X",
+          "language": "zh-TW",
+          "region": "TW",
+          "scope": "台灣市場初期P150X；細扁長前置小箱版本",
+          "source_url": "https://alandada.blogspot.com/2021/10/p-seriespx2.html",
+          "source_title": "P series：台灣PX聖經(2)",
+          "evidence": "同篇正文解釋初期P150X的特殊小前箱被戲稱奶奶箱，並以奶奶箱P150X/奶奶箱PX稱呼該台灣獨有版本。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -1208,6 +1433,36 @@
           "source_title": "那抹远去的青涩——YAMAHA FZR250车系浅析",
           "checked_at": "2026-12-12",
           "evidence": "来源将FZR250R 3LN称为“大板骨”。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:jog",
+      "aliases": [
+        {
+          "language": "ja",
+          "region": "JP",
+          "checked_at": "2026-12-12",
+          "name": "ペリカンジョグ",
+          "scope": "初代 JOG（1983–1984）",
+          "source_url": "https://young-machine.com/2026/11/05/764858/",
+          "source_title": "ヤマハの初代JOGがオークションに出品！",
+          "evidence": "正文明确说前罩与前挡泥板一体的尖嘴造型，后来被车迷称作ペリカンジョグ。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:pw50",
+      "aliases": [
+        {
+          "name": "P-Dub",
+          "language": "en",
+          "region": "US",
+          "scope": "PW50",
+          "source_url": "https://magazine.americanmotorcyclist.com/13339/forty-years-of-yamaha-pw50/",
+          "source_title": "Forty Years of Yamaha PW50",
+          "evidence": "美国摩托车协会杂志正文区分旧YZinger商品名与现今PW50简称P-Dub。",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -1257,6 +1512,51 @@
       ]
     },
     {
+      "id": "model:yamaha:tw200",
+      "aliases": [
+        {
+          "language": "ja",
+          "region": "JP",
+          "checked_at": "2026-12-12",
+          "name": "ティーダブ",
+          "scope": "TW200",
+          "source_url": "https://young-machine.com/2023/11/08/484575/",
+          "source_title": "一度見たら忘れないかも 個性派バイクアルバム【斬新なカタチ編】",
+          "evidence": "TW200独立小节说明1990年代后半以ティーダブ爱称流行于街头改装圈。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:tzr250",
+      "aliases": [
+        {
+          "language": "ja",
+          "region": "JP",
+          "checked_at": "2026-12-12",
+          "name": "サンマ",
+          "scope": "TZR250 3MA（1989–1990，后方排气）",
+          "source_url": "https://motor-fan.jp/article/1507942/",
+          "source_title": "ヤマハTZR250後方排気の真実",
+          "evidence": "正文明确把型式3MA的前吸气后排气TZR250称作サンマ。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:xj750",
+      "aliases": [
+        {
+          "name": "ペケジェイ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "XJ 系列（XJ750E）",
+          "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/xj750e/story/",
+          "source_title": "XJ750E 開発ストーリー | ヤマハ発動機",
+          "evidence": "雅马哈官方XJ750E开发史明确回顾XJ系列以ペケジェイ爱称为车迷喜爱，并区分其后继XJR。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:yamaha:xjr400",
       "aliases": [
         {
@@ -1278,6 +1578,21 @@
           "name": "ペケジェイアール",
           "scope": "XJR 系列（正文配图 XJR400）",
           "evidence": "正文说明XJR也常被叫ペケジェイアール，并配XJR400图。"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:xs-1",
+      "aliases": [
+        {
+          "language": "ja",
+          "region": "JP",
+          "checked_at": "2026-12-12",
+          "name": "ペケエス",
+          "scope": "XS-1",
+          "source_url": "https://global.yamaha-motor.com/jp/design_technology/design/motordesign-history/history/from1965/",
+          "source_title": "1965年－1974年 | YAMAHA MOTOR DESIGN",
+          "evidence": "雅马哈官方设计史XS-1段落明确回顾用户以ペケエス爱称亲近该车。"
         }
       ]
     },
@@ -1306,6 +1621,51 @@
           "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/ya-1/",
           "source_title": "1955年 YA-1 — ヤマハ コミュニケーションプラザ",
           "evidence": "雅马哈馆藏说明确认YA-1因栗茶色纤细车身而被称为赤トンボ。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:yds-1",
+      "aliases": [
+        {
+          "name": "エスワン",
+          "language": "ja",
+          "region": "JP",
+          "scope": "YDS-1",
+          "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+          "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+          "evidence": "YDS-1历史正文明确称其爱称エスワン，年次改良段落也沿用。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:yds-2",
+      "aliases": [
+        {
+          "name": "エスツー",
+          "language": "ja",
+          "region": "JP",
+          "scope": "YDS2（1962年以降）",
+          "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+          "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+          "evidence": "YDS车系历史正文在YDS2(152)小节明确注明通称エスツー，和YDS1、YDS3逐代区分。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:yamaha:yds-3",
+      "aliases": [
+        {
+          "name": "エスサン",
+          "language": "ja",
+          "region": "JP",
+          "scope": "YDS3（1964年以降）",
+          "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+          "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+          "evidence": "YDS车系历史正文在YDS3(156)小节明确注明通称エスサン，并说明1964年换代。",
           "checked_at": "2026-12-12"
         }
       ]

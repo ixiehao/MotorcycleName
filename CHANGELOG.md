@@ -12,6 +12,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and this proj
 
 继续补充铃木 SV-7GX，交叉核验全球首发公告与台湾上市资料；逐车昵称审计同步纳入新增车型。
 
+完成原待查 1,552 个车型的逐车型检索，保留实际检索词及结果；来源或代际仍待核实的候选暂不入库。另对本次新增的地区车型开展独立检索，完整记录见 `docs/nickname-research-2026-12-12.json`。
+
 补充可追溯的地区民间昵称，记录来源、核验日期和适用代际；官网按昵称原文语言分栏显示并支持搜索。全量车型审计区分已核实昵称与仍待逐车检索的条目。
 
 Added sourced regional nicknames with review dates and generation scopes, searchable and displayed in their original-language columns. The audit distinguishes supported nicknames from models awaiting individual research.

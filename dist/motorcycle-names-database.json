@@ -12632,6 +12632,26 @@
             "source_title": "Still a Legend after 50 Years — Motorcycle Mojo",
             "evidence": "正文说明早期CB750 K0因发动机壳铸造表面被叫作sandcast，区别于后来批次。",
             "checked_at": "2026-12-12"
+          },
+          {
+            "name": "ナナハン",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1969 年起 CB750 Four；750cc 类别也有此通称",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文把CB750Four列为ナナハン爱称起点，说明来自750cc排量。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "ケーゼロ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1969 年 CB750 Four K0",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文把初代CB750Four K0的日本口语读法列为爱称。",
+            "checked_at": "2026-12-12"
           }
         ]
       },
@@ -17891,6 +17911,16 @@
             "source_title": "Retrospective review: The Kawasaki H1 Mach III 500 ushered in a new era of performance — RevZilla",
             "evidence": "正文访问原测试车手，明确该昵称先用于H1，后来更常与H2关联。",
             "checked_at": "2026-12-12"
+          },
+          {
+            "name": "マッパ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "500SS Mach III / H1 500",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文在500SS MachIII条下记载简称マッパ。",
+            "checked_at": "2026-12-12"
           }
         ]
       },
@@ -18023,7 +18053,19 @@
         "status": "discontinued",
         "years": "1976–1982",
         "note": "1976年推出的二冲程三缸街车，S系列后继，机油自动混合润滑，末代二冲经典",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ケッチ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "1976 年起 KH250 / KH400；KH系列通称",
+            "source_url": "https://motoinfo.jama.or.jp/?p=8986",
+            "source_title": "どれだけ知ってる？バイクの愛称をまとめてみた — MOTOINFO",
+            "evidence": "正文列出KH250和KH400等，并解释ケッチ来自KH读音缩略。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:kl250",
@@ -21098,7 +21140,19 @@
         "status": "discontinued",
         "years": "1959–1966",
         "note": "G12的高性能版（Competition Sprung Roadster），646cc双缸配双化油器，1960年代初英国咖啡赛车文化代表",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Coffee Shop Racer",
+            "language": "en",
+            "region": "GB",
+            "scope": "G12 CSR；对CSR缩写的戏称",
+            "source_url": "https://en.wikipedia.org/wiki/Matchless_G12",
+            "source_title": "Matchless G12 — Wikipedia",
+            "evidence": "G12CSR小节将戏称与正式缩写区分，称对手如此称呼，并引Frank Westworth的英国经典摩托指南。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:matchless:g15",
@@ -22591,7 +22645,19 @@
         "status": "discontinued",
         "years": "1928–1939",
         "note": "490cc OHC顶置凸轮轴单缸，CS即Camshaft之意，Norton赛车血统的源头",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Cricket Bat",
+            "language": "en",
+            "region": "GB",
+            "scope": "1927–1929 Walter Moore 设计的初代CS1；源于发动机正时机构外形",
+            "source_url": "https://thegirderclub.com/2025/09/09/the-story-of-the-unapproachable-norton/",
+            "source_title": "The Story of the Unapproachable Norton — The Girder Club",
+            "evidence": "正文在初代CS1段落解释Cricket Bat昵称来自竖轴和下正时壳形似板球拍；MCNews相应介绍亦可读并佐证。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:norton:dominator-650ss",
@@ -24964,7 +25030,19 @@
         "status": "current",
         "years": "2025–present",
         "note": "新大洲本田2025款NS125LA复古踏板，增配降价售价10980元起，维持圆润复古造型与高颜值卖点",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "小LA",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "新大洲本田 NS125LA（2025）",
+            "source_url": "https://m.58moto.com/news/10846780?share=1",
+            "source_title": "本田小LA出新款啦，2025款新大洲本田NS125LA正式上市，标准版狂降1420元。",
+            "evidence": "摩托车爱好者署名文章标题和正文均将2025款NS125LA简写为本田小LA，并对应该年款ABS配置；不是个体车辆取名。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:sundiro-honda:ns125rx",
@@ -25274,7 +25352,19 @@
           "source_title": "スズキ二輪車 車名の由来",
           "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "漢堡人",
+            "language": "zh-TW",
+            "region": "TW",
+            "scope": "Burgman 650 / AN650 Executive；台湾车友称呼",
+            "source_url": "https://www.auto-online.com.tw/news/149-23869",
+            "source_title": "【國內試駕】SUZUKI BURGMAN EXECUTIVE — 汽車線上",
+            "evidence": "试驾正文明确称Burgman被台湾车友昵称漢堡人，并识别AN650及2013年Executive版本。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:choinori",
@@ -25776,7 +25866,19 @@
         "status": "discontinued",
         "years": "1979–1981",
         "note": "997cc风冷四缸半导流罩街车，西部牛仔风格涂装，GS1000的S版，七十年代末经典运动街车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Wes Cooley replica",
+            "language": "en",
+            "region": "US",
+            "scope": "Suzuki GS1000S (1979–1980); 非官方复刻车名称",
+            "source_url": "https://www.motorcycleclassics.com/classic-japanese-motorcycles/suzuki-gs1000s-zmwz12mazbea/",
+            "source_title": "The Super Suzuki GS1000S",
+            "evidence": "正文明确将1979–1980 GS1000S与Wes Cooley replica昵称对应，并强调铃木没有用这个品牌名正式销售。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gs1100",
@@ -26008,7 +26110,39 @@
         "status": "discontinued",
         "years": "1986–1998",
         "note": "1052cc四缸仿赛，GSX-R750的大哥，八十年代公升级赛道王者",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Slabside",
+            "language": "en",
+            "region": "GB",
+            "scope": "GSX-R1100 第一代 G/H/J (1986–1988); 与同期GSX-R750共享",
+            "source_url": "https://www.bikebound.com/2023/04/06/slabside/",
+            "source_title": "Slabside Thunderbike: ’88 Suzuki GSX-R1100 Racer",
+            "evidence": "正文解释早期GSX-R的Slabside/Slabby昵称源自座位下大块侧板，并明确1988 J是1100第一代最后年份。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "Slabby",
+            "language": "en",
+            "region": "GB",
+            "scope": "GSX-R1100 第一代 G/H/J (1986–1988); 与同期GSX-R750共享",
+            "source_url": "https://www.bikebound.com/2023/04/06/slabside/",
+            "source_title": "Slabside Thunderbike: ’88 Suzuki GSX-R1100 Racer",
+            "evidence": "正文解释早期GSX-R的Slabside/Slabby昵称源自座位下大块侧板，并明确1988 J是1100第一代最后年份。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "Slingshot",
+            "language": "en",
+            "region": "US",
+            "scope": "GSX-R1100 第二代；本来源具体核实1989 K",
+            "source_url": "https://raresportbikesforsale.com/literally-found-barn-1989-suzuki-gsx-r1100-sale/",
+            "source_title": "Literally Found in a Barn: 1989 Suzuki GSX-R1100 for Sale",
+            "evidence": "正文将1989 GSX-R1100K称为Slingshot，并明确第二代昵称来自Mikuni Slingshot化油器，未泛化到全部年份。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:gsx-r125",
@@ -27230,7 +27364,19 @@
         "status": "current",
         "years": "1999–present",
         "note": "645cc 90度V缸，新手友好，改装潜力大，铃木MSF教官指定用车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Curvy",
+            "language": "en",
+            "region": "GB",
+            "scope": "第一代化油器 SV650（1999–2002）",
+            "source_url": "https://www.laguna.co.uk/suzuki/news/the-suzuki-sv650-two-decades-and-counting",
+            "source_title": "The Suzuki SV650 - Two decades and counting",
+            "evidence": "铃木经销商历史文章把第一代化油器SV650的曲面外观与Curvy昵称明确关联，区分后代与Gladius。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:suzuki:swish-125",
@@ -28910,7 +29056,19 @@
           "source_title": "Reasons to Ride the Tiger 900",
           "source_url": "https://www.triumphmotorcycles.com/motorcycles/adventure/tiger-900/reasons-to-ride",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "Bathtub",
+            "language": "en",
+            "region": "GB",
+            "scope": "Tiger T110 后期配后轮包覆整流罩版本；约1959–1961",
+            "source_url": "https://en.wikipedia.org/wiki/Triumph_Tiger_T110",
+            "source_title": "Triumph Tiger T110",
+            "evidence": "正文明确T110后期采用源自3TA的后包覆车体，该外形获得Bathtub昵称；没有泛化至最初无包覆版本。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:triumph:tiger-1200-alpine-desert",
@@ -29234,7 +29392,19 @@
         "status": "discontinued",
         "years": "1956–1968",
         "note": "650cc单化油器双缸，在美国西部越野赛事中赢得'沙漠雪橇'美名",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "The Desert Sled",
+            "language": "en",
+            "region": "US",
+            "scope": "TR6 Trophy 历史美国沙漠越野语境；与同类改装越野车共享称呼",
+            "source_url": "https://silodrome.com/triumph-tr6-trophy-desert-sled-motorcycle/",
+            "source_title": "1960 Triumph TR6 Trophy – The Iconic Desert Sled",
+            "evidence": "正文开头直接确认TR6 Trophy的The Desert Sled昵称，随后说明其越野赛事和沙漠比赛背景；不作为现代官方车型名。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:triumph:trident-660",
@@ -29757,7 +29927,29 @@
           "source_title": "Vespa Primavera",
           "source_url": "https://www.piaggiogroup.com/en/archive/press-releases/vespa-primavera",
           "canonical_name_column": "en"
-        }
+        },
+        "nicknames": [
+          {
+            "name": "雙拉勾px",
+            "language": "zh-TW",
+            "region": "TW",
+            "scope": "台灣市場後期P150X；左右側蓋以拉勾固定版本",
+            "source_url": "https://alandada.blogspot.com/2021/10/p-seriespx2.html",
+            "source_title": "P series：台灣PX聖經(2)",
+            "evidence": "台灣車友詳解明確說後期P150X的兩側蓋固定方式，使這一代被國內玩家稱為雙拉勾px，並與PX150E分開。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "奶奶箱P150X",
+            "language": "zh-TW",
+            "region": "TW",
+            "scope": "台灣市場初期P150X；細扁長前置小箱版本",
+            "source_url": "https://alandada.blogspot.com/2021/10/p-seriespx2.html",
+            "source_title": "P series：台灣PX聖經(2)",
+            "evidence": "同篇正文解釋初期P150X的特殊小前箱被戲稱奶奶箱，並以奶奶箱P150X/奶奶箱PX稱呼該台灣獨有版本。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:vespa:pk-125",
@@ -31091,7 +31283,19 @@
         "status": "current",
         "years": "1982–present",
         "note": "49cc轻踏板，日本本土与东南亚畅销40余年，国内称巧格，改装文化浓厚",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "checked_at": "2026-12-12",
+            "name": "ペリカンジョグ",
+            "scope": "初代 JOG（1983–1984）",
+            "source_url": "https://young-machine.com/2026/11/05/764858/",
+            "source_title": "ヤマハの初代JOGがオークションに出品！",
+            "evidence": "正文明确说前罩与前挡泥板一体的尖嘴造型，后来被车迷称作ペリカンジョグ。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:majesty-400",
@@ -31290,7 +31494,19 @@
         "status": "current",
         "years": "1981–present",
         "note": "49cc二冲程儿童越野车，全球销量最大的儿童摩托，初学者神器",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "P-Dub",
+            "language": "en",
+            "region": "US",
+            "scope": "PW50",
+            "source_url": "https://magazine.americanmotorcyclist.com/13339/forty-years-of-yamaha-pw50/",
+            "source_title": "Forty Years of Yamaha PW50",
+            "evidence": "美国摩托车协会杂志正文区分旧YZinger商品名与现今PW50简称P-Dub。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:r5",
@@ -31753,7 +31969,19 @@
         "status": "current",
         "years": "1987–present",
         "note": "196cc单缸+肥厚越野胎，复古玩乐型两用车，美国市场长青经典",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "checked_at": "2026-12-12",
+            "name": "ティーダブ",
+            "scope": "TW200",
+            "source_url": "https://young-machine.com/2023/11/08/484575/",
+            "source_title": "一度見たら忘れないかも 個性派バイクアルバム【斬新なカタチ編】",
+            "evidence": "TW200独立小节说明1990年代后半以ティーダブ爱称流行于街头改装圈。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:tz750",
@@ -31804,7 +32032,19 @@
         "status": "discontinued",
         "years": "1986–1995",
         "note": "249cc二冲程跑车，由并列双缸发展到90度V型双缸，搭载YPVS可变排气，二冲程仿赛巅峰之作",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "checked_at": "2026-12-12",
+            "name": "サンマ",
+            "scope": "TZR250 3MA（1989–1990，后方排气）",
+            "source_url": "https://motor-fan.jp/article/1507942/",
+            "source_title": "ヤマハTZR250後方排気の真実",
+            "evidence": "正文明确把型式3MA的前吸气后排气TZR250称作サンマ。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:vino",
@@ -32003,7 +32243,19 @@
         "status": "discontinued",
         "years": "1981–1985",
         "note": "745cc风冷四缸，XJ系列准公升级，Maxim巡航版低把手设计，80年代中量级主力",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ペケジェイ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "XJ 系列（XJ750E）",
+            "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/xj750e/story/",
+            "source_title": "XJ750E 開発ストーリー | ヤマハ発動機",
+            "evidence": "雅马哈官方XJ750E开发史明确回顾XJ系列以ペケジェイ爱称为车迷喜爱，并区分其后继XJR。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:xj900",
@@ -32144,7 +32396,19 @@
         "status": "discontinued",
         "years": "1970–1972",
         "note": "653cc风冷四冲程并列双缸，雅马哈首款量产四冲程街车，XS650前身，借鉴英国BSA技术",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "language": "ja",
+            "region": "JP",
+            "checked_at": "2026-12-12",
+            "name": "ペケエス",
+            "scope": "XS-1",
+            "source_url": "https://global.yamaha-motor.com/jp/design_technology/design/motordesign-history/history/from1965/",
+            "source_title": "1965年－1974年 | YAMAHA MOTOR DESIGN",
+            "evidence": "雅马哈官方设计史XS-1段落明确回顾用户以ペケエス爱称亲近该车。"
+          }
+        ]
       },
       {
         "id": "model:yamaha:xs1100",
@@ -32698,7 +32962,19 @@
         "status": "discontinued",
         "years": "1963–1964",
         "note": "246cc二冲程并列双缸，YDS系列首作，搭载Autolube自动分离润滑系统，1960年代雅马哈运动车先驱",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "エスワン",
+            "language": "ja",
+            "region": "JP",
+            "scope": "YDS-1",
+            "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+            "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+            "evidence": "YDS-1历史正文明确称其爱称エスワン，年次改良段落也沿用。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:yds-2",
@@ -32715,7 +32991,19 @@
         "status": "discontinued",
         "years": "1964–1967",
         "note": "YDS-1改进版，246cc二冲程并列双缸，改进悬挂与制动，YDS-3的前身",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "エスツー",
+            "language": "ja",
+            "region": "JP",
+            "scope": "YDS2（1962年以降）",
+            "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+            "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+            "evidence": "YDS车系历史正文在YDS2(152)小节明确注明通称エスツー，和YDS1、YDS3逐代区分。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:yds-3",
@@ -32732,7 +33020,19 @@
         "status": "discontinued",
         "years": "1964–1969",
         "note": "246cc二冲程并列双缸，搭载世界首款二冲程自动分离润滑系统（Autolube），1960年代雅马哈运动车代表",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "エスサン",
+            "language": "ja",
+            "region": "JP",
+            "scope": "YDS3（1964年以降）",
+            "source_url": "https://bike-lineage.org/yamaha/tzr250/yds.html",
+            "source_title": "250S/YDS-1(150) -Since1959- | バイクの系譜",
+            "evidence": "YDS车系历史正文在YDS3(156)小节明确注明通称エスサン，并说明1964年换代。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:yamaha:yr-1",
