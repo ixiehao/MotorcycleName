@@ -9,7 +9,7 @@
 ## 0. 覆盖概览
 
 - 品牌: **90**
-- 车型: **1596**
+- 车型: **1597**
 - 级别分类子类: **41**
 - 术语条目: **116**
 - 跨市场异名: **77**
@@ -1916,7 +1916,7 @@
 | model:sundiro-honda:rx125 | RX125 | 裂行RX125 踏板车 | 裂行RX125 踏板車 | RX125 | class:disp:125cc | body:scooter | pt:ice | current | 2017–present | 新大洲本田裂行RX125，125cc运动风格踏板车，外观锐利动感，当红合资踏板之一 |
 | model:sundiro-honda:wave110 | Wave 110 | Wave110 弯梁车 | Wave110 彎梁車 | ウェーブ110 | class:disp:125cc | body:underbone | pt:ice | current | 2010–present | 新大洲本田Wave110弯梁车，本田经典弯梁平台，省油耐用，城乡通勤利器 |
 
-### 4.Suzuki (129款)
+### 4.Suzuki (130款)
 
 | ID | English | 简体中文 | 繁體中文 | 日本語 | 级别 | 车身 | 动力 | 状态 | 生产年份 | 备注 |
 |----|---------|----------|----------|--------|------|------|------|------|----------|------|
@@ -2023,6 +2023,7 @@
 | model:suzuki:saluto-125 | Saluto 125 | Saluto 125 复古踏板 | Saluto 125 復古速克達 | Saluto 125 | class:disp:125cc | body:scooter | pt:ice | current | 2020–present | 台湾铃木Saluto 125，认证型号UC125DA，124cc气冷单缸CVT；2020年2月在台湾上市。 |
 | model:suzuki:sp370 | SP370 | SP370 单缸越野两用车 | SP370 單缸越野兩用車 | SP370 | class:disp:400cc | body:enduro | pt:ice | discontinued | 1978–1981 | 367cc风冷单缸越野两用车，DR系列前身，结构简单皮实耐造 |
 | model:suzuki:sui-125 | SUI 125 | SUI 125 踏板车 | SUI 125 速克達 | SUI 125 | class:disp:125cc | body:scooter | pt:ice | current | 2023–present | 台湾铃木SUI 125，认证型号UQ125DA，124cc气冷单缸CVT；2023年3月在台湾上市。 |
+| model:suzuki:sv-7gx | SV-7GX | SV-7GX 跨界旅行车 | SV-7GX 跨界休旅 | SV-7GX | class:disp:750cc | body:sport-touring | pt:ice | current | 2026–present | 645cc液冷V型双缸跨界旅行车型；2025年EICMA公布，2026年起销售。台湾铃木于2026年7月8日发表上市，非仅有展示概念的车型。 |
 | model:suzuki:sv650 | SV650 | SV650 V缸街车 | SV650 V缸街車 | SV650 | class:disp:600cc | body:naked | pt:ice | current | 1999–present | 645cc 90度V缸，新手友好，改装潜力大，铃木MSF教官指定用车 |
 | model:suzuki:swish-125 | Swish 125 | Swish 125 踏板车 | Swish 125 速克達 | スウィッシュ125 | class:disp:125cc | body:scooter | pt:ice | current | 2018–present | 台湾铃木Swish 125，认证型号UG125DA，124cc气冷单缸CVT；2018年3月在台湾上市。 |
 | model:suzuki:t20-super-six | T20 Super Six | T20 Super Six 二冲程跑车 | T20 Super Six 二衝程跑車 | T20 スーパーシックス | class:disp:250cc | body:sport | pt:ice | discontinued | 1965–1967 | 247cc风冷二冲程并列双缸，X6 Hustler的前身，六档变速器，六十年代铃木运动车代表作 |
@@ -2532,22 +2533,35 @@
 | model:bmw:r-1250-gs-adventure | [水鸟](https://m.58moto.com/news/8198739) (zh-CN, CN) |
 | model:bmw:s-1000-rr | [双R](https://www.autohome.com.cn/news/202308/1287650.html) (zh-CN, CN) |
 | model:bsa:gold-star-dbd34 | [Goldie](https://www.motorcycleclassics.com/classic-british-motorcycles/bsa-gold-star-zmmz11sozraw/) (en, US, Classic Gold Star DBD34) |
+| model:bultaco:alpina-350 | [Alp](https://magazine.cycleworld.com/article/1975/7/1/bultaco-alpina-350) (en, US, Alpina 350 (1975-era)) |
 | model:cfmoto:250sr | [漏油风](https://m.58moto.com/news/9152536) (zh-CN, CN, 早期250SR的历史绰号；非现款故障结论) |
+| model:cz:cz-250-motocross | [Coffin Tank](https://silodrome.com/cz-coffin-tank-motocross-racer/) (en, US, CZ 250 motocross (1973 coffin-shaped tank)) |
+| model:cz:cz-400-motocross | [Coffin Tank](https://silodrome.com/cz-coffin-tank-motocross-racer/) (en, US, CZ 400 motocross (1973 coffin-shaped tank)) |
+| model:ducati:750-super-sport | [Green Frame](https://www.ducati750ss.com/750ss-history) (en, US, 750 Super Sport (1974)) |
+| model:haojue:dks150-2025 | [DK王](https://m.58moto.com/news/11535065) (zh-CN, CN, DKS150 (2025 ABS)) |
 | model:haojue:gsx250r | [小小R](https://m.58moto.com/news/11360839) (zh-CN, CN, 豪爵铃木GSX250R，与Suzuki条目属于同一车型的重复品牌记录) |
+| model:harley-davidson:knucklehead-el | [Knucklehead](https://nationalmcmuseum.org/2020/08/07/1936-harley-davidson-el-knucklehead/) (en, US, 1936 年 EL；源于摇臂室外观的历史昵称) |
+| model:harley-davidson:wla | [Liberator](https://theveteransmuseum.org/the-liberator-1942-harley-davidson-the-ride-of-soldiers-liberating-occupied-europe/) (en, US, WLA military model) |
 | model:honda:cb1300sf | [十三姨](https://m.58moto.com/news/8410182) (zh-CN, CN, CB1300) |
 | model:honda:cb400f | [ヨンフォア](https://www.bikebros.co.jp/catalog/1/7_14/2386/) (ja, JP, CB400FOUR (1974 air-cooled original)) |
+| model:honda:cbr250rr | [ニダボ](https://ascii.jp/elem/000/004/021/4021028/2/) (ja, JP, CBR250RR) |
 | model:honda:cbr400rr | [Baby Blade](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR400RR (1992-era)) |
 | model:honda:cbr600f | [Jelly mould](https://www.visordown.com/features/top-10-best-honda-cbr-models) (en, GB, CBR600F first generation (1987–1990)) |
 | model:honda:cx500 | [Plastic Maggot](https://www.pistonheads.com/gassing/topic.asp?f=74&h=0&i=0&t=637323) (en, GB) |
+| model:honda:helix-cn250 | [本田大船](https://m.58moto.com/news/7214855) (zh-CN, CN, Honda CN250 / FUSION250 原厂车型); [本田艇王](https://m.58moto.com/news/7214855) (zh-CN, CN, Honda CN250 / FUSION250 原厂车型) |
+| model:honda:nt650-deauville | [Dullville](https://www.bennetts.co.uk/bikesocial/reviews/bikes/honda/nt650v-deauville-1998-used-review) (en, GB, NT650V Deauville (1998–2006); historical teasing nickname) |
 | model:ktm:1290-super-adventure-r | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
 | model:ktm:1290-super-adventure-s | [大野驴](https://m.58moto.com/news/10904162?share=1) (zh-CN, CN, 1290 Super Adventure family (S/R)) |
 | model:kawasaki:h2-750 | [Widow Maker](https://www.bennetts.co.uk/bikesocial/news-and-views/news/archive/history-of-kawasaki-h2) (en, GB, H2 750 Mach IV (1972–1975)) |
 | model:kawasaki:ninja-250-400 | [忍4](https://m.58moto.com/news/9152536) (zh-CN, CN, Ninja 400) |
 | model:kawasaki:ninja-zx-14r | [六眼魔神](https://www.sohu.com/a/335190172_221890) (zh-CN, CN) |
+| model:kawasaki:w1 | [ダブワン](https://trilltrill.jp/articles/4658764) (ja, JP, W1) |
 | model:kawasaki:z1000-2003 | [大蟒蛇](https://m.58moto.com/news/10845309) (zh-CN, CN, Z1000 (2014-generation styling)) |
 | model:kawasaki:zx-10r-zx-10rr | [大牛](https://www.2smoto.cn/huifu/830.html) (zh-CN, CN, ZX-10R) |
 | model:kawasaki:zx-6r-636 | [小牛](https://m.58moto.com/news/10747163) (zh-CN, CN, ZX-6R (636cc)) |
+| model:matchless:g50 | [Golden Eagle](https://silodrome.com/matchless-g50/) (en, GB, G50) |
 | model:norton:commando-750 | [Yellow Peril](https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/) (en, GB, Commando 750 Production Racer only (1970–1972)) |
+| model:norton:international-model-30 | [Cammy Norton](https://www.carandclassic.com/auctions/1950-norton-international-model-30-nvWBG4) (en, GB, International Model 30) |
 | model:royal-enfield:continental-gt-535 | [Conti GT](https://www.rushlane.com/royal-enfield-continental-gt-abs-launch-12179449.html) (en, IN, Continental GT 535) |
 | model:royal-enfield:continental-gt-650 | [Conti GT](https://www.autocarindia.com/bike-reviews-amp/royal-enfield-continental-gt-650-bs6-it-only-gets-better-423962) (en, IN, Continental GT 650) |
 | model:royal-enfield:himalayan-450 | [Himmy](https://www.irishnews.com/life/long-term-report-can-the-royal-enfield-himalayan-450-live-up-to-its-name-P3JIKZMBTRPH3KZRXQDEENS6XI/) (en, GB, Himalayan 450) |

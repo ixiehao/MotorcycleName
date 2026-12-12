@@ -208,6 +208,21 @@
       ]
     },
     {
+      "id": "model:bultaco:alpina-350",
+      "aliases": [
+        {
+          "name": "Alp",
+          "language": "en",
+          "region": "US",
+          "scope": "Alpina 350 (1975-era)",
+          "source_url": "https://magazine.cycleworld.com/article/1975/7/1/bultaco-alpina-350",
+          "source_title": "Bultaco Alpina 350 — Cycle World, July 1975",
+          "evidence": "同期路试正文明确说明核心Bultaco车友亲切称Alpina为Alp，文章具体试驾350车型。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:cfmoto:250sr",
       "aliases": [
         {
@@ -223,6 +238,66 @@
       ]
     },
     {
+      "id": "model:cz:cz-250-motocross",
+      "aliases": [
+        {
+          "name": "Coffin Tank",
+          "language": "en",
+          "region": "US",
+          "scope": "CZ 250 motocross (1973 coffin-shaped tank)",
+          "source_url": "https://silodrome.com/cz-coffin-tank-motocross-racer/",
+          "source_title": "Still In Its Factory Crate: A 1973 CZ Coffin Tank Motocross Racer — Silodrome",
+          "evidence": "正文图片说明明确展示1973年250cc Coffin Tank CZ；昵称适用该油箱代际。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:cz:cz-400-motocross",
+      "aliases": [
+        {
+          "name": "Coffin Tank",
+          "language": "en",
+          "region": "US",
+          "scope": "CZ 400 motocross (1973 coffin-shaped tank)",
+          "source_url": "https://silodrome.com/cz-coffin-tank-motocross-racer/",
+          "source_title": "Still In Its Factory Crate: A 1973 CZ Coffin Tank Motocross Racer — Silodrome",
+          "evidence": "正文明确把1973年400cc CZ称为Coffin Tank，并说明方角油箱得名。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:ducati:750-super-sport",
+      "aliases": [
+        {
+          "name": "Green Frame",
+          "language": "en",
+          "region": "US",
+          "scope": "750 Super Sport (1974)",
+          "source_url": "https://www.ducati750ss.com/750ss-history",
+          "source_title": "750SS History — Ducati 750SS Collection",
+          "evidence": "车型历史正文说明1974年750SS的蓝绿色车架形成Green Frame昵称。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:haojue:dks150-2025",
+      "aliases": [
+        {
+          "name": "DK王",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "DKS150 (2025 ABS)",
+          "source_url": "https://m.58moto.com/news/11535065",
+          "source_title": "豪爵DKS150 ABS版上市了，升级博世单前ABS和USB充电接口，售价11380",
+          "evidence": "2025年车型资讯正文直接说明DKS150的外号是DK王。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:haojue:gsx250r",
       "aliases": [
         {
@@ -233,6 +308,36 @@
           "source_url": "https://m.58moto.com/news/11360839",
           "source_title": "通勤好车当然选小小R喽",
           "evidence": "GSX250R认证车主文章称豪爵铃木GSX250R人送外号小小R；仓库另有model:suzuki:gsx250r，需保留跨记录一致性。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:harley-davidson:knucklehead-el",
+      "aliases": [
+        {
+          "name": "Knucklehead",
+          "language": "en",
+          "region": "US",
+          "scope": "1936 年 EL；源于摇臂室外观的历史昵称",
+          "source_url": "https://nationalmcmuseum.org/2020/08/07/1936-harley-davidson-el-knucklehead/",
+          "source_title": "1936 Harley-Davidson EL “Knucklehead” — National Motorcycle Museum",
+          "evidence": "博物馆介绍1936年EL时明确解释此昵称源自鼓起的摇臂室外形。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:harley-davidson:wla",
+      "aliases": [
+        {
+          "name": "Liberator",
+          "language": "en",
+          "region": "US",
+          "scope": "WLA military model",
+          "source_url": "https://theveteransmuseum.org/the-liberator-1942-harley-davidson-the-ride-of-soldiers-liberating-occupied-europe/",
+          "source_title": "The Liberator 1942 Harley-Davidson — Veterans History Museum of the Carolinas",
+          "evidence": "博物馆介绍明确将Liberator昵称与二战军用WLA对应，并另将馆藏单车自用名Trixie区分。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -263,6 +368,21 @@
           "source_url": "https://www.bikebros.co.jp/catalog/1/7_14/2386/",
           "source_title": "ホンダ CB400FOUR 新登場 (1974年) の型式・スペック",
           "evidence": "BikeBros 1974车款页面指出后世ヨンフォア狭义指这款原始CB400FOUR；排除1997同名车款。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:cbr250rr",
+      "aliases": [
+        {
+          "name": "ニダボ",
+          "language": "ja",
+          "region": "JP",
+          "scope": "CBR250RR",
+          "source_url": "https://ascii.jp/elem/000/004/021/4021028/2/",
+          "source_title": "Honda CBR250RRがビッグマイナーチェンジしたのでキャッシュレスで注文！ — ASCII.jp",
+          "evidence": "2020年购车报道明确括注ニダボ为CBR250RR的爱称。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -312,6 +432,46 @@
       ]
     },
     {
+      "id": "model:honda:helix-cn250",
+      "aliases": [
+        {
+          "name": "本田大船",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Honda CN250 / FUSION250 原厂车型",
+          "source_url": "https://m.58moto.com/news/7214855",
+          "source_title": "本田上世纪八十年代有款经典车型，因坐垫宽大，被称为移动大沙发",
+          "evidence": "正文以原产日本的本田FUSION250/CN250为对象，明确列出国内摩友使用的大船、艇王等称呼，并与国产衍生车型区分。",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "name": "本田艇王",
+          "language": "zh-CN",
+          "region": "CN",
+          "scope": "Honda CN250 / FUSION250 原厂车型",
+          "source_url": "https://m.58moto.com/news/7214855",
+          "source_title": "本田上世纪八十年代有款经典车型，因坐垫宽大，被称为移动大沙发",
+          "evidence": "正文以原产日本的本田FUSION250/CN250为对象，明确列出国内摩友使用的大船、艇王等称呼，并与国产衍生车型区分。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:honda:nt650-deauville",
+      "aliases": [
+        {
+          "name": "Dullville",
+          "language": "en",
+          "region": "GB",
+          "scope": "NT650V Deauville (1998–2006); historical teasing nickname",
+          "source_url": "https://www.bennetts.co.uk/bikesocial/reviews/bikes/honda/nt650v-deauville-1998-used-review",
+          "source_title": "Honda NT650V Deauville (1998-2006) - Review & Buying Guide",
+          "evidence": "英国购车指南正文明确说该称呼自1998年上市起用于NT650V，随后说明车型实际用途与长处；属于历史调侃称呼。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:kawasaki:h2-750",
       "aliases": [
         {
@@ -351,6 +511,21 @@
           "source_url": "https://www.sohu.com/a/335190172_221890",
           "source_title": "一代传奇告别，川崎六眼魔神ZX-14R将迎来退役，H2 SX系列接棒！",
           "evidence": "文章明确说明国内因车头灯组布局数量而赠予ZX-14R/ZZR1400该昵称。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:kawasaki:w1",
+      "aliases": [
+        {
+          "name": "ダブワン",
+          "language": "ja",
+          "region": "JP",
+          "scope": "W1",
+          "source_url": "https://trilltrill.jp/articles/4658764",
+          "source_title": "ペケジェー、ゼックス、ジスペケ…なぜこう呼ぶ？バイクの“俗称”に見るストリート文化",
+          "evidence": "正文把ダブワン明确列为川崎W1的俗称，说明来自正式读音ダブリューワン的缩略。",
           "checked_at": "2026-12-12"
         }
       ]
@@ -431,6 +606,21 @@
       ]
     },
     {
+      "id": "model:matchless:g50",
+      "aliases": [
+        {
+          "name": "Golden Eagle",
+          "language": "en",
+          "region": "GB",
+          "scope": "G50",
+          "source_url": "https://silodrome.com/matchless-g50/",
+          "source_title": "Matchless G50 Racing Motorcycle",
+          "evidence": "正文明确说明G50金色镁合金曲轴箱与凸轮链盖带来Golden Eagle昵称，并持续沿用。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "model:norton:commando-750",
       "aliases": [
         {
@@ -441,6 +631,21 @@
           "source_url": "https://www.motorcycleclassics.com/classic-british-motorcycles/norton-commando-production-racer-zm0z13ndzbea/",
           "source_title": "Yellow Peril: Norton Commando Production Racer — Motorcycle Classics",
           "evidence": "正文说明黄色车身的Production Racer获得此历史外号，不能泛用于普通Commando750。",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "model:norton:international-model-30",
+      "aliases": [
+        {
+          "name": "Cammy Norton",
+          "language": "en",
+          "region": "GB",
+          "scope": "International Model 30",
+          "source_url": "https://www.carandclassic.com/auctions/1950-norton-international-model-30-nvWBG4",
+          "source_title": "1950 Norton International Model 30 For Sale By Auction",
+          "evidence": "1950年Model30拍卖介绍正文明确称Cammy Norton为International的昵称，解释骑士对该系列的喜爱。",
           "checked_at": "2026-12-12"
         }
       ]

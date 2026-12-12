@@ -18,7 +18,7 @@
       "glossary_categories": 10,
       "glossary_terms": 116,
       "brands": 90,
-      "models": 1596,
+      "models": 1597,
       "cross_market_aliases": 77
     },
     "sources": [
@@ -7755,7 +7755,19 @@
         "status": "discontinued",
         "years": "1973–1977",
         "note": "350cc二冲程trail越野车，Alpina系列加大排量版本，兼顾off-road与长途骑行",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Alp",
+            "language": "en",
+            "region": "US",
+            "scope": "Alpina 350 (1975-era)",
+            "source_url": "https://magazine.cycleworld.com/article/1975/7/1/bultaco-alpina-350",
+            "source_title": "Bultaco Alpina 350 — Cycle World, July 1975",
+            "evidence": "同期路试正文明确说明核心Bultaco车友亲切称Alpina为Alp，文章具体试驾350车型。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:bultaco:astro-250",
@@ -8787,7 +8799,19 @@
         "status": "discontinued",
         "years": "1964–1977",
         "note": "CZ经典二冲程越野赛车（968/980型），246cc单缸，1960年代Joël Robert等车手驾驶CZ多次夺得250cc世界越野锦标赛冠军",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Coffin Tank",
+            "language": "en",
+            "region": "US",
+            "scope": "CZ 250 motocross (1973 coffin-shaped tank)",
+            "source_url": "https://silodrome.com/cz-coffin-tank-motocross-racer/",
+            "source_title": "Still In Its Factory Crate: A 1973 CZ Coffin Tank Motocross Racer — Silodrome",
+            "evidence": "正文图片说明明确展示1973年250cc Coffin Tank CZ；昵称适用该油箱代际。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:cz:cz-250-motocross-520",
@@ -8889,7 +8913,19 @@
         "status": "discontinued",
         "years": "1974–1983",
         "note": "CZ大排量二冲程越野赛车，实际排量380cc（981/514型）以400名义出口，动力强劲，为1970年代欧洲越野主力车型之一",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Coffin Tank",
+            "language": "en",
+            "region": "US",
+            "scope": "CZ 400 motocross (1973 coffin-shaped tank)",
+            "source_url": "https://silodrome.com/cz-coffin-tank-motocross-racer/",
+            "source_title": "Still In Its Factory Crate: A 1973 CZ Coffin Tank Motocross Racer — Silodrome",
+            "evidence": "正文明确把1973年400cc CZ称为Coffin Tank，并说明方角油箱得名。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:cz:cz-500",
@@ -9343,7 +9379,19 @@
         "status": "discontinued",
         "years": "1973–1974",
         "note": "1974年量产仅401台，杜卡迪最具收藏价值的经典，直接脱胎于Imola赛车，挽救了濒临破产的杜卡迪",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Green Frame",
+            "language": "en",
+            "region": "US",
+            "scope": "750 Super Sport (1974)",
+            "source_url": "https://www.ducati750ss.com/750ss-history",
+            "source_title": "750SS History — Ducati 750SS Collection",
+            "evidence": "车型历史正文说明1974年750SS的蓝绿色车架形成Green Frame昵称。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:ducati:851",
@@ -10589,7 +10637,19 @@
         "status": "current",
         "years": "2025–present",
         "note": "豪爵2025款150cc跨骑街车，2025年5月上市，139kg轻量化车身配16.5L大油箱，超长续航，主打实用通勤与载货",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "DK王",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "DKS150 (2025 ABS)",
+            "source_url": "https://m.58moto.com/news/11535065",
+            "source_title": "豪爵DKS150 ABS版上市了，升级博世单前ABS和USB充电接口，售价11380",
+            "evidence": "2025年车型资讯正文直接说明DKS150的外号是DK王。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:haojue:dl250",
@@ -11242,7 +11302,19 @@
         "status": "discontinued",
         "years": "1936–1947",
         "note": "哈雷首款顶置气门V型双缸车型，61立方英寸发动机，因汽缸盖形似指节得名，奠定哈雷大排量V缸王朝",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Knucklehead",
+            "language": "en",
+            "region": "US",
+            "scope": "1936 年 EL；源于摇臂室外观的历史昵称",
+            "source_url": "https://nationalmcmuseum.org/2020/08/07/1936-harley-davidson-el-knucklehead/",
+            "source_title": "1936 Harley-Davidson EL “Knucklehead” — National Motorcycle Museum",
+            "evidence": "博物馆介绍1936年EL时明确解释此昵称源自鼓起的摇臂室外形。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:harley-davidson:knucklehead-fl",
@@ -11667,7 +11739,19 @@
         "status": "discontinued",
         "years": "1939–1945, 1949–1952",
         "note": "45立方英寸（740cc）侧阀V缸，二战美军制式军用摩托车，产量逾七万辆，战争年代传奇车型",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Liberator",
+            "language": "en",
+            "region": "US",
+            "scope": "WLA military model",
+            "source_url": "https://theveteransmuseum.org/the-liberator-1942-harley-davidson-the-ride-of-soldiers-liberating-occupied-europe/",
+            "source_title": "The Liberator 1942 Harley-Davidson — Veterans History Museum of the Carolinas",
+            "evidence": "博物馆介绍明确将Liberator昵称与二战军用WLA对应，并另将馆藏单车自用名Trixie区分。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:harley-davidson:xlcr",
@@ -12731,7 +12815,19 @@
         "status": "current",
         "years": "2016–present",
         "note": "250cc并列双缸仿赛，日本/东南亚市场专属，高转速性能取向",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ニダボ",
+            "language": "ja",
+            "region": "JP",
+            "scope": "CBR250RR",
+            "source_url": "https://ascii.jp/elem/000/004/021/4021028/2/",
+            "source_title": "Honda CBR250RRがビッグマイナーチェンジしたのでキャッシュレスで注文！ — ASCII.jp",
+            "evidence": "2020年购车报道明确括注ニダボ为CBR250RR的爱称。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:cbr400rr",
@@ -13597,7 +13693,29 @@
         "status": "discontinued",
         "years": "1986–2007",
         "note": "造型前卫的250cc大踏板，长轴距+大储物箱+电动风挡，80年代设计至今仍个性十足",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "本田大船",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "Honda CN250 / FUSION250 原厂车型",
+            "source_url": "https://m.58moto.com/news/7214855",
+            "source_title": "本田上世纪八十年代有款经典车型，因坐垫宽大，被称为移动大沙发",
+            "evidence": "正文以原产日本的本田FUSION250/CN250为对象，明确列出国内摩友使用的大船、艇王等称呼，并与国产衍生车型区分。",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "name": "本田艇王",
+            "language": "zh-CN",
+            "region": "CN",
+            "scope": "Honda CN250 / FUSION250 原厂车型",
+            "source_url": "https://m.58moto.com/news/7214855",
+            "source_title": "本田上世纪八十年代有款经典车型，因坐垫宽大，被称为移动大沙发",
+            "evidence": "正文以原产日本的本田FUSION250/CN250为对象，明确列出国内摩友使用的大船、艇王等称呼，并与国产衍生车型区分。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:metropolitan",
@@ -13750,7 +13868,19 @@
         "status": "discontinued",
         "years": "1998–2005",
         "note": "647cc V型双缸运动旅行车，全整流罩+轴传动，欧洲市场热销的实用型旅行车",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Dullville",
+            "language": "en",
+            "region": "GB",
+            "scope": "NT650V Deauville (1998–2006); historical teasing nickname",
+            "source_url": "https://www.bennetts.co.uk/bikesocial/reviews/bikes/honda/nt650v-deauville-1998-used-review",
+            "source_title": "Honda NT650V Deauville (1998-2006) - Review & Buying Guide",
+            "evidence": "英国购车指南正文明确说该称呼自1998年上市起用于NT650V，随后说明车型实际用途与长处；属于历史调侃称呼。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:honda:nt700-deauville",
@@ -18929,7 +19059,19 @@
         "status": "discontinued",
         "years": "1966–1975",
         "note": "624cc风冷并列双缸，1966年问世致敬英国车，川崎复古W系列鼻祖",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "ダブワン",
+            "language": "ja",
+            "region": "JP",
+            "scope": "W1",
+            "source_url": "https://trilltrill.jp/articles/4658764",
+            "source_title": "ペケジェー、ゼックス、ジスペケ…なぜこう呼ぶ？バイクの“俗称”に見るストリート文化",
+            "evidence": "正文把ダブワン明确列为川崎W1的俗称，说明来自正式读音ダブリューワン的缩略。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:kawasaki:w2",
@@ -20940,7 +21082,19 @@
         "status": "discontinued",
         "years": "1958–1965",
         "note": "496cc顶置凸轮轴单缸赛车，英国经典赛车之一，在曼岛TT等赛事中战绩辉煌",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Golden Eagle",
+            "language": "en",
+            "region": "GB",
+            "scope": "G50",
+            "source_url": "https://silodrome.com/matchless-g50/",
+            "source_title": "Matchless G50 Racing Motorcycle",
+            "evidence": "正文明确说明G50金色镁合金曲轴箱与凸轮链盖带来Golden Eagle昵称，并持续沿用。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:matchless:g80",
@@ -22370,7 +22524,19 @@
         "status": "discontinued",
         "years": "1932–1939",
         "note": "490cc OHC单缸赛车，曼岛TT常胜车型，1931至1939年间Norton九次高级TT中七次夺冠的主力",
-        "verified": "verified"
+        "verified": "verified",
+        "nicknames": [
+          {
+            "name": "Cammy Norton",
+            "language": "en",
+            "region": "GB",
+            "scope": "International Model 30",
+            "source_url": "https://www.carandclassic.com/auctions/1950-norton-international-model-30-nvWBG4",
+            "source_title": "1950 Norton International Model 30 For Sale By Auction",
+            "evidence": "1950年Model30拍卖介绍正文明确称Cammy Norton为International的昵称，解释骑士对该系列的喜爱。",
+            "checked_at": "2026-12-12"
+          }
+        ]
       },
       {
         "id": "model:norton:international-model-40",
@@ -26820,6 +26986,24 @@
             "checked_at": "2026-12-12"
           }
         ]
+      },
+      {
+        "id": "model:suzuki:sv-7gx",
+        "brand": "Suzuki",
+        "names": {
+          "en": "SV-7GX",
+          "zh-CN": "SV-7GX 跨界旅行车",
+          "zh-TW": "SV-7GX 跨界休旅",
+          "ja": "SV-7GX"
+        },
+        "segment": "class:disp:750cc",
+        "body_style": "body:sport-touring",
+        "powertrain": "pt:ice",
+        "status": "current",
+        "years": "2026–present",
+        "verified": "verified",
+        "note": "645cc液冷V型双缸跨界旅行车型；2025年EICMA公布，2026年起销售。台湾铃木于2026年7月8日发表上市，非仅有展示概念的车型。",
+        "source_url": "https://www.globalsuzuki.com/globalnews/2025/1105.html"
       },
       {
         "id": "model:suzuki:sv650",

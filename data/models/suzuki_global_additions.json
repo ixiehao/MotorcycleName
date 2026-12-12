@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:sv-7gx",
+      "brand": "Suzuki",
+      "names": {"en": "SV-7GX", "zh-CN": "SV-7GX 跨界旅行车", "zh-TW": "SV-7GX 跨界休旅", "ja": "SV-7GX"},
+      "segment": "class:disp:750cc",
+      "body_style": "body:sport-touring",
+      "powertrain": "pt:ice",
+      "status": "current",
+      "years": "2026–present",
+      "verified": "verified",
+      "note": "645cc液冷V型双缸跨界旅行车型；2025年EICMA公布，2026年起销售。台湾铃木于2026年7月8日发表上市，非仅有展示概念的车型。",
+      "source_url": "https://www.globalsuzuki.com/globalnews/2025/1105.html"
+    }
+  ]
+}

@@ -19,7 +19,7 @@ Motorcycle names are notoriously inconsistent across markets: the same model shi
 | 项目 / Item | 数量 / Count |
 |---|---|
 | 品牌 / Brands | 90（15 个国家与地区 / 15 countries & regions） |
-| 车型 / Models | 1,596 |
+| 车型 / Models | 1,597 |
 | 分类 / Classes | 41（排量、欧盟驾照、日本分类、车身形式、动力类型 / displacement, EU license, JP category, body style, powertrain） |
 | 术语 / Glossary | 116 条（赛事、安全、电控 / racing, safety, electronics） |
 | 跨市场异名 / Cross-market aliases | 77 |

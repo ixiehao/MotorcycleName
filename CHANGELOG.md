@@ -10,6 +10,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and this proj
 
 补齐台湾铃木 Saluto 125、SUI 125、Swish 125、NEX 125；UY/UU/UE/US125 按 Suzuki 品牌检索，并保留济南轻骑铃木制造商信息及原有车型 ID。逐车检索记录随核验批次持续更新。
 
+继续补充铃木 SV-7GX，交叉核验全球首发公告与台湾上市资料；逐车昵称审计同步纳入新增车型。
+
 补充可追溯的地区民间昵称，记录来源、核验日期和适用代际；官网按昵称原文语言分栏显示并支持搜索。全量车型审计区分已核实昵称与仍待逐车检索的条目。
 
 Added sourced regional nicknames with review dates and generation scopes, searchable and displayed in their original-language columns. The audit distinguishes supported nicknames from models awaiting individual research.
