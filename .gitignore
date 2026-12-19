@@ -1,6 +1,9 @@
 # macOS
 .DS_Store
 
+# Sibling project assets (never tracked)
+../github-intro-cover/
+
 # Python
 __pycache__/
 *.pyc
