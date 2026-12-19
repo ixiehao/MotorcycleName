@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:ducati:diavel-v4-rs",
+      "summary": {
+        "en": "Ducati says Diavel comes from the Bolognese-dialect word for “devil”; an engineer’s remark made it the project nickname.",
+        "zh-CN": "杜卡迪称，Diavel 源自博洛尼亚方言中的“魔鬼”；工程师看见原型车后的感叹让它成为项目昵称。",
+        "zh-TW": "杜卡迪稱，Diavel 源自波隆那方言中的「魔鬼」；工程師看見原型車後的感嘆讓它成為專案暱稱。",
+        "ja": "ドゥカティによると、Diavel はボローニャ方言の「悪魔」に由来し、試作車を見た技術者の一言が開発中の呼び名になりました。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Diavel",
+      "source_url": "https://mediahouse.ducati.com/ducati-diavel-388182",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:xdiavel",
+      "summary": {
+        "en": "Ducati says the X in XDiavel stands for the fusion of the cruiser world and Ducati’s sporty world.",
+        "zh-CN": "杜卡迪称，XDiavel 中的 X 代表巡航车世界与杜卡迪运动基因的融合。",
+        "zh-TW": "杜卡迪稱，XDiavel 中的 X 代表巡航車世界與杜卡迪運動基因的融合。",
+        "ja": "ドゥカティによると、XDiavel の X はクルーザーの世界とドゥカティのスポーツ性を融合することを表します。"
+      },
+      "source_language": "en",
+      "source_title": "Production of the XDiavel gets started in Bologna",
+      "source_url": "https://mediahouse.ducati.com/production-of-the-xdiavel-gets-started-in-bologna/?lang=eng",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:aprilia:tuareg-660-rally",
+      "summary": {
+        "en": "Aprilia’s official Tuareg 660 page connects the name with the Tuareg people and the model’s rally-adventure identity.",
+        "zh-CN": "Aprilia 官方将 Tuareg 与图阿雷格游牧民族及车型的拉力、探险定位联系起来。",
+        "zh-TW": "Aprilia 官方將 Tuareg 與圖阿雷格遊牧民族及車款的拉力、探險定位連結起來。",
+        "ja": "Aprilia公式ページは、Tuareg の名をトゥアレグの人々と、モデルのラリー・冒険志向に結び付けています。"
+      },
+      "source_language": "it",
+      "source_title": "Explore Tuareg 660 — Il significato di Tuareg 660",
+      "source_url": "https://www.aprilia.com/it_IT/explore-tuareg-660/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:multistrada-v4-rs",
+      "summary": {
+        "en": "Ducati explains Multistrada as Italian for “multi-road,” reflecting its on-road and off-road versatility.",
+        "zh-CN": "杜卡迪将 Multistrada 解释为意大利语“多路”，对应其兼顾公路与越野的设计。",
+        "zh-TW": "杜卡迪將 Multistrada 解釋為義大利語「多路」，對應其兼顧公路與越野的設計。",
+        "ja": "ドゥカティは Multistrada をイタリア語の「複数の道」と説明し、オンロードとオフロードの両方に対応する設計に結び付けています。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Multistrada Family – Adventure & Touring Motorcycles",
+      "source_url": "https://www.ducati.com/us/en/bikes/multistrada",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:cucciolo",
+      "summary": {
+        "en": "Ducati Heritage cites a 1945 article calling the Cucciolo a “puppy” (Italian cucciolo); it does not state a further naming motive.",
+        "zh-CN": "杜卡迪历史资料引用 1945 年报道，将 Cucciolo 释作意大利语“小狗”；资料未进一步说明命名动机。",
+        "zh-TW": "杜卡迪歷史資料引用 1945 年報導，將 Cucciolo 解作義大利語「小狗」；資料未進一步說明命名動機。",
+        "ja": "ドゥカティの歴史資料は1945年の記事を引用し、Cucciolo をイタリア語で「子犬」と説明しています。命名の動機までは記していません。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Cucciolo | First Ducati Engine & Motorcycle Origin USA",
+      "source_url": "https://www.ducati.com/us/en/heritage/bikes/cucciolo",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:750-paso",
+      "summary": {
+        "en": "Ducati says Paso was named as a tribute to rider Renzo Pasolini.",
+        "zh-CN": "杜卡迪称，Paso 之名是为了致敬车手伦佐·帕索里尼（Renzo Pasolini）。",
+        "zh-TW": "杜卡迪稱，Paso 之名是為了致敬車手倫佐·帕索里尼（Renzo Pasolini）。",
+        "ja": "ドゥカティによると、Paso の名はライダーのレンツォ・パゾリーニへの敬意を表したものです。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati 750 Paso | Historical Models | Ducati Heritage",
+      "source_url": "https://www.ducati.com/ww/en/heritage/bikes/750-paso",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:triumph:thruxton-rs",
+      "summary": {
+        "en": "Triumph says the T120 racer gained the nickname Thruxton after its 1958 Thruxton 500 race success.",
+        "zh-CN": "凯旋称，T120 赛车在 1958 年 Thruxton 500 赛事取得佳绩后，获得了 Thruxton 这个昵称。",
+        "zh-TW": "凱旋稱，T120 賽車在 1958 年 Thruxton 500 賽事取得佳績後，獲得了 Thruxton 這個暱稱。",
+        "ja": "トライアンフによると、T120 レーサーは1958年のThruxton 500での活躍を機に「Thruxton」の愛称を得ました。"
+      },
+      "source_language": "en",
+      "source_title": "Bonneville | For the Ride",
+      "source_url": "https://www.triumphmotorcycles.com/our-story/bonneville",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:moto-guzzi:v100-mandello",
+      "summary": {
+        "en": "Piaggio Group explains “100” as Moto Guzzi’s first and second centuries, and as its traditional engine-size designation.",
+        "zh-CN": "Piaggio 集团解释，V100 中的“100”既指 Moto Guzzi 的第一个与第二个百年，也沿用其表示发动机级别的传统。",
+        "zh-TW": "Piaggio 集團解釋，V100 中的「100」既指 Moto Guzzi 的第一個與第二個百年，也沿用其表示引擎級別的傳統。",
+        "ja": "ピアッジオ・グループは「100」を、モト・グッツィの最初と次の100年、そして伝統的なエンジン排気量クラスの表記として説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Moto Guzzi unlocks the future with V100 Mandello, an example of motorcycling innovation",
+      "source_url": "https://www.piaggiogroup.com/en/archive/press-releases/moto-guzzi-unlocks-future-v100-mandello-example-motorcycling-innovation",
+      "canonical_name_column": "en"
+    }
+  ]
+}

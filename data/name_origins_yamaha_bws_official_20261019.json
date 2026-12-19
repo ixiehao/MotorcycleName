@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:bws-50",
+      "summary": {
+        "en": "Yamaha says BW’s is named for the scooter’s “Big Wheels.”",
+        "zh-CN": "雅马哈官方说明，BW’s 取自这款踏板车的大尺寸车轮（Big Wheels）。",
+        "zh-TW": "山葉官方說明，BW’s 取自這款速克達的大尺寸車輪（Big Wheels）。",
+        "ja": "ヤマハ公式によると、BW’sはこのスクーターの大きな車輪（Big Wheels）に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "1987 BW’S ORIGINAL — Yamaha Motor",
+      "source_url": "https://www.yamaha-motor.eu/gb/en/about-us/our-history/iconic-eu-products/1980/1987-bws-original/"
+    }
+  ]
+}

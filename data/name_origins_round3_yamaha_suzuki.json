@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:sv650",
+      "summary": {
+        "en": "Suzuki says “SV” can stand for Sporty V-Twin, Superior Value, or Simple and Versatile.",
+        "zh-CN": "铃木称，“SV”可有多重诠释：Sporty V-Twin、Superior Value，或 Simple and Versatile。",
+        "zh-TW": "鈴木稱，「SV」可有多重詮釋：Sporty V-Twin、Superior Value，或 Simple and Versatile。",
+        "ja": "スズキによると「SV」には、Sporty V-Twin、Superior Value、Simple and Versatile など複数の意味が込められています。"
+      },
+      "source_language": "en",
+      "source_title": "SV650 | MOTORCYCLE | Global Suzuki",
+      "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2021sv650/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:jog",
+      "summary": {
+        "en": "Yamaha’s official blog reports—without stating it as a definitive company account—that JOG was named for scooter rides like jogging through town.",
+        "zh-CN": "雅马哈官方博客称（原文为转述口吻），JOG 之名取自像慢跑般穿行街区的感觉。",
+        "zh-TW": "山葉官方部落格稱（原文為轉述口吻），JOG 之名取自像慢跑般穿行街區的感覺。",
+        "ja": "ヤマハ公式ブログは、街をジョギング気分で走るスクーターにふさわしい名として「JOG」と付けられたと紹介しています（原文は伝聞調）。"
+      },
+      "source_language": "ja",
+      "source_title": "愛されて31年。グッジョブ！グッジョグ！おすすめの一台を店舗スタッフがご紹介「JOG」編",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/yamaha-motor-life/2014/12/20141211-001.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "models": [
+    {
+      "id": "model:honda:cl500",
+      "summary": {
+        "en": "Honda says it chose CL for the series’ agility, broad road usability, and free-spirited character.",
+        "zh-CN": "Honda称，CL系列之名取自其灵活、适应多种路况并体现骑行自由感的共同特质。",
+        "zh-TW": "Honda表示，CL系列之名取自其靈活、適應多種路況並體現騎乘自由感的共同特質。",
+        "ja": "Hondaは、機動力や幅広い路面への対応力、バイク本来の自由さに共通性を見いだし、CLと名付けたと説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "CLシリーズ 開発のねらい",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CL/202306/202306_CL.pdf",
+      "canonical_name_column": "en",
+      "explained_name_form": "CL"
+    },
+    {
+      "id": "model:honda:x-adv",
+      "summary": {
+        "en": "Honda R&D says X means crossover and ADV abbreviates Adventure; together they form X-ADV.",
+        "zh-CN": "Honda研发团队说明：X代表跨界，ADV是Adventure（冒险）的缩写，两者组合为X-ADV。",
+        "zh-TW": "Honda研發團隊說明：X代表跨界，ADV是Adventure（冒險）的縮寫，兩者組合為X-ADV。",
+        "ja": "Honda R&Dは、Xはクロスオーバー、ADVはAdventureの略で、両者を組み合わせてX-ADVと名付けたと説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Concept Creation and Styling Design in the X-ADV",
+      "source_url": "https://www.jstage.jst.go.jp/article/hondatechnicalreview/30/1/30_2018_30_1_2/_supplement/_download/30_2018_30_1_2_1.pdf",
+      "source_page": "PDF p. 16 of 16 (printed p. 29), section 8 ‘Conclusion’",
+      "canonical_name_column": "en",
+      "explained_name_form": "X-ADV"
+    }
+  ]
+}

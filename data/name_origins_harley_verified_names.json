@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "id": "model:harley-davidson:knucklehead-el",
+      "summary": {
+        "en": "Harley says fans nicknamed the engine Knucklehead because its rocker covers and pushrod tubes resembled a clenched fist.",
+        "zh-CN": "哈雷官方称，车迷觉得发动机摇臂盖和推杆管形似紧握的拳头，因此称其为 Knucklehead。",
+        "zh-TW": "哈雷官方稱，車迷覺得引擎搖臂蓋與推桿管形似緊握的拳頭，因此稱其為 Knucklehead。",
+        "ja": "H-D公式によると、ロッカーカバーとプッシュロッドチューブが握りこぶしに見えたため、ファンがエンジンをKnuckleheadと呼びました。"
+      },
+      "source_language": "en",
+      "source_title": "Your Guide to the History of Harley-Davidson Engine Types",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/history-harley-davidson-engine-types.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:knucklehead-fl",
+      "summary": {
+        "en": "Harley says fans nicknamed the engine Knucklehead because its rocker covers and pushrod tubes resembled a clenched fist.",
+        "zh-CN": "哈雷官方称，车迷觉得发动机摇臂盖和推杆管形似紧握的拳头，因此称其为 Knucklehead。",
+        "zh-TW": "哈雷官方稱，車迷覺得引擎搖臂蓋與推桿管形似緊握的拳頭，因此稱其為 Knucklehead。",
+        "ja": "H-D公式によると、ロッカーカバーとプッシュロッドチューブが握りこぶしに見えたため、ファンがエンジンをKnuckleheadと呼びました。"
+      },
+      "source_language": "en",
+      "source_title": "Your Guide to the History of Harley-Davidson Engine Types",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/history-harley-davidson-engine-types.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:ironhead-sportster",
+      "summary": {
+        "en": "Harley says the Sportster engine earned the nickname Ironhead for its iron cylinder heads.",
+        "zh-CN": "哈雷官方说明，Sportster 发动机因采用铸铁缸盖而得名 Ironhead。",
+        "zh-TW": "哈雷官方說明，Sportster 引擎因採用鑄鐵汽缸頭而得名 Ironhead。",
+        "ja": "H-D公式によると、Sportsterのエンジンは鋳鉄製シリンダーヘッドからIronheadと呼ばれました。"
+      },
+      "source_language": "en",
+      "source_title": "Your Guide to the History of Harley-Davidson Engine Types",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/history-harley-davidson-engine-types.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:wla",
+      "summary": {
+        "en": "The Harley-Davidson Museum says A for Army was added when the civilian WL was adapted for military use.",
+        "zh-CN": "哈雷戴维森博物馆称，民用 WL 改为军用后加上 A，代表 Army（陆军）。",
+        "zh-TW": "哈雷戴維森博物館稱，民用 WL 改為軍用後加上 A，代表 Army（陸軍）。",
+        "ja": "H-D博物館によると、民間用WLを軍用に改修した際、Armyを表すAが加えられました。"
+      },
+      "source_language": "en",
+      "source_title": "Harley-Davidson During World War II",
+      "source_url": "https://www.harley-davidson.com/us/en/content/stories/harley-davidson-during-world-war-ii.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:fxr",
+      "summary": {
+        "en": "Harley says FX combines FLH and XLH and stands for Factory Experimental; the source does not explain the R.",
+        "zh-CN": "哈雷官方称，FX 由 FLH 与 XLH 组合而来，意为 Factory Experimental（实验车型）；该来源未解释 R。",
+        "zh-TW": "哈雷官方稱，FX 由 FLH 與 XLH 組合而來，意為 Factory Experimental（實驗車型）；該來源未解釋 R。",
+        "ja": "H-D公式によると、FXはFLHとXLHを組み合わせたFactory Experimentalの名称です。この資料ではRの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The History of Harley-Davidson Dyna Motorcycles",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:wide-glide",
+      "summary": {
+        "en": "Harley says FX combines FLH and XLH and stands for Factory Experimental; this explains FXWG only, not WG or Wide Glide.",
+        "zh-CN": "哈雷官方称，FX 由 FLH 与 XLH 组合而来，意为 Factory Experimental（实验车型）；这里只解释 FX，不解释 WG 或 Wide Glide。",
+        "zh-TW": "哈雷官方稱，FX 由 FLH 與 XLH 組合而來，意為 Factory Experimental（實驗車型）；此處只解釋 FX，不解釋 WG 或 Wide Glide。",
+        "ja": "H-D公式によると、FXはFLHとXLHを組み合わせたFactory Experimentalの名称です。説明対象はFXWGのFX部分で、WGやWide Glideの由来ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "The History of Harley-Davidson Dyna Motorcycles",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:harley-davidson:night-train",
+      "summary": {
+        "en": "Harley says FX combines FLH and XLH and stands for Factory Experimental; this explains FXSTB only, not STB or Night Train.",
+        "zh-CN": "哈雷官方称，FX 由 FLH 与 XLH 组合而来，意为 Factory Experimental（实验车型）；这里只解释 FX，不解释 STB 或 Night Train。",
+        "zh-TW": "哈雷官方稱，FX 由 FLH 與 XLH 組合而來，意為 Factory Experimental（實驗車型）；此處只解釋 FX，不解釋 STB 或 Night Train。",
+        "ja": "H-D公式によると、FXはFLHとXLHを組み合わせたFactory Experimentalの名称です。説明対象はFXSTBのFX部分で、STBやNight Trainの由来ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "The History of Harley-Davidson Dyna Motorcycles",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

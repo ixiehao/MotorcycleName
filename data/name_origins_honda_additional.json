@@ -1,0 +1,355 @@
+{
+  "models": [
+    {
+      "id": "model:honda:pcx",
+      "summary": {
+        "en": "Honda says the PCX name derives from “Personal Comfort Scooter”; this explains PCX only, not its displacement figures.",
+        "zh-CN": "本田说明，PCX 源自“Personal Comfort Scooter”（个人舒适型踏板车）；这里只解释 PCX 名称，不解释排量数字。",
+        "zh-TW": "本田說明，PCX 源自「Personal Comfort Scooter」（個人舒適型速克達）；此處只解釋 PCX 名稱，不解釋排氣量數字。",
+        "ja": "Hondaによると、PCXの名称は「Personal Comfort Scooter」に由来します。排気量を示す数字の説明ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "はじめに | PCX 2010.03 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/PCX/201003/P01.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:forza-nss350",
+      "summary": {
+        "en": "Honda says Forza is Italian for strength and energy; this explains Forza only, not the NSS350 designation.",
+        "zh-CN": "本田说明，Forza 在意大利语中意为“力量、活力”；这里只解释 Forza 名称，不延伸解释 NSS350 代号。",
+        "zh-TW": "本田說明，Forza 在義大利語中意為「力量、活力」；此處只解釋 Forza 名稱，不延伸解釋 NSS350 代號。",
+        "ja": "Hondaによると、Forzaはイタリア語で「力強さ、元気」を表します。NSS350の型式記号の説明ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "FORZA - 2000.03 | プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/forza/200003/FORZA_003.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:forza-750",
+      "summary": {
+        "en": "Honda says Forza is Italian for strength and energy; this explains the Forza name only, not the displacement figure.",
+        "zh-CN": "本田说明，Forza 在意大利语中意为“力量、活力”；这里只解释 Forza 名称，不解释排量数字。",
+        "zh-TW": "本田說明，Forza 在義大利語中意為「力量、活力」；此處只解釋 Forza 名稱，不解釋排氣量數字。",
+        "ja": "Hondaによると、Forzaはイタリア語で「力強さ、元気」を表します。排気量を示す数字の説明ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "FORZA - 2000.03 | プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/forza/200003/FORZA_003.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:zoomer-ruckus",
+      "summary": {
+        "en": "Honda says ZOOMER is a coined name built on “zoom,” for expanding its owner’s lifestyle and the scooter concept; it does not explain the Ruckus alias.",
+        "zh-CN": "本田说明，ZOOMER 是以“ZOOM”（扩展）为基础创造的名称，寓意拓展车主生活方式与踏板车概念；不涉及 Ruckus 这一别名。",
+        "zh-TW": "本田說明，ZOOMER 是以「ZOOM」（擴展）為基礎創造的名稱，寓意拓展車主生活方式與速克達概念；不涉及 Ruckus 這個別名。",
+        "ja": "Hondaによると、ZOOMERは「ZOOM」を基にした造語で、所有者のライフスタイルやスクーターの概念を広げるツールを表します。Ruckusという別名の由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "遊び心にあふれた50ccネイキッドスクーター「ZOOMER(ズーマー)」を発売",
+      "source_url": "https://global.honda/jp/news/2001/2010522-zoomer.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:grom-msx125",
+      "summary": {
+        "en": "Honda Germany says Grom is a U.S. colloquial term for surf and skate enthusiasts; this explains Grom only, not MSX125.",
+        "zh-CN": "本田德国说明，Grom 是美国对冲浪、滑板爱好者的俗称；这里只解释 Grom，不解释 MSX125。",
+        "zh-TW": "本田德國說明，Grom 是美國對衝浪、滑板愛好者的俗稱；此處只解釋 Grom，不解釋 MSX125。",
+        "ja": "Hondaドイツによると、Gromは米国でサーフィンやスケートボードを楽しむ人を指す俗称です。ここではGromのみを説明し、MSX125の由来には触れません。"
+      },
+      "source_language": "de",
+      "source_title": "Neuer Look für den 2025er Jahrgang der Honda MSX125",
+      "source_url": "https://www.honda.de/motorcycles/experience-honda/news-and-events/2024-07-15-neuer-look-fuer-den-2025er-jahrgang-der-honda-msx125.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:cb72",
+      "summary": {
+        "en": "Honda says the original Dream name reflected the company’s ambition to become a motorcycle manufacturer; this explains Dream only, not CB72 or Super Sport.",
+        "zh-CN": "本田称，最初的 Dream 车名寄托了公司成为摩托车制造商的愿望；这里只说明 Dream，不解释 CB72 或 Super Sport。",
+        "zh-TW": "本田稱，最初的 Dream 車名寄託了公司成為摩托車製造商的願望；此處只說明 Dream，不解釋 CB72 或 Super Sport。",
+        "ja": "Hondaによると、初代Dreamの名には二輪車メーカーになるというHondaの願いが込められていました。CB72やSuper Sportの意味を説明するものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "The Appearance of a Full-fledged Motorcycle, the Dream D-Type / 1949",
+      "source_url": "https://global.honda/en/heritage/episodes/1949dtype.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:dream-cb350-four",
+      "summary": {
+        "en": "Honda says the original Dream name reflected the company’s ambition to become a motorcycle manufacturer; this explains Dream only, not CB350 Four.",
+        "zh-CN": "本田称，最初的 Dream 车名寄托了公司成为摩托车制造商的愿望；这里只说明 Dream，不解释 CB350 Four。",
+        "zh-TW": "本田稱，最初的 Dream 車名寄託了公司成為摩托車製造商的願望；此處只說明 Dream，不解釋 CB350 Four。",
+        "ja": "Hondaによると、初代Dreamの名には二輪車メーカーになるというHondaの願いが込められていました。CB350 Fourの意味を説明するものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "The Appearance of a Full-fledged Motorcycle, the Dream D-Type / 1949",
+      "source_url": "https://global.honda/en/heritage/episodes/1949dtype.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:africa-twin-crf1100l",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 1100L or Africa Twin.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 1100L 或 Africa Twin。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 1100L 或 Africa Twin。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。1100LやAfrica Twinの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf250l-crf300l",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not the model numbers or L suffix.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释排量数字或 L 后缀。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋排氣量數字或 L 後綴。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。排気量数字やLの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf450r",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 450R.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 450R。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 450R。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。450Rの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf450rx",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 450RX.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 450RX。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 450RX。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。450RXの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf250r",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 250R.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 250R。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 250R。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。250Rの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf250rx",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 250RX.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 250RX。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 250RX。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。250RXの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf300-rally",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 300 or Rally.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 300 或 Rally。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 300 或 Rally。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。300やRallyの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf150f",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 150F.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 150F。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 150F。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。150Fの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf110f",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 110F.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 110F。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 110F。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。110Fの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:crf50f",
+      "summary": {
+        "en": "Honda says the CRF series designation combines its CR motocross name with F for four-stroke; this explains CRF only, not 50F.",
+        "zh-CN": "本田说明，CRF 系列名称由既有的 CR 越野车型名加上代表四冲程的 F 构成；这里只解释 CRF，不解释 50F。",
+        "zh-TW": "本田說明，CRF 系列名稱由既有的 CR 越野車名加上代表四行程的 F 構成；此處只解釋 CRF，不解釋 50F。",
+        "ja": "Hondaは、CRFの名称を、従来のCRモトクロス車名に4ストロークを示すFを加えたものと説明しています。50Fの由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "21世紀の4ストローク・モトクロッサーとして誕生したCRF",
+      "source_url": "https://global.honda/jp/CRF/history/stories/2002/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr250rr",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr400rr",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr600rr",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr650r",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr500r",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr600f",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr1000f",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号の意味ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr1100xx",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code or “Super Blackbird” name.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号或“Super Blackbird”。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號或「Super Blackbird」。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号や「Super Blackbird」の由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cbr500r-four",
+      "summary": {
+        "en": "Honda says the CBR name signifies outstanding handling regardless of speed; this refers to CBR only, not the model code or FOUR suffix.",
+        "zh-CN": "本田称，CBR 这一名称体现“不论行驶速度如何，均具卓越操控性能”；这里只说明 CBR 名称，不解释型号代号或 FOUR 后缀。",
+        "zh-TW": "本田稱，CBR 這個名稱體現「不論行駛速度如何，均具卓越操控性能」；此處只說明 CBR 名稱，不解釋型號代號或 FOUR 後綴。",
+        "ja": "Hondaは、CBRの名称が「走行速度に関わらず卓越したハンドリング性能」を示すと説明しています。型式記号やFOURの説明ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車体・足回り（1） | CBR125R 2013.05 プレスインフォメーション",
+      "source_url": "https://www.honda.co.jp/factbook/motor/CBR125R/201305/P05.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:nr750",
+      "summary": {
+        "en": "Honda says NR was the project name for “New Racing”; this explains NR only, not the 750 designation.",
+        "zh-CN": "本田说明，NR 是“New Racing”（新赛车）项目名的缩写；这里只解释 NR，不解释 750 代号。",
+        "zh-TW": "本田說明，NR 是「New Racing」（新賽車）專案名稱的縮寫；此處只解釋 NR，不解釋 750 代號。",
+        "ja": "Hondaによると、NRはプロジェクト名「New Racing」の略称です。NRの由来のみを説明し、750の意味は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "プロジェクトの名は「New Racing」",
+      "source_url": "https://global.honda/jp/RACERS/NR500_01/03.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

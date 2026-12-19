@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:honda:rebel",
+      "summary": {
+        "en": "Honda says the name REBEL means rebellion and expresses rejecting conformity and acting freely.",
+        "zh-CN": "本田解释，REBEL 直译为“反叛”，寓意不随俗、自由行动。",
+        "zh-TW": "本田說明，REBEL 直譯為「反叛」，寓意不盲從、自由行動。",
+        "ja": "Hondaによると、REBELは「反逆」の意で、周囲に合わせず自由に行動することを表します。"
+      },
+      "source_language": "ja",
+      "source_title": "アメリカンスタイルのスポーツバイク「ホンダ・REBEL（レブル）」と「REBEL（スペシャル）」の2タイプを発売",
+      "source_url": "https://global.honda/jp/news/1985/2850418.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:cr250m-elsinore",
+      "summary": {
+        "en": "Honda says Elsinore is the name of a California town; the 1972 release also mentions its annual Elsinore Grand Prix.",
+        "zh-CN": "本田称，Elsinore 是美国加州一座城镇之名；1972 年发布资料还提及当地每年举办的 Elsinore Grand Prix。",
+        "zh-TW": "本田稱，Elsinore 是美國加州一座城鎮之名；1972 年發布資料還提及當地每年舉辦的 Elsinore Grand Prix。",
+        "ja": "Hondaによると、エルシノアは米カリフォルニア州の町の名です。1972年の発表資料では、同地で毎年開催されるエルシノア・グランプリにも触れています。"
+      },
+      "source_language": "ja",
+      "source_title": "新発売 エルシノア CR250M",
+      "source_url": "https://global.honda/jp/news/1972/2720926.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

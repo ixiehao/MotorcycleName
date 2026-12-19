@@ -1,0 +1,238 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:wr250r",
+      "summary": {
+        "en": "Yamaha says the “WR” designation comes from a wide-ratio transmission, contrasting with the close-ratio gearing of motocrossers.",
+        "zh-CN": "雅马哈说明，“WR”名称源自宽齿比变速箱，用来区别于越野赛摩托的密齿比设定。",
+        "zh-TW": "山葉說明，「WR」名稱源自寬齒比變速箱，用來區別於越野賽摩托車的密齒比設定。",
+        "ja": "ヤマハによると、「WR」の名称はモトクロッサーのクロスレシオに対するワイドレシオに由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "ENGINE CYLINDER & TRANSMISSION",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/products/img/mc/AP000203650.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:yamaha:wr450f",
+      "summary": {
+        "en": "Yamaha says the “WR” designation comes from a wide-ratio transmission, contrasting with the close-ratio gearing of motocrossers.",
+        "zh-CN": "雅马哈说明，“WR”名称源自宽齿比变速箱，用来区别于越野赛摩托的密齿比设定。",
+        "zh-TW": "山葉說明，「WR」名稱源自寬齒比變速箱，用來區別於越野賽摩托車的密齒比設定。",
+        "ja": "ヤマハによると、「WR」の名称はモトクロッサーのクロスレシオに対するワイドレシオに由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "ENGINE CYLINDER & TRANSMISSION",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/products/img/mc/AP000203650.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:wr250f",
+      "summary": {
+        "en": "Yamaha says the “WR” designation comes from a wide-ratio transmission, contrasting with the close-ratio gearing of motocrossers.",
+        "zh-CN": "雅马哈说明，“WR”名称源自宽齿比变速箱，用来区别于越野赛摩托的密齿比设定。",
+        "zh-TW": "山葉說明，「WR」名稱源自寬齒比變速箱，用來區別於越野賽摩托車的密齒比設定。",
+        "ja": "ヤマハによると、「WR」の名称はモトクロッサーのクロスレシオに対するワイドレシオに由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "ENGINE CYLINDER & TRANSMISSION",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/products/img/mc/AP000203650.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:wr400f",
+      "summary": {
+        "en": "Yamaha says the “WR” designation comes from a wide-ratio transmission, contrasting with the close-ratio gearing of motocrossers.",
+        "zh-CN": "雅马哈说明，“WR”名称源自宽齿比变速箱，用来区别于越野赛摩托的密齿比设定。",
+        "zh-TW": "山葉說明，「WR」名稱源自寬齒比變速箱，用來區別於越野賽摩托車的密齒比設定。",
+        "ja": "ヤマハによると、「WR」の名称はモトクロッサーのクロスレシオに対するワイドレシオに由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "ENGINE CYLINDER & TRANSMISSION",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/products/img/mc/AP000203650.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yz250fx",
+      "summary": {
+        "en": "Yamaha says the YZ designation on the YZ250FX reflects its developers’ wish to pioneer a new kind of machine for off-road riders.",
+        "zh-CN": "雅马哈说明，YZ250FX 名称中的 YZ，体现了开发团队希望为越野骑手开创全新车型类别的想法。",
+        "zh-TW": "山葉說明，YZ250FX 名稱中的 YZ，體現了開發團隊希望為越野騎士開創全新車款類別的想法。",
+        "ja": "ヤマハによると、YZ250FXの「YZ」には、オフロード愛好者に向けて新しいカテゴリーを切り拓こうとする開発者の思いが込められています。"
+      },
+      "source_language": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F - Off-road Mania",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:yamaha:xt250",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:xt600",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:xt500",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:xt350",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:xt550",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:xt660",
+      "summary": {
+        "en": "Yamaha says “X” in XT denotes its 4-stroke engine and “T” denotes trail.",
+        "zh-CN": "雅马哈说明，XT 中的“X”代表雅马哈四冲程发动机，“T”代表 Trail（越野）。",
+        "zh-TW": "山葉說明，XT 中的「X」代表山葉四行程引擎，「T」代表 Trail（越野）。",
+        "ja": "ヤマハによると、XTの「X」はヤマハの4ストロークエンジン、「T」はトレールを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The roots still holding strong - Yamaha News No. 5, 1986",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/224_YamahaNews_E_1986.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r3",
+      "summary": {
+        "en": "Yamaha describes “R” as a title given to its racing machines.",
+        "zh-CN": "雅马哈将“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r6",
+      "summary": {
+        "en": "Yamaha describes “R” as a title given to its racing machines.",
+        "zh-CN": "雅马哈将“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r1-r1m",
+      "summary": {
+        "en": "Yamaha describes “R” in YZF-R1/R1M as a title given to its racing machines; the source does not explain “M.”",
+        "zh-CN": "雅马哈将 YZF-R1/R1M 中的“R”称为授予其赛车的称号；该来源未解释“M”。",
+        "zh-TW": "山葉將 YZF-R1/R1M 中的「R」稱為授予其賽車的稱號；該來源未解釋「M」。",
+        "ja": "ヤマハによると、YZF-R1/R1Mの「R」はレーシングマシンに与えられる称号です。引用元では「M」の意味は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r125",
+      "summary": {
+        "en": "Yamaha describes “R” as a title given to its racing machines.",
+        "zh-CN": "雅马哈将“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r15",
+      "summary": {
+        "en": "Yamaha describes “R” as a title given to its racing machines.",
+        "zh-CN": "雅马哈将“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r1-gen1",
+      "summary": {
+        "en": "Yamaha describes “R” in the YZF-R1 as a title given to its racing machines.",
+        "zh-CN": "雅马哈将 YZF-R1 中的“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將 YZF-R1 中的「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、YZF-R1の「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:yamaha:yzf-r9",
+      "summary": {
+        "en": "Yamaha describes “R” as a title given to its racing machines.",
+        "zh-CN": "雅马哈将“R”称为授予其赛车的称号。",
+        "zh-TW": "山葉將「R」稱為授予其賽車的稱號。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

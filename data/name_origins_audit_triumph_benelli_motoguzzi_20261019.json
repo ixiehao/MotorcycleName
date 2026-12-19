@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:benelli:imperiale-400",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Benelli says the Imperiale 400 takes its name from an earlier MotoBi model.",
+        "zh-CN": "Benelli 官方说明，Imperiale 400 沿用了早期 MotoBi 车型的名称。",
+        "zh-TW": "Benelli官方說明，Imperiale 400沿用了早期MotoBi車款的名稱。",
+        "ja": "Benelli公式によると、Imperiale 400はMotoBiの旧モデルから名前を受け継いでいます。"
+      },
+      "source_language": "es",
+      "canonical_name_form": "Imperiale 400",
+      "source_title": "Imperiale 400",
+      "source_url": "https://www.benelli.com/es-es/news/imperiale-400"
+    }
+  ]
+}

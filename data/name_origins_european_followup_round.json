@@ -1,0 +1,381 @@
+{
+  "models": [
+    {
+      "id": "model:bmw-motorrad:r-32",
+      "summary": {
+        "en": "BMW says R 32 came from the frame's internal project code (R for Rahmen, “frame”); in public use, R was read as Rad, shorthand for Motorrad.",
+        "zh-CN": "宝马称，R 32 源自车架的内部项目编号（R 即德语 Rahmen，“车架”）；公开使用时，R 又被理解为 Rad，即 Motorrad 的简称。",
+        "zh-TW": "BMW表示，R 32源自車架的內部專案編號（R即德文Rahmen，「車架」）；公開使用時，R又被理解為Rad，也就是Motorrad的簡稱。",
+        "ja": "BMWによると、R 32はフレームの社内開発コード（Rはドイツ語のRahmen、「フレーム」）に由来します。一般向けにはRをMotorradの略語Radと解釈していました。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-5",
+      "summary": {
+        "en": "BMW's naming history says the R 5 name reflected its 500 cc boxer engine; the source does not explain the “R” separately for this model.",
+        "zh-CN": "宝马命名史称，R 5 的数字对应其 500 cc 拳击手发动机；该资料没有单独解释此车型名称中的 R。",
+        "zh-TW": "BMW命名史指出，R 5的數字對應其500 cc水平對臥引擎；該資料沒有單獨解釋此車款名稱中的R。",
+        "ja": "BMWの命名史によると、R 5の数字は500 ccのボクサーエンジンを示します。このモデル名のR自体については別途説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-51-3",
+      "summary": {
+        "en": "BMW's naming history links the R 51 base name to a 500 cc boxer; it does not explain the “/3” suffix.",
+        "zh-CN": "宝马命名史将 R 51 的基础名称与 500 cc 拳击手发动机相联系；资料没有解释“/3”后缀。",
+        "zh-TW": "BMW命名史將R 51的基礎名稱與500 cc水平對臥引擎相連；資料沒有解釋「/3」後綴。",
+        "ja": "BMWの命名史は、R 51の基本名を500 ccのボクサーエンジンと結び付けていますが、「/3」の意味は説明していません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-69-s",
+      "summary": {
+        "en": "BMW's naming history says the S suffix means “Sport.”",
+        "zh-CN": "宝马命名史说明，后缀 S 表示 Sport（运动）。",
+        "zh-TW": "BMW命名史說明，後綴S代表Sport（運動）。",
+        "ja": "BMWの命名史によると、末尾のSはSport（スポーツ）を表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-90-s",
+      "summary": {
+        "en": "BMW explains the R-series number as a displacement reference and the S suffix as “Sport.”",
+        "zh-CN": "宝马说明，R 系列数字指向发动机排量，后缀 S 表示 Sport（运动）。",
+        "zh-TW": "BMW說明，R系列數字指向引擎排氣量，後綴S代表Sport（運動）。",
+        "ja": "BMWはRシリーズの数字を排気量の目安、末尾のSをSport（スポーツ）と説明しています。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-90-6",
+      "summary": {
+        "en": "BMW's naming history says the number following R in boxer models refers to engine displacement; it does not explain the “/6” suffix.",
+        "zh-CN": "宝马命名史称，拳击手发动机车型中 R 后的数字指向发动机排量；资料没有解释“/6”后缀。",
+        "zh-TW": "BMW命名史指出，水平對臥引擎車款中R後的數字指向引擎排氣量；資料沒有解釋「/6」後綴。",
+        "ja": "BMWの命名史によると、ボクサーエンジン搭載車ではRの後の数字が排気量を示します。「/6」の意味は説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-100-rs",
+      "summary": {
+        "en": "BMW explains the R-series number as a displacement reference and says RS meant “Reisesport” (touring sport) from 1976.",
+        "zh-CN": "宝马说明，R 系列数字指向发动机排量；自 1976 年起，RS 表示 Reisesport（旅行运动）。",
+        "zh-TW": "BMW說明，R系列數字指向引擎排氣量；自1976年起，RS代表Reisesport（旅行運動）。",
+        "ja": "BMWはRシリーズの数字を排気量の目安とし、1976年以降のRSをReisesport（ツーリング・スポーツ）と説明しています。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-100-rt",
+      "summary": {
+        "en": "BMW explains the R-series number as a displacement reference and RT as “Reise-Tourer” (touring tourer).",
+        "zh-CN": "宝马说明，R 系列数字指向发动机排量，RT 是 Reise-Tourer（旅行巡航车）的缩写。",
+        "zh-TW": "BMW說明，R系列數字指向引擎排氣量，RT是Reise-Tourer（旅行巡航車）的縮寫。",
+        "ja": "BMWはRシリーズの数字を排気量の目安とし、RTをReise-Tourer（ツーリングツアラー）の略と説明しています。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-1200-c",
+      "summary": {
+        "en": "BMW's naming history says boxer R-series numbers refer to displacement and defines C as “Cruiser.”",
+        "zh-CN": "宝马命名史说明，拳击手发动机车型的 R 系列数字指向排量，后缀 C 表示 Cruiser（巡航车）。",
+        "zh-TW": "BMW命名史說明，水平對臥引擎車款的R系列數字指向排氣量，後綴C代表Cruiser（巡航車）。",
+        "ja": "BMWの命名史によると、ボクサーエンジン搭載車ではRシリーズの数字が排気量を示し、末尾のCはCruiserを表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:k-100",
+      "summary": {
+        "en": "BMW says K identifies its inline-engine motorcycle series and the following number is derived from engine displacement.",
+        "zh-CN": "宝马说明，K 标识其直列发动机摩托车系列，后续数字根据发动机排量编定。",
+        "zh-TW": "BMW說明，K標識其直列引擎摩托車系列，後續數字依引擎排氣量編定。",
+        "ja": "BMWによると、Kは直列エンジン搭載の二輪車シリーズを示し、続く数字は排気量に基づいています。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:k-75",
+      "summary": {
+        "en": "BMW says K identifies its inline-engine motorcycle series and the following number is derived from engine displacement.",
+        "zh-CN": "宝马说明，K 标识其直列发动机摩托车系列，后续数字根据发动机排量编定。",
+        "zh-TW": "BMW說明，K標識其直列引擎摩托車系列，後續數字依引擎排氣量編定。",
+        "ja": "BMWによると、Kは直列エンジン搭載の二輪車シリーズを示し、続く数字は排気量に基づいています。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:k-1100-lt",
+      "summary": {
+        "en": "BMW says K identifies its inline-engine series, the number is derived from displacement, and LT means “Luxus-Tourer” (luxury tourer).",
+        "zh-CN": "宝马说明，K 标识直列发动机系列，数字根据排量编定；LT 是 Luxus-Tourer（豪华旅行车）的缩写。",
+        "zh-TW": "BMW說明，K標識直列引擎系列，數字依排氣量編定；LT是Luxus-Tourer（豪華旅行車）的縮寫。",
+        "ja": "BMWによると、Kは直列エンジンシリーズ、数字は排気量に基づき、LTはLuxus-Tourer（ラグジュアリー・ツアラー）の略です。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:g-310-r",
+      "summary": {
+        "en": "BMW's naming history says the final R in a model name denotes “Roadster.”",
+        "zh-CN": "宝马命名史说明，车型名称末尾的 R 表示 Roadster（跑车式街车）。",
+        "zh-TW": "BMW命名史說明，車款名稱末尾的R代表Roadster（跑車式街車）。",
+        "ja": "BMWの命名史によると、モデル名末尾のRはRoadsterを表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:f-900-r",
+      "summary": {
+        "en": "BMW's naming history says the final R in a model name denotes “Roadster.”",
+        "zh-CN": "宝马命名史说明，车型名称末尾的 R 表示 Roadster（跑车式街车）。",
+        "zh-TW": "BMW命名史說明，車款名稱末尾的R代表Roadster（跑車式街車）。",
+        "ja": "BMWの命名史によると、モデル名末尾のRはRoadsterを表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:s-1000-r",
+      "summary": {
+        "en": "BMW's naming history says the final R in a model name denotes “Roadster.”",
+        "zh-CN": "宝马命名史说明，车型名称末尾的 R 表示 Roadster（跑车式街车）。",
+        "zh-TW": "BMW命名史說明，車款名稱末尾的R代表Roadster（跑車式街車）。",
+        "ja": "BMWの命名史によると、モデル名末尾のRはRoadsterを表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:r-1250-r",
+      "summary": {
+        "en": "BMW says boxer models use R followed by an engine-displacement reference; the final R denotes “Roadster.”",
+        "zh-CN": "宝马说明，拳击手发动机车型以 R 加排量数字命名；末尾的 R 表示 Roadster（跑车式街车）。",
+        "zh-TW": "BMW說明，水平對臥引擎車款以R加排氣量數字命名；末尾的R代表Roadster（跑車式街車）。",
+        "ja": "BMWによると、ボクサーエンジン搭載車はRと排気量を示す数字で表し、末尾のRはRoadsterを意味します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:r-1250-rt",
+      "summary": {
+        "en": "BMW says boxer models use R followed by an engine-displacement reference; RT means “Reise-Tourer” (touring tourer).",
+        "zh-CN": "宝马说明，拳击手发动机车型以 R 加排量数字命名；RT 是 Reise-Tourer（旅行巡航车）的缩写。",
+        "zh-TW": "BMW說明，水平對臥引擎車款以R加排氣量數字命名；RT是Reise-Tourer（旅行巡航車）的縮寫。",
+        "ja": "BMWによると、ボクサーエンジン搭載車はRと排気量を示す数字で表し、RTはReise-Tourer（ツーリングツアラー）の略です。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:k-1600-gt",
+      "summary": {
+        "en": "BMW says K identifies its inline-engine motorcycle series, the number is derived from displacement, and GT means “Grand Tourisme.”",
+        "zh-CN": "宝马说明，K 标识直列发动机系列，数字根据排量编定；GT 是 Grand Tourisme（豪华旅行）的缩写。",
+        "zh-TW": "BMW說明，K標識直列引擎系列，數字依排氣量編定；GT是Grand Tourisme（豪華旅行）的縮寫。",
+        "ja": "BMWによると、Kは直列エンジンシリーズ、数字は排気量に基づき、GTはGrand Tourisme（グラン・ツーリスモ）の略です。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:c-400-x",
+      "summary": {
+        "en": "BMW's designation guide defines the GT suffix in the listed C 400 GT variant as “Grand Tourisme”; it does not explain X.",
+        "zh-CN": "宝马命名说明将该车型所列 C 400 GT 的 GT 后缀解释为 Grand Tourisme（豪华旅行）；没有解释 X。",
+        "zh-TW": "BMW命名說明將此車款所列C 400 GT的GT後綴解釋為Grand Tourisme（豪華旅行）；沒有解釋X。",
+        "ja": "BMWの命名説明では、併記されたC 400 GTの末尾GTはGrand Tourismeを表します。Xの意味は説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:c-650-gt",
+      "summary": {
+        "en": "BMW's designation guide defines the GT suffix as “Grand Tourisme.”",
+        "zh-CN": "宝马命名说明将 GT 后缀解释为 Grand Tourisme（豪华旅行）。",
+        "zh-TW": "BMW命名說明將GT後綴解釋為Grand Tourisme（豪華旅行）。",
+        "ja": "BMWの命名説明では、末尾のGTはGrand Tourismeを表します。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-18",
+      "summary": {
+        "en": "BMW's naming history says boxer models use R followed by a number referring to engine displacement; it does not give a separate etymology for R 18.",
+        "zh-CN": "宝马命名史说明，拳击手发动机车型以 R 加排量数字命名；资料没有单独说明 R 18 的命名来历。",
+        "zh-TW": "BMW命名史說明，水平對臥引擎車款以R加排氣量數字命名；資料沒有單獨說明R 18的命名由來。",
+        "ja": "BMWの命名史によると、ボクサーエンジン搭載車はRと排気量を示す数字で表します。R 18固有の由来は別途説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-18-classic",
+      "summary": {
+        "en": "BMW's naming history says boxer models use R followed by a number referring to engine displacement; it does not give a separate etymology for R 18 Classic.",
+        "zh-CN": "宝马命名史说明，拳击手发动机车型以 R 加排量数字命名；资料没有单独说明 R 18 Classic 的命名来历。",
+        "zh-TW": "BMW命名史說明，水平對臥引擎車款以R加排氣量數字命名；資料沒有單獨說明R 18 Classic的命名由來。",
+        "ja": "BMWの命名史によると、ボクサーエンジン搭載車はRと排気量を示す数字で表します。R 18 Classic固有の由来は別途説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "La historia de la denominación de los productos BMW",
+      "source_url": "https://www.press.bmwgroup.com/spain/article/detail/T0029648ES/la-historia-de-la-denominaci%C3%B3n-de-los-productos-bmw?language=es",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-12",
+      "summary": {
+        "en": "BMW says the number 12 in R 12 refers to engine capacity, following its model-designation tradition.",
+        "zh-CN": "宝马说明，R 12 中的数字 12 表示发动机排量，沿用其车型命名传统。",
+        "zh-TW": "BMW說明，R 12中的數字12代表引擎排氣量，延續其車款命名傳統。",
+        "ja": "BMWによると、R 12の「12」はエンジン排気量を示し、従来のモデル名の付け方を踏襲しています。"
+      },
+      "source_language": "en",
+      "source_title": "The new BMW R 12 nineT and R 12",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0438324EN/the-new-bmw-r-12-ninet-and-r-12",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:r-12-ninet",
+      "summary": {
+        "en": "BMW says 12 refers to engine capacity; the nineT line continues the R nineT, introduced for BMW Motorrad's 90th anniversary.",
+        "zh-CN": "宝马说明，12 表示发动机排量；nineT 延续 R nineT 系列，该系列为宝马摩托车 90 周年推出。",
+        "zh-TW": "BMW說明，12代表引擎排氣量；nineT延續R nineT系列，該系列為BMW Motorrad 90週年推出。",
+        "ja": "BMWによると、12は排気量を示します。nineTはBMW Motorrad創立90周年を記念して登場したR nineTの系譜を継いでいます。"
+      },
+      "source_language": "en",
+      "source_title": "BMW Motorrad presents the new R 12 nineT",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0415399EN/bmw-motorrad-presents-the-new-r-12-ninet?showMedia=photo",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw-motorrad:s-1000-xr",
+      "summary": {
+        "en": "BMW says XR denotes an uncompromising combination of sportiness and touring capability.",
+        "zh-CN": "宝马说明，XR 表示兼具运动性与长途旅行能力的组合定位。",
+        "zh-TW": "BMW說明，XR代表兼具運動性與長途旅行能力的組合定位。",
+        "ja": "BMWによると、XRはスポーティさとツーリング性能を妥協なく組み合わせたコンセプトを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The New BMW F 900 R and F 900 XR",
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0302947EN_US/the-new-bmw-f-900-r-and-f-900-xr",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:bmw:f-900-xr",
+      "summary": {
+        "en": "BMW says XR denotes an uncompromising combination of sportiness and touring capability.",
+        "zh-CN": "宝马说明，XR 表示兼具运动性与长途旅行能力的组合定位。",
+        "zh-TW": "BMW說明，XR代表兼具運動性與長途旅行能力的組合定位。",
+        "ja": "BMWによると、XRはスポーティさとツーリング性能を妥協なく組み合わせたコンセプトを表します。"
+      },
+      "source_language": "en",
+      "source_title": "The New BMW F 900 R and F 900 XR",
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0302947EN_US/the-new-bmw-f-900-r-and-f-900-xr",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:monster-797",
+      "summary": {
+        "en": "Ducati Heritage describes Monster as an intentionally stripped-back motorcycle concept: only the essential parts remain.",
+        "zh-CN": "杜卡迪历史资料将 Monster 描述为刻意简化的摩托车理念：只保留必要部件。",
+        "zh-TW": "Ducati歷史資料將Monster描述為刻意簡化的摩托車理念：只保留必要部件。",
+        "ja": "Ducati Heritageは、Monsterを必要な部品だけを残す、意図的にシンプルなオートバイのコンセプトとして説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Monster 900 – Iconic Naked Sport Motorcycle",
+      "source_url": "https://www.ducati.com/us/en/heritage/bikes/monster-900",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:monster-1200",
+      "summary": {
+        "en": "Ducati Heritage describes Monster as an intentionally stripped-back motorcycle concept: only the essential parts remain.",
+        "zh-CN": "杜卡迪历史资料将 Monster 描述为刻意简化的摩托车理念：只保留必要部件。",
+        "zh-TW": "Ducati歷史資料將Monster描述為刻意簡化的摩托車理念：只保留必要部件。",
+        "ja": "Ducati Heritageは、Monsterを必要な部品だけを残す、意図的にシンプルなオートバイのコンセプトとして説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Monster 900 – Iconic Naked Sport Motorcycle",
+      "source_url": "https://www.ducati.com/us/en/heritage/bikes/monster-900",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:monster-900",
+      "summary": {
+        "en": "Ducati Heritage describes Monster as an intentionally stripped-back motorcycle concept: only the essential parts remain.",
+        "zh-CN": "杜卡迪历史资料将 Monster 描述为刻意简化的摩托车理念：只保留必要部件。",
+        "zh-TW": "Ducati歷史資料將Monster描述為刻意簡化的摩托車理念：只保留必要部件。",
+        "ja": "Ducati Heritageは、Monsterを必要な部品だけを残す、意図的にシンプルなオートバイのコンセプトとして説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Ducati Monster 900 – Iconic Naked Sport Motorcycle",
+      "source_url": "https://www.ducati.com/us/en/heritage/bikes/monster-900",
+      "canonical_name_column": "en"
+    }
+  ]
+}

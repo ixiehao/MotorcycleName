@@ -1,0 +1,102 @@
+{
+  "models": [
+    {
+      "id": "model:honda:vfr400r-nc30",
+      "summary": {
+        "en": "Honda identifies VFR as the V-4-engine line, contrasting it with the inline-four CBR; the source does not expand the letters.",
+        "zh-CN": "Honda将VFR列为V4发动机车型系列，并与直列四缸CBR相对照；来源未展开这些字母。",
+        "zh-TW": "Honda將VFR列為V4引擎車系，並與直列四缸CBR相對照；來源未解釋這些字母的全稱。",
+        "ja": "HondaはVFRをV型4気筒エンジンのモデル、CBRを直列4気筒モデルとして対比しています。各文字の展開は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "日本のネイキッド・ロードスポーツの先駆けとなったCB｜CB Stories｜HISTORY｜CB｜Honda",
+      "source_url": "https://global.honda/jp/CB/history/stories/1989/",
+      "canonical_name_column": "ja",
+      "explained_name_form": "VFR"
+    },
+    {
+      "id": "model:honda:vfr750f",
+      "summary": {
+        "en": "Honda identifies VFR as the V-4-engine line, contrasting it with the inline-four CBR; the source does not expand the letters.",
+        "zh-CN": "Honda将VFR列为V4发动机车型系列，并与直列四缸CBR相对照；来源未展开这些字母。",
+        "zh-TW": "Honda將VFR列為V4引擎車系，並與直列四缸CBR相對照；來源未解釋這些字母的全稱。",
+        "ja": "HondaはVFRをV型4気筒エンジンのモデル、CBRを直列4気筒モデルとして対比しています。各文字の展開は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "日本のネイキッド・ロードスポーツの先駆けとなったCB｜CB Stories｜HISTORY｜CB｜Honda",
+      "source_url": "https://global.honda/jp/CB/history/stories/1989/",
+      "canonical_name_column": "ja",
+      "explained_name_form": "VFR"
+    },
+    {
+      "id": "model:honda:vfr750r-rc30",
+      "summary": {
+        "en": "Honda identifies VFR as the V-4-engine line, contrasting it with the inline-four CBR; the source does not expand the letters.",
+        "zh-CN": "Honda将VFR列为V4发动机车型系列，并与直列四缸CBR相对照；来源未展开这些字母。",
+        "zh-TW": "Honda將VFR列為V4引擎車系，並與直列四缸CBR相對照；來源未解釋這些字母的全稱。",
+        "ja": "HondaはVFRをV型4気筒エンジンのモデル、CBRを直列4気筒モデルとして対比しています。各文字の展開は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "日本のネイキッド・ロードスポーツの先駆けとなったCB｜CB Stories｜HISTORY｜CB｜Honda",
+      "source_url": "https://global.honda/jp/CB/history/stories/1989/",
+      "canonical_name_column": "ja",
+      "explained_name_form": "VFR"
+    },
+    {
+      "id": "model:honda:vfr800f",
+      "summary": {
+        "en": "Honda identifies VFR as the V-4-engine line, contrasting it with the inline-four CBR; the source does not expand the letters.",
+        "zh-CN": "Honda将VFR列为V4发动机车型系列，并与直列四缸CBR相对照；来源未展开这些字母。",
+        "zh-TW": "Honda將VFR列為V4引擎車系，並與直列四缸CBR相對照；來源未解釋這些字母的全稱。",
+        "ja": "HondaはVFRをV型4気筒エンジンのモデル、CBRを直列4気筒モデルとして対比しています。各文字の展開は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "日本のネイキッド・ロードスポーツの先駆けとなったCB｜CB Stories｜HISTORY｜CB｜Honda",
+      "source_url": "https://global.honda/jp/CB/history/stories/1989/",
+      "canonical_name_column": "ja",
+      "explained_name_form": "VFR"
+    },
+    {
+      "id": "model:kawasaki:kx450f",
+      "summary": {
+        "en": "Kawasaki says it reused the “F” suffix for its four-stroke KX models after introducing two-stroke KX models; this explains only “F,” not KX.",
+        "zh-CN": "川崎表示，在推出二冲程KX车型后，重新以“F”后缀标记四冲程KX车型；此释义仅限“F”，不解释KX。",
+        "zh-TW": "川崎表示，在推出二行程KX車型後，重新以「F」後綴標記四行程KX車型；此釋義僅限「F」，不解釋KX。",
+        "ja": "カワサキは2ストロークKXモデルの登場に伴い、4ストロークKXモデルに「F」名称を再採用したと説明。説明対象はFだけで、KXの意味は示していません。"
+      },
+      "source_language": "ja",
+      "source_title": "2027年式KX250F / KX250FXのカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/5772",
+      "canonical_name_column": "ja",
+      "explained_name_form": "F"
+    },
+    {
+      "id": "model:yamaha:yzf600r",
+      "summary": {
+        "en": "Yamaha says “R” is a title given to its racing machines; this explains only the R suffix, not YZF or the model number.",
+        "zh-CN": "雅马哈称“R”是授予其赛车的称号；此释义仅限R后缀，不解释YZF或车型数字。",
+        "zh-TW": "山葉稱「R」是授予其賽車的稱號；此釋義僅限R後綴，不解釋YZF或車型數字。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。説明対象はRだけで、YZFや数字の意味は示していません。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en",
+      "explained_name_form": "R"
+    },
+    {
+      "id": "model:yamaha:yzf750r",
+      "summary": {
+        "en": "Yamaha says “R” is a title given to its racing machines; this explains only the R suffix, not YZF or the model number.",
+        "zh-CN": "雅马哈称“R”是授予其赛车的称号；此释义仅限R后缀，不解释YZF或车型数字。",
+        "zh-TW": "山葉稱「R」是授予其賽車的稱號；此釋義僅限R後綴，不解釋YZF或車型數字。",
+        "ja": "ヤマハによると、「R」はレーシングマシンに与えられる称号です。説明対象はRだけで、YZFや数字の意味は示していません。"
+      },
+      "source_language": "ja",
+      "source_title": "開発ストーリー：YZF-R1 - バイク・スクーター | ヤマハ発動機",
+      "source_url": "https://www.yamaha-motor.co.jp/mc/lineup/yzf-r1/story.html",
+      "canonical_name_column": "en",
+      "explained_name_form": "R"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:honda:cb92-benly-super-sport",
+      "summary": {
+        "en": "Honda says “Benly” comes from the Japanese benri, meaning convenient.",
+        "zh-CN": "本田说明，Benly 源自日语 benri（便利），意为“方便”。",
+        "zh-TW": "本田說明，Benly 源自日語 benri（便利），意為「方便」。",
+        "ja": "ホンダによると、Benlyは「便利」を意味する日本語「便利（benri）」に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "“Putting the Customer First” / 1953",
+      "source_url": "https://global.honda/en/heritage/episodes/1953puttingthecustomerfirst.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

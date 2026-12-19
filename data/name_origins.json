@@ -16,10 +16,10 @@
     {
       "id": "model:suzuki:address",
       "summary": {
-        "en": "For the Address name only: a blend of “add” and “dress,” evoking room for clothes and personal style.",
-        "zh-CN": "此合并记录仅解释 Address：由 add + dress 组合，寓意收纳衣物、随处展现风格。",
-        "zh-TW": "此合併記錄僅解釋 Address：由 add + dress 組合，寓意收納衣物、隨處展現風格。",
-        "ja": "この統合レコードではAddressのみを説明。add＋dressの造語で、衣類を収納し装うイメージ。"
+        "en": "“Address” blends add + dress; “Let’s” comes from “Let’s go.”",
+        "zh-CN": "Address 由 add + dress 组合；Let’s 取自 “Let’s go”。",
+        "zh-TW": "Address 由 add + dress 組合；Let’s 取自 “Let’s go”。",
+        "ja": "Addressはadd＋dressの造語、Let'sは「Let's go」から。"
       },
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
@@ -37,7 +37,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:vs750-intruder",
@@ -128,7 +128,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:gsx1100-katana",
@@ -141,7 +141,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:gsx250s-katana",
@@ -154,7 +154,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:gsx600f-katana",
@@ -167,7 +167,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:gsx750f-katana",
@@ -180,7 +180,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:wolf-125-200",
@@ -206,20 +206,20 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:colleda-st",
       "summary": {
-        "en": "“Colleda” is a coined form of the Japanese phrase “kore da” — “this is the one.”",
-        "zh-CN": "Colleda 是日语“これだ”（就是这个）的造词写法。",
-        "zh-TW": "Colleda 是日語「これだ」（就是這個）的造詞寫法。",
-        "ja": "初代コレダは「これだ」という意味を込めて命名。"
+        "en": "Suzuki says Colleda comes from “kore da” (“this is it”); ST stands for Suzuki and Two-cycle.",
+        "zh-CN": "铃木史料称，Colleda 源自日语“これだ”（“就是这个”）；ST 中的 S 代表 Suzuki，T 取自 Two-cycle（两冲程）。",
+        "zh-TW": "鈴木史料稱，Colleda 源自日語「これだ」（「就是這個」）；ST 中的 S 代表 Suzuki，T 取自 Two-cycle（兩衝程）。",
+        "ja": "スズキの社史によると、コレダは「これだ」に由来し、STのSはSuzuki、TはTwoサイクルを表します。"
       },
       "source_language": "ja",
-      "source_title": "スズキ二輪車 車名の由来",
-      "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "source_title": "スズキ100年史 第2部「自動車メーカーとしてのスタート」(p.98)",
+      "source_url": "https://www.suzuki.co.jp/suzuki_100_Years/pdf/suzuki_100_Years_2.pdf",
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:ls650-savage",
@@ -271,7 +271,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:burgman",
@@ -297,7 +297,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:bandit",
@@ -323,7 +323,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:x6-hustler",
@@ -362,7 +362,7 @@
       "source_language": "ja",
       "source_title": "スズキ二輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/motor/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:v-strom",

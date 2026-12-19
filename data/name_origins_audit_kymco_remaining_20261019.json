@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "id": "model:kymco:ak-550-premium",
+      "canonical_name_column": "en",
+      "canonical_name_form": "AK 550",
+      "explained_name_form": "AK 550",
+      "summary": {
+        "en": "KYMCO says AK 550 was named for the company’s 50th anniversary; the source does not explain “Premium” or “Super Touring.”",
+        "zh-CN": "光阳官方称，AK 550 以公司成立 50 周年命名；资料未解释“Premium”或“Super Touring”。",
+        "zh-TW": "光陽官方表示，AK 550 以公司成立 50 週年命名；資料未解釋「Premium」或「Super Touring」。",
+        "ja": "KYMCO公式資料によると、AK 550は同社の創立50周年にちなむ名称です。「Premium」や「Super Touring」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Brand-New KYMCO AK 550 Takes “Super Touring” Concept to the Next Level",
+      "source_url": "https://front.kymco.com/news/brand-new-kymco-ak-550-takes-super-touring-concept-to-the-next-level"
+    },
+    {
+      "id": "model:kymco:ak-550-2025",
+      "canonical_name_column": "en",
+      "canonical_name_form": "AK 550",
+      "explained_name_form": "AK 550",
+      "summary": {
+        "en": "KYMCO says AK 550 was named for the company’s 50th anniversary; the source does not explain the 2025 model-year suffix.",
+        "zh-CN": "光阳官方称，AK 550 以公司成立 50 周年命名；资料未解释 2025 款的年份标记。",
+        "zh-TW": "光陽官方表示，AK 550 以公司成立 50 週年命名；資料未解釋 2025 年式的年份標記。",
+        "ja": "KYMCO公式資料によると、AK 550は同社の創立50周年にちなむ名称です。2025年型の年式表記については説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Brand-New KYMCO AK 550 Takes “Super Touring” Concept to the Next Level",
+      "source_url": "https://front.kymco.com/news/brand-new-kymco-ak-550-takes-super-touring-concept-to-the-next-level"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:kymco:racing-s-150",
+    "model:kymco:g6-150",
+    "model:kymco:like-150",
+    "model:kymco:ak-550-premium",
+    "model:kymco:xciting-s-400",
+    "model:kymco:downtown-350i",
+    "model:kymco:rts-r-165",
+    "model:kymco:ak-550-2025",
+    "model:kymco:dink-g150",
+    "model:kymco:kf125",
+    "model:kymco:kr150"
+  ],
+  "review_note": "2026-10-19：按当前车型数据与全部名称释义 sidecar 的差集，逐项复核 KYMCO 的 11 款未覆盖车型。光阳官方 AK 550 发布资料明确称该名源自公司成立 50 周年，因此只为两条 AK 550 版本记录这一可证实部分，不延伸解释 Premium、Super Touring 或年份后缀。另查官方产品页与新闻资料；其余车型资料没有直接说明名字由来，故只记录已审，不按英文普通词、型号字母或数字猜测。"
+}

@@ -1,0 +1,82 @@
+{
+  "models": [
+    {
+      "id": "model:bmw:ce-04",
+      "summary": {
+        "en": "BMW Motorrad says C denotes a scooter concept, E its electric drive, and 04 a power class comparable to a 400 cc combustion engine.",
+        "zh-CN": "宝马摩托官方说明：C 指踏板车概念，E 指电驱，04 表示性能相当于约 400 cc 燃油车的级别。",
+        "zh-TW": "BMW Motorrad官方說明：C指速克達概念，E指電驅，04表示性能相當於約400 cc燃油車的級別。",
+        "ja": "BMW Motorradの公式説明では、Cはスクーター、Eは電動駆動、04は出力・性能が400 cc級の燃焼エンジンに相当するクラスを示します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What does \"CE 04\" stand for?",
+      "source_url": "https://support.bmw-motorrad.com/s/article/CE-04-Name-qe57L"
+    },
+    {
+      "id": "model:bmw:m-1000-r",
+      "summary": {
+        "en": "BMW links the M designation with racing success and high-performance models; the M 1000 R is its M roadster.",
+        "zh-CN": "宝马将 M 系列与赛车成就及高性能车型联系起来；M 1000 R 是该系列的跑车街车。",
+        "zh-TW": "BMW將M系列與賽車成就及高性能車款連結；M 1000 R是該系列的跑車街車。",
+        "ja": "BMWはMをレースでの成功と高性能モデルの象徴と説明しており、M 1000 Rはそのロードスターです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The new BMW M 1000 R",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0404210EN/the-new-bmw-m-1000-r"
+    },
+    {
+      "id": "model:bmw:m-1000-rr",
+      "summary": {
+        "en": "BMW links the M designation with racing success and high-performance models; the M 1000 RR was its first M-branded motorcycle.",
+        "zh-CN": "宝马将 M 系列与赛车成就及高性能车型联系起来；M 1000 RR 是首款冠以 M 名称的宝马摩托车。",
+        "zh-TW": "BMW將M系列與賽車成就及高性能車款連結；M 1000 RR是首款冠以M名稱的BMW摩托車。",
+        "ja": "BMWはMをレースでの成功と高性能モデルの象徴と説明しており、M 1000 RRは初めてMの名を冠したBMWの二輪車です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "BMW Motorrad presents the BMW M 1000 RR as the anniversary model M RR 50 Years M",
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0391614EN_US/bmw-motorrad-presents-the-bmw-m-1000-rr-as-the-anniversary-model-m-rr-50-years-m"
+    },
+    {
+      "id": "model:bmw-motorrad:m-1000-xr",
+      "summary": {
+        "en": "BMW links the M designation with racing success and high-performance models; the M 1000 XR is its long-distance sport bike in the M line.",
+        "zh-CN": "宝马将 M 系列与赛车成就及高性能车型联系起来；M 1000 XR 是 M 系列中的长途运动摩托。",
+        "zh-TW": "BMW將M系列與賽車成就及高性能車款連結；M 1000 XR是M系列中的長途運動摩托車。",
+        "ja": "BMWはMをレースでの成功と高性能モデルの象徴と説明しており、M 1000 XRはMシリーズのロングツーリング・スポーツモデルです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The new BMW M 1000 XR",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0437861EN/the-new-bmw-m-1000-xr"
+    },
+    {
+      "id": "model:indian:springfield",
+      "summary": {
+        "en": "Indian says the Springfield model draws on the brand's birthplace: Springfield, Massachusetts.",
+        "zh-CN": "印第安官方称，Springfield 车型承接品牌发源地——马萨诸塞州斯普林菲尔德的历史。",
+        "zh-TW": "Indian官方表示，Springfield車款承襲品牌發源地——麻薩諸塞州斯普林菲爾德的歷史。",
+        "ja": "Indianは、Springfieldモデルがブランド発祥の地であるマサチューセッツ州スプリングフィールドの歴史を受け継ぐと説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Indian Springfield Motorcycles",
+      "source_url": "https://www.indianmotorcycle.com/en-us/springfield-motorcycles/"
+    },
+    {
+      "id": "model:indian:springfield-dark-horse",
+      "summary": {
+        "en": "Indian says the Springfield name draws on the brand's birthplace: Springfield, Massachusetts.",
+        "zh-CN": "印第安官方称，Springfield 之名承接品牌发源地——马萨诸塞州斯普林菲尔德的历史。",
+        "zh-TW": "Indian官方表示，Springfield之名承襲品牌發源地——麻薩諸塞州斯普林菲爾德的歷史。",
+        "ja": "Indianは、Springfieldの名がブランド発祥の地であるマサチューセッツ州スプリングフィールドの歴史に由来する背景を持つと説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Indian Springfield Motorcycles",
+      "source_url": "https://www.indianmotorcycle.com/en-us/springfield-motorcycles/"
+    }
+  ]
+}

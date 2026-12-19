@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:kawasaki:w650",
+      "summary": {
+        "en": "Kawasaki traces the W name to the 1960s; its large-bike image took shape in the 1970s, and the W650 began a new chapter for the line in 1999.",
+        "zh-CN": "川崎称，W 这一名称诞生于 20 世纪 60 年代，70 年代确立了大型摩托车的品牌形象；W650 于 1999 年开启了这一系列的新篇章。",
+        "zh-TW": "川崎表示，W 這個名稱誕生於 1960 年代，並於 1970 年代確立大型重型機車的品牌形象；W650 於 1999 年為此系列開啟新篇章。",
+        "ja": "カワサキによると、「W」の名称は1960年代に生まれ、1970年代に大型二輪車のイメージを確立。W650は1999年にこの系譜の新たな歴史を刻み始めました。"
+      },
+      "source_language": "ja",
+      "source_title": "2025年式W230のカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/3294?category_id=284&site_domain=default",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:kawasaki:w800",
+      "summary": {
+        "en": "Kawasaki traces the W name to the 1960s; its large-bike image took shape in the 1970s, and the W line developed from the W650 into the W800.",
+        "zh-CN": "川崎称，W 这一名称诞生于 20 世纪 60 年代，70 年代确立了大型摩托车的品牌形象；此后这一系列由 W650 发展到 W800。",
+        "zh-TW": "川崎表示，W 這個名稱誕生於 1960 年代，並於 1970 年代確立大型重型機車的品牌形象；此後此系列由 W650 發展至 W800。",
+        "ja": "カワサキによると、「W」の名称は1960年代に生まれ、1970年代に大型二輪車のイメージを確立。その系譜はW650からW800へと発展しました。"
+      },
+      "source_language": "ja",
+      "source_title": "2025年式W230のカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/3294?category_id=284&site_domain=default",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:kawasaki:w230",
+      "summary": {
+        "en": "Kawasaki traces the W name to the 1960s; it became established as the marque’s large-bike image in the 1970s and continued through the W650 and W800 to the W230.",
+        "zh-CN": "川崎称，W 这一名称诞生于 20 世纪 60 年代，70 年代确立了大型摩托车的品牌形象；此后历经 W650、W800，延续至 W230。",
+        "zh-TW": "川崎表示，W 這個名稱誕生於 1960 年代，並於 1970 年代確立大型重型機車的品牌形象；此後歷經 W650、W800，延續至 W230。",
+        "ja": "カワサキによると、「W」の名称は1960年代に生まれ、1970年代に大型二輪車のイメージを確立。その系譜はW650、W800を経てW230へ続きます。"
+      },
+      "source_language": "ja",
+      "source_title": "2025年式W230のカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/3294?category_id=284&site_domain=default",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

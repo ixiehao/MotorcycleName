@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:triumph:thunderbird-6t",
+      "summary": {
+        "en": "Triumph says Edward Turner named Thunderbird for an eagle-like being in Native American folklore, said to bring thunder, lightning and rain.",
+        "zh-CN": "凯旋表示，Edward Turner 以北美原住民传说中的鹰形神话生物为车命名；据说它会带来雷、闪电与雨。",
+        "zh-TW": "凱旋表示，Edward Turner 以北美原住民傳說中的鷹形神話生物為車命名；據說牠會帶來雷、閃電與雨。",
+        "ja": "Triumphによると、Edward Turnerは北米先住民の伝承に登場する、雷・稲妻・雨をもたらすとされた鷲のような存在にちなんで名付けました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Triumph celebrates 120th Anniversary with a parade lap at Silverstone GP",
+      "source_url": "https://triumph-mediakits.com/en/news-articles/triumph-celebrates-120th-anniversary-with-a-parade-lap-at-silverstone-gp.html"
+    }
+  ]
+}

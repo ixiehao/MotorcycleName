@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:triumph:thunderbird-900",
+      "summary": {
+        "en": "Triumph says the original Thunderbird was named for a legendary being associated with thunder, lightning and rain; this model reuses the name.",
+        "zh-CN": "凯旋官方称，初代 Thunderbird 源自北美原住民传说中与雷电、降雨相关的神鸟；此车型沿用了该名称。",
+        "zh-TW": "凱旋官方稱，初代 Thunderbird 源自北美原住民傳說中與雷電、降雨相關的神鳥；此車型沿用了該名稱。",
+        "ja": "トライアンフ公式によると、初代Thunderbirdは雷や雨をもたらすとされる伝説上の鳥に由来し、本車はその名称を受け継いでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Triumph celebrates 120th anniversary with a parade lap at Silverstone GP",
+      "source_url": "https://triumph-mediakits.com/en/news-articles/triumph-celebrates-120th-anniversary-with-a-parade-lap-at-silverstone-gp.html"
+    },
+    {
+      "id": "model:harley-davidson:xlcr",
+      "summary": {
+        "en": "Harley-Davidson’s official H.O.G. archive expands “CR” in XLCR as “Café Racer.”",
+        "zh-CN": "哈雷官方 H.O.G. 杂志明确说明：XLCR 中的“CR”是 Café Racer（咖啡赛车）。",
+        "zh-TW": "哈雷官方 H.O.G. 雜誌明確說明：XLCR 中的「CR」是 Café Racer（咖啡賽車）。",
+        "ja": "ハーレーダビッドソン公式H.O.G.誌は、XLCRの「CR」を「Café Racer」と説明しています。"
+      },
+      "source_language": "de",
+      "canonical_name_column": "en",
+      "source_title": "Das Magazin zum Erlebnis H.O.G.® | Herbst 2009",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/de/2009-autumn.pdf"
+    }
+  ]
+}

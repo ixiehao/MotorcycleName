@@ -1,0 +1,28 @@
+{
+  "models": [
+    {
+      "id": "model:sym:mmbcu-158",
+      "explained_name_form": "CU",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "SYM says the C in its CU series means Crossover, while U means a Unique design style. Its MMBCU page also describes mamba-snake design inspiration, but does not explicitly expand “MMB”; only CU is explained here.",
+        "zh-CN": "三阳说明，CU 系列中的 C 代表跨界（Crossover），U 代表独特的设计风格（Unique）。MMBCU 官方页面也提到曼巴蛇仿生设计，但没有明确说明“MMB”是何缩写；此处只解释 CU。",
+        "zh-TW": "三陽說明，CU 系列中的 C 代表跨界（Crossover），U 代表獨特的設計風格（Unique）。MMBCU 官方頁面也提到曼巴蛇仿生設計，但沒有明確說明「MMB」是何縮寫；此處只解釋 CU。",
+        "ja": "SYMは、CUシリーズのCはCrossover、Uは独自のデザインスタイル（Unique）を表すと説明しています。MMBCUの公式ページにはマンバヘビをモチーフにしたデザインも記載されていますが、「MMB」の展開は明示されていないため、ここではCUのみを説明します。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "MMBCU 官方車款頁：全新的 CU 系列",
+      "source_url": "https://tw.sym-global.com/mmbcu"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:sym:adxtg-400",
+    "model:sym:husky-125-adv",
+    "model:sym:jet-sl-125",
+    "model:sym:jet-sl-150",
+    "model:sym:jet-x-150",
+    "model:sym:maxsym-tl-508",
+    "model:sym:mmbcu-158"
+  ],
+  "review_note": "2026-10-19：依据当前 dist/motorcycle-names-database.json 与所有 data/name_origins*.json 中的 reviewed_model_ids/models 条目精确计算，SYM 共 12 款、既有覆盖 5 款，本批未审 7 款。逐项仅检索并核对 SYM 官方资料（tw.sym-global.com）。MMBCU 官方车型页 https://tw.sym-global.com/mmbcu 明确说明 CU 系列的 C 代表 Crossover，U 代表设计风格的 Unique，因此仅为 MMBCU 记录名称组件 CU；该页虽把车型设计与曼巴蛇联系起来，但没有明说 MMB 是 Mamba 的缩写，故不如此推断。ADXTG 官方车型页及新闻稿介绍其 ADV 跨界定位和剑齿虎设计灵感，但没有解释 ADXTG 字母；JET SL 官方页及新闻稿介绍竞赛定位和产品设计，没有释义 JET/SL；Maxsym TL 官方车型页介绍旗舰跑旅定位，未说明 Maxsym/TL 的命名来源；对 Husky 125 ADV 的官方检索也未发现直接车名解释。以上未解释的模型均仅标记已审，不根据普通词义、车型定位、系列描述或媒体说法推导名称含义。"
+}

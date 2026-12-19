@@ -1,0 +1,82 @@
+{
+  "models": [
+    {
+      "id": "model:piaggio:ape-50",
+      "summary": {
+        "en": "Piaggio says “Ape” means “bee” in Italian and links the name to the insect’s industrious, productive character.",
+        "zh-CN": "Piaggio 说明，Ape 在意大利语中意为“蜜蜂”，并以蜜蜂勤劳、高效的形象解释这个名称。",
+        "zh-TW": "Piaggio 說明，Ape 在義大利語中意為「蜜蜂」，並以蜜蜂勤勞、高效的形象解釋這個名稱。",
+        "ja": "Piaggioによると、「Ape」はイタリア語で「ミツバチ」を意味し、働き者で生産的な昆虫のイメージにちなんでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ape (1948-2019): an Italian story",
+      "source_url": "https://press.piaggiogroup.com/en_EN/post/show/137787/ape-1948-2019-an-italian-story.html"
+    },
+    {
+      "id": "model:piaggio:ape-calessino",
+      "summary": {
+        "en": "Piaggio says “Ape” means “bee” in Italian and links the name to the insect’s industrious, productive character; the source does not explain “Calessino.”",
+        "zh-CN": "Piaggio 说明，Ape 在意大利语中意为“蜜蜂”，并以蜜蜂勤劳、高效的形象解释这个部分；资料未解释“Calessino”。",
+        "zh-TW": "Piaggio 說明，Ape 在義大利語中意為「蜜蜂」，並以蜜蜂勤勞、高效的形象解釋這個部分；資料未解釋「Calessino」。",
+        "ja": "Piaggioによると、「Ape」はイタリア語で「ミツバチ」を意味し、働き者で生産的な昆虫のイメージにちなんでいます。この資料では「Calessino」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ape (1948-2019): an Italian story",
+      "source_url": "https://press.piaggiogroup.com/en_EN/post/show/137787/ape-1948-2019-an-italian-story.html"
+    },
+    {
+      "id": "model:piaggio:vespa-98",
+      "summary": {
+        "en": "Piaggio's official history says Enrico Piaggio compared the 98 cc prototype's buzz to a wasp, prompting the name Vespa (Italian for “wasp”).",
+        "zh-CN": "Piaggio 官方史述称，Enrico Piaggio 听到 98cc 原型车发动机的嗡鸣后联想到黄蜂，由此得名 Vespa（意大利语“黄蜂”）。",
+        "zh-TW": "Piaggio 官方史述稱，Enrico Piaggio 聽到 98cc 原型車引擎的嗡鳴後聯想到黃蜂，因此得名 Vespa（義大利語「黃蜂」）。",
+        "ja": "Piaggio公式史によると、エンリコ・ピアッジオは98cc試作車のエンジン音をハチにたとえ、Vespa（イタリア語で「ハチ」）という名につながりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Year 1946 | Vespa UK",
+      "source_url": "https://www.vespa.com/gb_EN/timeline/40/"
+    },
+    {
+      "id": "model:piaggio:liberty-50",
+      "summary": {
+        "en": "Piaggio describes Liberty as synonymous with freedom and independence; the source does not state the original naming decision.",
+        "zh-CN": "Piaggio 将 Liberty 描述为自由与独立的代名词；该资料没有说明最初的命名过程。",
+        "zh-TW": "Piaggio 將 Liberty 描述為自由與獨立的代名詞；該資料沒有說明最初的命名過程。",
+        "ja": "PiaggioはLibertyを「自由と独立」の代名詞として紹介しています。この資料は命名時の経緯までは述べていません。"
+      },
+      "source_language": "it",
+      "canonical_name_column": "en",
+      "source_title": "Piaggio, Aprilia e Moto Guzzi protagoniste al Motodays 2018",
+      "source_url": "https://www.piaggiogroup.com/it/archivio/comunicati/piaggio-aprilia-e-moto-guzzi-protagoniste-al-motodays-2018"
+    },
+    {
+      "id": "model:piaggio:liberty-125",
+      "summary": {
+        "en": "Piaggio describes Liberty as synonymous with freedom and independence; the source does not state the original naming decision.",
+        "zh-CN": "Piaggio 将 Liberty 描述为自由与独立的代名词；该资料没有说明最初的命名过程。",
+        "zh-TW": "Piaggio 將 Liberty 描述為自由與獨立的代名詞；該資料沒有說明最初的命名過程。",
+        "ja": "PiaggioはLibertyを「自由と独立」の代名詞として紹介しています。この資料は命名時の経緯までは述べていません。"
+      },
+      "source_language": "it",
+      "canonical_name_column": "en",
+      "source_title": "Piaggio, Aprilia e Moto Guzzi protagoniste al Motodays 2018",
+      "source_url": "https://www.piaggiogroup.com/it/archivio/comunicati/piaggio-aprilia-e-moto-guzzi-protagoniste-al-motodays-2018"
+    },
+    {
+      "id": "model:piaggio:zip",
+      "summary": {
+        "en": "Piaggio describes the name “Zip” as “easy and quick”; it does not present this as an acronym or a deeper etymology.",
+        "zh-CN": "Piaggio 将名称“Zip”描述为“轻松、利落”；官方资料没有把它解释为缩写或更深层的词源。",
+        "zh-TW": "Piaggio 將名稱「Zip」描述為「輕鬆、俐落」；官方資料沒有將它解釋為縮寫或更深層的詞源。",
+        "ja": "Piaggioは「Zip」という名前を「手軽で軽快」と説明しています。略語や語源としての説明ではありません。"
+      },
+      "source_language": "it",
+      "canonical_name_column": "en",
+      "source_title": "Gamma scooter Piaggio 50 cc",
+      "source_url": "https://press.piaggiogroup.com/it_IT/post/show/136686/50-cc-piaggio-scooter-range.html"
+    }
+  ]
+}

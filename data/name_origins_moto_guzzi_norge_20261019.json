@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:moto-guzzi:gt500-norge",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Piaggio Group says the 1928 Guzzi G.T. was named Norge in honor of the Italian airship’s Arctic expedition; it gives no literal translation of the word.",
+        "zh-CN": "Piaggio 集团称，1928 年 Guzzi G.T. 以意大利飞艇「Norge」的北极圈远征为纪念；资料未说明这个词的字面词源。",
+        "zh-TW": "Piaggio 集團稱，1928 年 Guzzi G.T. 以義大利飛艇「Norge」的北極圈遠征為紀念；資料未說明這個詞的字面詞源。",
+        "ja": "Piaggio Groupによると、1928年のGuzzi G.T.はイタリア飛行船「Norge」の北極圏遠征を記念して命名されました。語そのものの語源は示されていません。"
+      },
+      "source_language": "en",
+      "source_title": "MOTO GUZZI STORY: 100 YEARS OF AUTHENTIC PASSION",
+      "source_url": "https://wide.piaggiogroup.com/en/articles/corporate/moto-guzzi-story-100-years-of-authentic-passion/index.html"
+    }
+  ]
+}

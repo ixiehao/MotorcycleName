@@ -1,0 +1,42 @@
+{
+  "models": [
+    {
+      "id": "model:bultaco:tss-125",
+      "summary": {
+        "en": "Bultaco’s official history expands TSS as “Tralla Super Sport.”",
+        "zh-CN": "Bultaco 官方历史将 TSS 展开为“Tralla Super Sport”（Tralla 超级运动版）。",
+        "zh-TW": "Bultaco 官方歷史將 TSS 展開為「Tralla Super Sport」（Tralla 超級運動版）。",
+        "ja": "Bultacoの公式ヒストリーでは、TSSは「Tralla Super Sport」の略称と説明されています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "explained_name_form": "TSS",
+      "canonical_name_form": "TSS",
+      "source_title": "Bultaco — official history",
+      "source_url": "https://www.bultaco.es/index-eng"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:bultaco:alpina-250",
+    "model:bultaco:alpina-350",
+    "model:bultaco:astro-250",
+    "model:bultaco:astro-360",
+    "model:bultaco:brinco",
+    "model:bultaco:el-bandido",
+    "model:bultaco:el-tigre",
+    "model:bultaco:frontera-250",
+    "model:bultaco:frontera-370",
+    "model:bultaco:lobito-125",
+    "model:bultaco:matador-250",
+    "model:bultaco:mercurio-125",
+    "model:bultaco:mercurio-155",
+    "model:bultaco:metralla-62",
+    "model:bultaco:metralla-mk2",
+    "model:bultaco:sherpa-t",
+    "model:bultaco:sherpa-t-350",
+    "model:bultaco:streaker-125",
+    "model:bultaco:tralla-101",
+    "model:bultaco:tss-125"
+  ],
+  "review_note": "2026-10-19: 依据当前 dist/motorcycle-names-database.json 的 Bultaco 车型，并与全部现有 name_origins*.json 中的 reviewed_model_ids 和释义条目精确比对：共 21 款，既有 Pursang 250 释义覆盖 1 款，本批待审 20 款。逐项检索 Bultaco 官方网站的品牌历史及官方车型目录页（https://www.bultaco.es/index-eng；https://www.bultaco.es/interior-eng.html?slide=16），并只收录直接说明车型名称的厂商表述。确认 TSS 125：官方历史明确称其源自商业车型 Tralla Super Sport，并称之为 TSS，因此记录 TSS 的展开。其余 19 款未找到官方对其具体车名由来的直接说明：Alpina 250、Alpina 350、Astro 250、Astro 360、Brinco、El Bandido、El Tigre、Frontera 250、Frontera 370、Lobito 125、Matador 250、Mercurio 125、Mercurio 155、Metralla 62、Metralla MK2、Sherpa T、Sherpa T 350、Streaker 125、Tralla 101。官方页面虽说明若干车型用途、规格、市场、赛事或名称出现的背景，但不等于解释这些名称为何被选用，故未据此生成释义。另有官方 Pursang 命名解释已由先前 sidecar 记录，本批未重复；未采纳媒体、俱乐部、百科及普通词义推测。"
+}

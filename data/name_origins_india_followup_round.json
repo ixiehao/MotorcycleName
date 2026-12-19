@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:indian:chief",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. The source does not explain the word Chief itself.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方未说明 Chief 一词本身的由来。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方未說明Chief一詞本身的由來。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。Chiefという語自体の由来は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:chief-dark-horse",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. Indian describes Dark Horse models by their blacked-out styling, but does not explain the label's origin.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方以黑化风格描述 Dark Horse 系列，但未说明该称谓的由来。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方以黑化風格描述Dark Horse系列，但未說明該稱謂的由來。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。Dark Horseは黒を基調としたスタイルのモデル群と説明されていますが、呼称の由来は明かされていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:chief-bobber-dark-horse",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. Indian describes Dark Horse models by their blacked-out styling; the source does not explain Bobber or the Dark Horse label's origin.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方以黑化风格描述 Dark Horse 系列，但未说明该称谓的由来，也未解释 Bobber 后缀。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方以黑化風格描述Dark Horse系列，但未說明該稱謂的由來，也未解釋Bobber後綴。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。Dark Horseは黒を基調としたスタイルのモデル群と説明されていますが、呼称の由来とBobberの意味は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:super-chief-limited",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. The source does not explain Super or Limited.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方未解释 Super、Limited 后缀。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方未解釋Super、Limited後綴。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。SuperとLimitedの由来は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:chief-bobber",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. The source does not explain Bobber.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方未解释 Bobber 后缀。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方未解釋Bobber後綴。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。Bobberの由来は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:chief-original",
+      "summary": {
+        "en": "Indian says the Chief line began in 1922. Its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief. The source does not explain the word Chief itself.",
+        "zh-CN": "印第安官方称 Chief 系列始于 1922 年。当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；官方未说明 Chief 一词本身的由来。",
+        "zh-TW": "Indian官方表示Chief系列始於1922年。當時動力最強的74立方英吋Chief 74因而得名Big Chief；官方未說明Chief一詞本身的由來。",
+        "ja": "Indian公式によるとChief系譜は1922年に始まりました。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれました。Chiefという語自体の由来は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:chief-vintage-125th-anniversary",
+      "summary": {
+        "en": "Indian traces the Chief line to 1922: its 74-cubic-inch Chief 74, then the brand's most powerful model, earned the name Big Chief; today's Chief honors that original. The source does not explain Vintage or the anniversary wording.",
+        "zh-CN": "印第安官方将 Chief 系列追溯至 1922 年：当时动力最强的 74 立方英寸 Chief 74 因而得名 Big Chief；如今的 Chief 致敬这款原型。官方未解释 Vintage 或周年纪念后缀。",
+        "zh-TW": "Indian官方將Chief系列追溯至1922年：當時動力最強的74立方英吋Chief 74因而得名Big Chief；如今的Chief致敬這款原型。官方未解釋Vintage或週年紀念後綴。",
+        "ja": "Indian公式はChief系譜を1922年にさかのぼります。当時最も高出力だった74立方インチのChief 74は「Big Chief」と呼ばれ、現在のChiefはその原型をたたえています。Vintageと周年記念の由来は説明されていません。"
+      },
+      "source_language": "es-US",
+      "canonical_name_column": "en",
+      "source_title": "Colección Milestones — 1922 Indian Chief",
+      "source_url": "https://www.indianmotorcycle.com/es-us/milestones-collection/"
+    },
+    {
+      "id": "model:indian:scout-sixty",
+      "summary": {
+        "en": "Indian says the Scout Sixty’s name comes from its 60-cubic-inch (999 cc) engine.",
+        "zh-CN": "Indian 官方说明，Scout Sixty 名称中的 Sixty 来自其 60 立方英寸（999 cc）发动机。",
+        "zh-TW": "Indian 官方說明，Scout Sixty 名稱中的 Sixty 來自其 60 立方英吋（999 cc）引擎。",
+        "ja": "Indian公式によると、Scout Sixtyの「Sixty」は60立方インチ（999 cc）のエンジンに由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Indian Motorcycle unveils the versatile and affordable Scout Sixty",
+      "source_url": "https://www.indianmotorcycle.media/indian-motorcycle-unveils-the-versatile-and-affordable-scout-sixty-102783/"
+    }
+  ]
+}

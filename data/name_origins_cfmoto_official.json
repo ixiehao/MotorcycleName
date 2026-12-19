@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:cfmoto:650mt",
+      "summary": {
+        "en": "CFMOTO says MT stands for “Multi-functional Touring.”",
+        "zh-CN": "CFMOTO 明确说明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "zh-TW": "CFMOTO 明確說明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "ja": "CFMOTOによると、MTは「Multi-functional Touring」を表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "CFMOTO sets the excitement level for 2025 with massive international launch in Portugal and new Motorcycle and ORV models",
+      "source_url": "https://www.cfmoto.com/global/media-center/news/news/cfmoto-sets-the-excitement-level-for-2025-with-massive-internati.html"
+    },
+    {
+      "id": "model:cfmoto:800mt",
+      "summary": {
+        "en": "CFMOTO says MT stands for “Multi-functional Touring.”",
+        "zh-CN": "CFMOTO 明确说明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "zh-TW": "CFMOTO 明確說明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "ja": "CFMOTOによると、MTは「Multi-functional Touring」を表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "CFMOTO sets the excitement level for 2025 with massive international launch in Portugal and new Motorcycle and ORV models",
+      "source_url": "https://www.cfmoto.com/global/media-center/news/news/cfmoto-sets-the-excitement-level-for-2025-with-massive-internati.html"
+    },
+    {
+      "id": "model:cfmoto:450mt",
+      "summary": {
+        "en": "CFMOTO says MT stands for “Multi-functional Touring.”",
+        "zh-CN": "CFMOTO 明确说明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "zh-TW": "CFMOTO 明確說明，MT 代表 “Multi-functional Touring”（多功能旅行）。",
+        "ja": "CFMOTOによると、MTは「Multi-functional Touring」を表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "CFMOTO sets the excitement level for 2025 with massive international launch in Portugal and new Motorcycle and ORV models",
+      "source_url": "https://www.cfmoto.com/global/media-center/news/news/cfmoto-sets-the-excitement-level-for-2025-with-massive-internati.html"
+    },
+    {
+      "id": "model:cfmoto:mt-x",
+      "summary": {
+        "en": "CFMOTO says the MT prefix in MT-X stands for “Multi-functional Touring”; the cited source does not explain X.",
+        "zh-CN": "CFMOTO 说明 MT-X 中的 MT 代表 “Multi-functional Touring”（多功能旅行）；该来源未解释 X。",
+        "zh-TW": "CFMOTO 說明 MT-X 中的 MT 代表 “Multi-functional Touring”（多功能旅行）；該來源未解釋 X。",
+        "ja": "CFMOTOによると、MT-XのMTは「Multi-functional Touring」を表します。引用元ではXの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "CFMOTO sets the excitement level for 2025 with massive international launch in Portugal and new Motorcycle and ORV models",
+      "source_url": "https://www.cfmoto.com/global/media-center/news/news/cfmoto-sets-the-excitement-level-for-2025-with-massive-internati.html"
+    },
+    {
+      "id": "model:cfmoto:1000mt-x",
+      "summary": {
+        "en": "CFMOTO says the MT prefix in MT-X stands for “Multi-functional Touring”; the cited source does not explain X.",
+        "zh-CN": "CFMOTO 说明 1000 MT-X 中的 MT 代表 “Multi-functional Touring”（多功能旅行）；该来源未解释 X。",
+        "zh-TW": "CFMOTO 說明 1000 MT-X 中的 MT 代表 “Multi-functional Touring”（多功能旅行）；該來源未解釋 X。",
+        "ja": "CFMOTOによると、1000 MT-XのMTは「Multi-functional Touring」を表します。引用元ではXの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "CFMOTO sets the excitement level for 2025 with massive international launch in Portugal and new Motorcycle and ORV models",
+      "source_url": "https://www.cfmoto.com/global/media-center/news/news/cfmoto-sets-the-excitement-level-for-2025-with-massive-internati.html"
+    }
+  ]
+}

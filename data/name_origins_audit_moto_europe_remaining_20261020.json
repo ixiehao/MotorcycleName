@@ -1,0 +1,102 @@
+{
+  "models": [
+    {
+      "id": "model:aprilia:rs-125",
+      "explained_name_form": "RS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness; it gives no letter-by-letter expansion or explanation of other name elements.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格；资料未逐字母展开，也未解释名称中的其他部分。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格；資料未逐字母展開，也未解釋名稱中的其他部分。",
+        "ja": "Apriliaによると、RSの略号は同社のスポーティネスを表しますが、各文字の展開形や名称のほかの部分は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-125-2t",
+      "explained_name_form": "RS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness; it gives no letter-by-letter expansion or explanation of other name elements.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格；资料未逐字母展开，也未解释名称中的其他部分。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格；資料未逐字母展開，也未解釋名稱中的其他部分。",
+        "ja": "Apriliaによると、RSの略号は同社のスポーティネスを表しますが、各文字の展開形や名称のほかの部分は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-250",
+      "explained_name_form": "RS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness; it gives no letter-by-letter expansion or explanation of other name elements.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格；资料未逐字母展开，也未解释名称中的其他部分。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格；資料未逐字母展開，也未解釋名稱中的其他部分。",
+        "ja": "Apriliaによると、RSの略号は同社のスポーティネスを表しますが、各文字の展開形や名称のほかの部分は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-457",
+      "explained_name_form": "RS 457",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness and 457 is the 457 cc displacement; it gives no letter-by-letter expansion for RS.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格，457 取自 457 cc 排量；资料未逐字母展开 RS。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格，457 取自 457 cc 排氣量；資料未逐字母展開 RS。",
+        "ja": "Apriliaによると、RSの略号はスポーティネスを表し、457は排気量457 ccに由来します。RSの各文字の展開形は示されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-457-gp-replica",
+      "explained_name_form": "RS 457",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness and 457 is the 457 cc displacement; it does not expand RS or explain GP Replica.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格，457 取自 457 cc 排量；资料未逐字母展开 RS，也未解释 GP Replica。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格，457 取自 457 cc 排氣量；資料未逐字母展開 RS，也未解釋 GP Replica。",
+        "ja": "Apriliaによると、RSの略号はスポーティネスを表し、457は排気量457 ccに由来します。RSの展開形とGP Replicaの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-50",
+      "explained_name_form": "RS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness; it gives no letter-by-letter expansion or explanation of other name elements.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格；资料未逐字母展开，也未解释名称中的其他部分。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格；資料未逐字母展開，也未解釋名稱中的其他部分。",
+        "ja": "Apriliaによると、RSの略号は同社のスポーティネスを表しますが、各文字の展開形や名称のほかの部分は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    },
+    {
+      "id": "model:aprilia:rs-660",
+      "explained_name_form": "RS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RS designation represents sportiness; it gives no letter-by-letter expansion or explanation of other name elements.",
+        "zh-CN": "Aprilia 官方称，RS 字母标识代表其运动风格；资料未逐字母展开，也未解释名称中的其他部分。",
+        "zh-TW": "Aprilia 官方稱，RS 字母標識代表其運動風格；資料未逐字母展開，也未解釋名稱中的其他部分。",
+        "ja": "Apriliaによると、RSの略号は同社のスポーティネスを表しますが、各文字の展開形や名称のほかの部分は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RS 457, a new chapter in the Aprilia RS saga",
+      "source_url": "https://press.piaggiogroup.com/en_en/post/show/274835/aprilia-rs-457-il-nuovo-capi.html"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:royal-enfield:classic-650-125th-anniversary",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Royal Enfield says the “Classic 650” carries forward the Classic 350 and Classic-series legacy; this explains that name component, not “125th Anniversary Edition.”",
+        "zh-CN": "Royal Enfield 称，“Classic 650”延续了 Classic 350 及 Classic 系列传统；此说明仅涉及这一名称部分，不解释“125th Anniversary Edition”。",
+        "zh-TW": "Royal Enfield 表示，「Classic 650」延續了 Classic 350 及 Classic 車系傳承；此說明僅涉及這部分名稱，不解釋「125th Anniversary Edition」。",
+        "ja": "Royal Enfieldによると、「Classic 650」はClassic 350とClassicシリーズの伝統を受け継いでいます。この説明は名称の該当部分に限られ、「125th Anniversary Edition」の由来ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Royal Enfield Classic 650 Price, Colours & Images in India",
+      "source_url": "https://www.royalenfield.com/in/en/motorcycles/classic-650/"
+    }
+  ]
+}

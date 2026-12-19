@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "model:jawa:perak",
+      "summary": {
+        "en": "JAWA says its 1946 250 earned the “Pérák” designation for its advanced design; the current 350 CL shares that historic name.",
+        "zh-CN": "JAWA 官方称，1946 年 250 车型因设计先进而获得“Pérák”称号；现款 350 CL 沿用这一历史名称。",
+        "zh-TW": "JAWA 官方表示，1946 年 250 車款因設計先進而獲得「Pérák」稱號；現款 350 CL 沿用這個歷史名稱。",
+        "ja": "JAWAによると、1946年の250は先進的な設計から「Pérák」と呼ばれるようになり、現行の350 CLもその歴史的な名称を受け継いでいます。"
+      },
+      "source_language": "cs",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Perak",
+      "explained_name_form": "Perak",
+      "source_title": "Historické mezníky (Historical Milestones)",
+      "source_url": "https://www.jawa.eu/historicke-mezniky"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:jawa:175",
+    "model:jawa:250-353",
+    "model:jawa:250-559",
+    "model:jawa:250-bizon",
+    "model:jawa:250-californian",
+    "model:jawa:250-duplex-blok",
+    "model:jawa:250-special",
+    "model:jawa:350",
+    "model:jawa:350-354",
+    "model:jawa:350-360",
+    "model:jawa:350-361-sport",
+    "model:jawa:350-634",
+    "model:jawa:350-638",
+    "model:jawa:350-639",
+    "model:jawa:350-californian",
+    "model:jawa:350-ohv",
+    "model:jawa:350-perak",
+    "model:jawa:350-sv",
+    "model:jawa:500-ohc",
+    "model:jawa:500-ohv",
+    "model:jawa:babetta",
+    "model:jawa:perak"
+  ],
+  "review_note": "2026-10-20: 按当前 dist/motorcycle-names-database.json 的 list 与 cross_market、此前全部 data/name_origins*.json 的 reviewed_model_ids / models 及模型内 name_origin 精确重算 Jawa 覆盖：共 23 款，已有 250 Pérák 一条说明；本批恰为余下全部 22 个未覆盖 ID。逐一按 175、250/350 各型、Pérák、Kývačka、Panelka、Bizon、Californian、Duplex-Blok、Special、Automatic、Sport、634/638/639、OHV/OHC/SV 与 Babetta 等名称核查 Jawa Moto 官方历史、型号目录和现售车型资料。唯一新增符合标准的记录是当前 model:jawa:perak：JAWA 官方历史年表明确说 1946 年 JAWA 250 因其先进结构获得“Pérák”称号 (https://www.jawa.eu/historicke-mezniky)；JAWA 官方现售产品页确认现代 350 CL Pérák 与历史 Pérák 承接同一名称 (https://www.jawa.eu/jawa-350-cl-perak)。该释义只绑定到现款 Perak，不外推到另一个历史 350-perak 数据项：JAWA 年表另说明 350cc 版本在 1947–1949 年间以 Ogar 品牌销售，官方资料并未清楚解释目录中的历史 350 Pérák 这个具体名称。JAWA 官方页提到 Kývačka、Panelka、Bizon、Californian 等车型/俗称及发展背景，但没有解释这些名称的由来；描述后摇臂、车身设计、市场定位也不能替代直接命名说明。未把排量数字、OHV/OHC/SV 技术字母、Duplex-Blok 结构词、常见词义、音乐/民间故事或第三方命名说法当作 OEM 解释。Babetta 的歌名由来只见于博物馆资料而非 JAWA/制造商直接材料，因此没有收录。"
+}

@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:kawasaki:h2-sx-se",
+      "summary": {
+        "en": "Kawasaki says Ninja H2 also recalls its earlier H2 (750SS Mach IV in some markets).",
+        "zh-CN": "川崎称，Ninja H2 之名也致敬早期 H2（部分市场称 750SS Mach IV）。",
+        "zh-TW": "川崎表示，Ninja H2 之名也致敬早期 H2（部分市場稱 750SS Mach IV）。",
+        "ja": "カワサキによると、Ninja H2の名は、各市場で750SS Mach IVとも呼ばれた旧H2にもちなんでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2015 Kawasaki Ninja H2",
+      "source_url": "https://content2.kawasaki.com/ContentStorage/KMC/NewsArticles/Media/7ddece22-802a-489a-b943-777f1d7109e8.pdf"
+    }
+  ]
+}

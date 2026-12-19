@@ -1,0 +1,52 @@
+{
+  "models": [
+    {
+      "id": "model:vespa:sprint-150",
+      "summary": {
+        "en": "Piaggio says the historic Sprint name evokes a sporty style.",
+        "zh-CN": "比亚乔称，Sprint 这一历史名称体现运动风格。",
+        "zh-TW": "比亞喬稱，Sprint 這一歷史名稱體現運動風格。",
+        "ja": "Piaggioによると、伝統あるSprintの名称はスポーティなスタイルを想起させます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Sprint",
+      "explained_name_form": "Sprint",
+      "source_title": "New Vespa Primavera and Vespa Sprint",
+      "source_url": "https://www.piaggiogroup.com/en/archive/press-releases/new-vespa-primavera-and-vespa-sprint"
+    },
+    {
+      "id": "model:zero:dsr",
+      "summary": {
+        "en": "Zero's owner's manual identifies DSR as “Dual Sport – Max Performance.”",
+        "zh-CN": "Zero 官方用户手册将 DSR 说明为“Dual Sport – Max Performance”（双用途运动型·高性能版）。",
+        "zh-TW": "Zero 官方使用手冊將 DSR 說明為「Dual Sport – Max Performance」（雙用途運動型·高性能版）。",
+        "ja": "Zeroの公式取扱説明書では、DSRを「Dual Sport – Max Performance」と表記しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "canonical_name_form": "DSR",
+      "explained_name_form": "DSR",
+      "source_title": "2019 Zero S/SR/DS/DSR Owner's Manual",
+      "source_url": "https://media.zeromotorcycles.com/resources/owners-manuals/2019/2019-Zero-Owners-Manual-S-SR-DS-DSR.pdf"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:vespa:elettrica",
+    "model:vespa:gts-300",
+    "model:vespa:gtv-300",
+    "model:vespa:px200e",
+    "model:beta:alp-4.0",
+    "model:beta:evo-300",
+    "model:beta:rr-300",
+    "model:beta:xtrainer-300",
+    "model:cagiva:mito-125",
+    "model:cagiva:planet-125",
+    "model:cagiva:river-600",
+    "model:cagiva:v-raptor",
+    "model:zero:fxe",
+    "model:zero:srf",
+    "model:zero:srs"
+  ],
+  "review_note": "2026-10-20: 从当前 dist/motorcycle-names-database.json 的 models.list 出发，将 Vespa、Beta、Cagiva、Zero 主车型与模型 name_origin 及全部现有 name_origins*.json 的释义/ reviewed_model_ids 精确去重后，得到本批 17 个未覆盖 ID。逐项核对官方车型目录/资料：Vespa 的官方车型目录（https://www.vespa.com/en_EN/all-models/）核实 Elettrica、GTS、GTV、PX 与 Sprint 名称；Piaggio 对 Sprint 的官方发布资料（https://www.piaggiogroup.com/en/archive/press-releases/new-vespa-primavera-and-vespa-sprint）称其历史名称体现运动风格，因此仅记录 Sprint。Zero 官方 2019 用户手册（https://media.zeromotorcycles.com/resources/owners-manuals/2019/2019-Zero-Owners-Manual-S-SR-DS-DSR.pdf）明确把 DSR 标注为“Dual Sport – Max Performance”，因此记录 DSR。Beta 官方车型目录与 Adventure/Enduro 页面（https://www.betamotor.com/en/bikes/；https://www.betamotor.com/en/adventure-range/；https://www.betamotor.com/en/enduro-range/）只说明产品类别/定位，未解释 Alp 4.0、EVO 300、RR 300、Xtrainer 300 的名称由来。Cagiva 的现存厂商历史（MV Agusta 官方历史：https://press.mvagusta.com/Info.aspx?l=international&menueid=30946）未解释 Mito 125、Planet 125、River 600、V-Raptor 的车名；未把外部历史资料、意大利普通词义、车型类别或字母联想当作官方释义。Vespa Elettrica、GTS 300、GTV 300、P200E 与 Zero FXE、SR/F、SR/S 也未找到直接的厂商车名解释，故仅记为已审核、不添加释义。"
+}

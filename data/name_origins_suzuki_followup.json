@@ -1,0 +1,169 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:gsx-8t",
+      "summary": {
+        "en": "In explaining 8TT, Suzuki associates GSX-8T with “Titan”; it does not explain “GSX” or the number 8.",
+        "zh-CN": "铃木在解释 8TT 时将 GSX-8T 与“Titan”相联系；并未解释 GSX 或数字 8。",
+        "zh-TW": "鈴木在解釋 8TT 時將 GSX-8T 與「Titan」相聯繫；並未解釋 GSX 或數字 8。",
+        "ja": "8TTの説明で、スズキはGSX-8Tを「Titan」と結び付けています。GSXや数字の8の由来は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "GSX-8TT｜デザイン｜二輪車｜スズキ",
+      "source_url": "https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm6/?page=design",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:gsx-8tt",
+      "summary": {
+        "en": "Suzuki says “TT” combines “Titan” from GSX-8T with “Timeless”; it does not explain “GSX” or the number 8.",
+        "zh-CN": "铃木说明，TT 将 GSX-8T 中的“Titan”与“Timeless”组合；并未解释 GSX 或数字 8。",
+        "zh-TW": "鈴木說明，TT 將 GSX-8T 中的「Titan」與「Timeless」組合；並未解釋 GSX 或數字 8。",
+        "ja": "スズキによると、「TT」はGSX-8Tの「Titan」と「Timeless」を組み合わせた名称です。GSXや数字の8の由来は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "GSX-8TT｜デザイン｜二輪車｜スズキ",
+      "source_url": "https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm6/?page=design",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:gsx-s1000gt",
+      "summary": {
+        "en": "Suzuki uses “GT” for “Grand Tourer”; the source explains this suffix, not the full GSX-S1000 designation.",
+        "zh-CN": "铃木将名称中的“GT”解释为“Grand Tourer”（豪华旅行车）；该资料只解释这个后缀。",
+        "zh-TW": "鈴木將名稱中的「GT」解釋為「Grand Tourer」（豪華旅行車）；該資料只解釋這個後綴。",
+        "ja": "スズキは「GT」を「Grand Tourer」の略称として説明しています。この資料が説明しているのは接尾辞のみです。"
+      },
+      "source_language": "en",
+      "source_title": "GSX-S1000GT | MOTORCYCLE | Global Suzuki",
+      "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/specialsite/2022gsx-s1000gt/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:gs1000",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs1000s",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number or “S.”",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字或 S。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字或 S。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字や「S」の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs1100",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs400",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs450",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs550",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs650",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs750",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；此處只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    },
+    {
+      "id": "model:suzuki:gs850",
+      "summary": {
+        "en": "Suzuki says “GS” traditionally denotes its four-stroke-engine models; this explains the prefix, not the model number.",
+        "zh-CN": "铃木称，GS 传统上表示其四冲程发动机车型；这里只解释前缀，不解释数字。",
+        "zh-TW": "鈴木稱，GS 傳統上表示其四行程引擎車款；这里只解釋前綴，不解釋數字。",
+        "ja": "スズキによると、「GS」は伝統的に4サイクルエンジン搭載車を表します。ここでは接頭辞のみを説明し、数字の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スペシャルレポート｜スズキ バイク",
+      "source_url": "https://www1.suzuki.co.jp/motor/sports/moto_gp/specialreport.html",
+      "canonical_name_column": "ja",
+      "explained_name_form": "GS"
+    }
+  ]
+}

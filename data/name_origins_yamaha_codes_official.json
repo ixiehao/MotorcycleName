@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:ya-1",
+      "summary": {
+        "en": "Yamaha's history says Y in YA-1 stands for Yamaha and A denotes 125; it does not explain “-1.”",
+        "zh-CN": "雅马哈官方史料说明，YA-1 中的 Y 代表 Yamaha，A 代表 125；资料未解释“-1”。",
+        "zh-TW": "山葉官方史料說明，YA-1 中的 Y 代表 Yamaha，A 代表 125；資料未解釋「-1」。",
+        "ja": "ヤマハの公式史料によると、YA-1のYはヤマハ、Aは125を表します。「-1」の意味は説明されていません。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "ja",
+      "source_title": "やまももの木は知っている ヤマハ発動機創立時代のうらばなし",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/yamamomo/005/"
+    },
+    {
+      "id": "model:yamaha:yz125",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz250",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz250f",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz250x",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz450f",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz450fx",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz65",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    },
+    {
+      "id": "model:yamaha:yz85",
+      "summary": {
+        "en": "Yamaha says choosing “YZ” for its product name reflected developers’ wish to pioneer a new category for off-road riders worldwide; it does not define Y and Z separately.",
+        "zh-CN": "雅马哈称，在产品名称中采用“YZ”，体现开发者开创新类别、将其带给全球越野爱好者的愿望；资料未分别解释 Y、Z。",
+        "zh-TW": "山葉表示，在產品名稱中採用「YZ」，體現開發者開創新類別、將其帶給全球越野愛好者的願望；資料未分別解釋 Y、Z。",
+        "ja": "ヤマハによると、製品名に「YZ」を採用したのは、新しいカテゴリーを切り開き、世界中のオフロード愛好者に届けたいという開発者の思いを表しています。YとZそれぞれの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter I Off-road Gems: The YZ250FX and WR250F",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch1/"
+    }
+  ]
+}

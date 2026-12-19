@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:aprilia:rsv4-xtrenta",
+      "explained_name_form": "XTrenta",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Aprilia says the RSV4 XTrenta was created to mark 30 years since its first world title; the source does not explain the word's literal construction.",
+        "zh-CN": "Aprilia 表示，RSV4 XTrenta 为纪念品牌首个世界冠军头衔 30 周年而打造；官方资料没有进一步解释这个词的字面构成。",
+        "zh-TW": "Aprilia 表示，RSV4 XTrenta 為紀念品牌首個世界冠軍頭銜 30 週年而打造；官方資料沒有進一步解釋這個詞的字面構成。",
+        "ja": "Apriliaによると、RSV4 XTrentaは初の世界タイトル獲得から30周年を記念して製作されました。名称の字面上の構成については説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Aprilia RSV4 XTrenta",
+      "source_url": "https://www.aprilia.com/en_EN/aprilia-world/news-aprilia/aprilia-rsv4-xtrenta/"
+    }
+  ]
+}

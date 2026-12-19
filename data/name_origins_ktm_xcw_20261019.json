@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:ktm:150-xc-w",
+      "summary": {
+        "en": "KTM says XC means Cross Country and W means wide-ratio transmission; it does not explain the displacement number.",
+        "zh-CN": "KTM 说明 XC 代表 Cross Country（越野赛），W 代表宽齿比变速箱；资料未解释排量数字。",
+        "zh-TW": "KTM 說明 XC 代表 Cross Country（越野賽），W 代表寬齒比變速箱；資料未解釋排氣量數字。",
+        "ja": "KTMによると、XCはCross Country、Wはワイドレシオトランスミッションを表します。排気量の数字は説明されていません。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "MY2026オフロードモデル シリーズ別相違点",
+      "source_url": "https://www.ktm.com/ja-jp/ktm-world/news/2026_ktm_xc-w-exc_japan.html"
+    },
+    {
+      "id": "model:ktm:300-xc-w",
+      "summary": {
+        "en": "KTM says XC means Cross Country and W means wide-ratio transmission; it does not explain the displacement number.",
+        "zh-CN": "KTM 说明 XC 代表 Cross Country（越野赛），W 代表宽齿比变速箱；资料未解释排量数字。",
+        "zh-TW": "KTM 說明 XC 代表 Cross Country（越野賽），W 代表寬齒比變速箱；資料未解釋排氣量數字。",
+        "ja": "KTMによると、XCはCross Country、Wはワイドレシオトランスミッションを表します。排気量の数字は説明されていません。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "MY2026オフロードモデル シリーズ別相違点",
+      "source_url": "https://www.ktm.com/ja-jp/ktm-world/news/2026_ktm_xc-w-exc_japan.html"
+    }
+  ]
+}

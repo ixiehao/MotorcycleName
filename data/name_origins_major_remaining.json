@@ -1,0 +1,277 @@
+{
+  "models": [
+    {
+      "id": "model:harley-davidson:cvo-road-glide",
+      "summary": {
+        "en": "CVO means Custom Vehicle Operations, Harley-Davidson’s limited-production factory-custom line.",
+        "zh-CN": "CVO 是 Custom Vehicle Operations（定制车辆运营）的缩写，指哈雷的小批量厂方定制系列。",
+        "zh-TW": "CVO 是 Custom Vehicle Operations（客製車輛部門）的縮寫，指哈雷的小批量廠方客製系列。",
+        "ja": "CVOはCustom Vehicle Operationsの略で、ハーレーダビッドソンの少量生産ファクトリーカスタムシリーズです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2012 CVO Models (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-012.pdf"
+    },
+    {
+      "id": "model:harley-davidson:cvo-road-glide-rr",
+      "summary": {
+        "en": "CVO means Custom Vehicle Operations, Harley-Davidson’s limited-production factory-custom line.",
+        "zh-CN": "CVO 是 Custom Vehicle Operations（定制车辆运营）的缩写，指哈雷的小批量厂方定制系列。",
+        "zh-TW": "CVO 是 Custom Vehicle Operations（客製車輛部門）的縮寫，指哈雷的小批量廠方客製系列。",
+        "ja": "CVOはCustom Vehicle Operationsの略で、ハーレーダビッドソンの少量生産ファクトリーカスタムシリーズです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2012 CVO Models (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-012.pdf"
+    },
+    {
+      "id": "model:harley-davidson:cvo-road-glide-st",
+      "summary": {
+        "en": "CVO means Custom Vehicle Operations, Harley-Davidson’s limited-production factory-custom line.",
+        "zh-CN": "CVO 是 Custom Vehicle Operations（定制车辆运营）的缩写，指哈雷的小批量厂方定制系列。",
+        "zh-TW": "CVO 是 Custom Vehicle Operations（客製車輛部門）的縮寫，指哈雷的小批量廠方客製系列。",
+        "ja": "CVOはCustom Vehicle Operationsの略で、ハーレーダビッドソンの少量生産ファクトリーカスタムシリーズです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2012 CVO Models (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-012.pdf"
+    },
+    {
+      "id": "model:harley-davidson:cvo-street-glide",
+      "summary": {
+        "en": "CVO means Custom Vehicle Operations, Harley-Davidson’s limited-production factory-custom line.",
+        "zh-CN": "CVO 是 Custom Vehicle Operations（定制车辆运营）的缩写，指哈雷的小批量厂方定制系列。",
+        "zh-TW": "CVO 是 Custom Vehicle Operations（客製車輛部門）的縮寫，指哈雷的小批量廠方客製系列。",
+        "ja": "CVOはCustom Vehicle Operationsの略で、ハーレーダビッドソンの少量生産ファクトリーカスタムシリーズです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2012 CVO Models (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-012.pdf"
+    },
+    {
+      "id": "model:harley-davidson:duo-glide",
+      "summary": {
+        "en": "Harley-Davidson says the 1958 addition of rear suspension brought a name change from Hydra Glide to Duo Glide.",
+        "zh-CN": "哈雷记载，1958 年加入后悬挂后，车型名从 Hydra Glide 改为 Duo Glide。",
+        "zh-TW": "哈雷記載，1958 年加入後懸吊後，車名從 Hydra Glide 改為 Duo Glide。",
+        "ja": "ハーレーダビッドソンによると、1958年にリアサスペンションを追加した際、車名はHydra GlideからDuo Glideに変更されました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "50 Years of the Electra Glide (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-031.pdf"
+    },
+    {
+      "id": "model:harley-davidson:electra-glide",
+      "summary": {
+        "en": "The 1965 electric starter prompted Harley-Davidson to replace Duo Glide with the name Electra Glide.",
+        "zh-CN": "1965 年加入电启动后，哈雷以 Electra Glide 取代 Duo Glide 作为车型名。",
+        "zh-TW": "1965 年加入電啟動後，哈雷以 Electra Glide 取代 Duo Glide 作為車名。",
+        "ja": "1965年のセルフスターター採用に伴い、ハーレーダビッドソンはDuo GlideからElectra Glideへ車名を変更しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "50 Years of the Electra Glide (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-031.pdf"
+    },
+    {
+      "id": "model:harley-davidson:electra-glide-ultra-limited",
+      "summary": {
+        "en": "The Electra Glide name dates to 1965, when an electric starter replaced the earlier Duo Glide name.",
+        "zh-CN": "Electra Glide 之名始于 1965 年：电启动加入后，哈雷以它取代了此前的 Duo Glide。",
+        "zh-TW": "Electra Glide 之名始於 1965 年：加入電啟動後，哈雷以此名取代先前的 Duo Glide。",
+        "ja": "Electra Glideの名は1965年に登場し、セルフスターター採用を機に、それまでのDuo Glideに代わりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "50 Years of the Electra Glide (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-031.pdf"
+    },
+    {
+      "id": "model:harley-davidson:flhs",
+      "summary": {
+        "en": "The Electra Glide name dates to 1965, when an electric starter replaced the earlier Duo Glide name.",
+        "zh-CN": "Electra Glide 之名始于 1965 年：电启动加入后，哈雷以它取代了此前的 Duo Glide。",
+        "zh-TW": "Electra Glide 之名始於 1965 年：加入電啟動後，哈雷以此名取代先前的 Duo Glide。",
+        "ja": "Electra Glideの名は1965年に登場し、セルフスターター採用を機に、それまでのDuo Glideに代わりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "50 Years of the Electra Glide (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-031.pdf"
+    },
+    {
+      "id": "model:harley-davidson:forty-eight",
+      "summary": {
+        "en": "Harley-Davidson’s H.O.G. magazine says “Forty-Eight” refers to the peanut tank first used on the 1948 Model S.",
+        "zh-CN": "哈雷 H.O.G. 杂志说明，Forty-Eight 指向 1948 年 Model S 首次采用的花生油箱。",
+        "zh-TW": "哈雷 H.O.G. 雜誌說明，Forty-Eight 指的是 1948 年 Model S 首次採用的花生油箱。",
+        "ja": "ハーレーダビッドソンのH.O.G.誌によると、「Forty-Eight」は1948年のModel Sに初採用されたピーナッツタンクに由来します。"
+      },
+      "source_language": "de",
+      "canonical_name_column": "en",
+      "source_title": "H.O.G. Magazine, Issue 2, 2017 (German edition)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/de/2017-issue-2.pdf"
+    },
+    {
+      "id": "model:harley-davidson:heritage-softail",
+      "summary": {
+        "en": "Harley-Davidson explains Softail as a hidden rear shock that keeps a hardtail look with the comfort of a soft tail.",
+        "zh-CN": "哈雷解释，Softail 以隐藏后减震保留硬尾外观，同时提供“软尾”悬挂的舒适性。",
+        "zh-TW": "哈雷解釋，Softail 以隱藏後避震保留硬尾外觀，同時提供「軟尾」懸吊的舒適性。",
+        "ja": "ハーレーダビッドソンによると、Softailは隠れたリアショックでハードテール風の外観とソフトテールの乗り心地を両立する名称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Harley-Davidson Dyna Motorcycle History",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html"
+    },
+    {
+      "id": "model:harley-davidson:hydra-glide",
+      "summary": {
+        "en": "Harley-Davidson says “Hydra Glide” first named its hydraulic telescopic front fork, then became the motorcycle’s name.",
+        "zh-CN": "哈雷记载，Hydra Glide 起初是液压伸缩前叉的名称，之后才成为整车名称。",
+        "zh-TW": "哈雷記載，Hydra Glide 起初是液壓伸縮前叉的名稱，之後才成為整車名稱。",
+        "ja": "ハーレーダビッドソンによると、Hydra Glideは当初、油圧式テレスコピックフォークの名称で、後に車名として定着しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "50 Years of the Electra Glide (H.O.G. Magazine)",
+      "source_url": "https://www.harley-davidson.com/content/dam/h-d/documents/owners/hog/h-o-g-magazine-archive/global/content-tile-issue-031.pdf"
+    },
+    {
+      "id": "model:harley-davidson:softail",
+      "summary": {
+        "en": "Harley-Davidson explains Softail as a hidden rear shock that keeps a hardtail look with the comfort of a soft tail.",
+        "zh-CN": "哈雷解释，Softail 以隐藏后减震保留硬尾外观，同时提供“软尾”悬挂的舒适性。",
+        "zh-TW": "哈雷解釋，Softail 以隱藏後避震保留硬尾外觀，同時提供「軟尾」懸吊的舒適性。",
+        "ja": "ハーレーダビッドソンによると、Softailは隠れたリアショックでハードテール風の外観とソフトテールの乗り心地を両立する名称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Harley-Davidson Dyna Motorcycle History",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html"
+    },
+    {
+      "id": "model:harley-davidson:springer-softail",
+      "summary": {
+        "en": "Harley-Davidson explains Softail as a hidden rear shock that keeps a hardtail look with the comfort of a soft tail.",
+        "zh-CN": "哈雷解释，Softail 以隐藏后减震保留硬尾外观，同时提供“软尾”悬挂的舒适性。",
+        "zh-TW": "哈雷解釋，Softail 以隱藏後避震保留硬尾外觀，同時提供「軟尾」懸吊的舒適性。",
+        "ja": "ハーレーダビッドソンによると、Softailは隠れたリアショックでハードテール風の外観とソフトテールの乗り心地を両立する名称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Harley-Davidson Dyna Motorcycle History",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html"
+    },
+    {
+      "id": "model:harley-davidson:super-glide",
+      "summary": {
+        "en": "Harley-Davidson says the FX in FX Super Glide combines FLH and XLH and stands for “Factory Experimental.”",
+        "zh-CN": "哈雷说明，FX Super Glide 中的 FX 由 FLH 与 XLH 组合而来，意为“Factory Experimental”。",
+        "zh-TW": "哈雷說明，FX Super Glide 中的 FX 由 FLH 與 XLH 組合而來，意為「Factory Experimental」。",
+        "ja": "ハーレーダビッドソンによると、FX Super GlideのFXはFLHとXLHを組み合わせた呼称で、「Factory Experimental」を意味します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Harley-Davidson Dyna Motorcycle History",
+      "source_url": "https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html"
+    },
+    {
+      "id": "model:yamaha:mt-03",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:mt-07",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:mt-07-2025",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:mt-09",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:mt-10",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:mt-15",
+      "summary": {
+        "en": "Yamaha says the MT-01 began with the concept “Mega Torque”; the MT series later evolved toward “Torquey & Agile.”",
+        "zh-CN": "雅马哈称，MT-01 最初的概念是“Mega Torque”；此后 MT 系列理念发展为“Torquey & Agile”。",
+        "zh-TW": "Yamaha 表示，MT-01 最初的概念是「Mega Torque」；此後 MT 系列理念發展為「Torquey & Agile」。",
+        "ja": "ヤマハによると、MT-01の原点となるコンセプトは「Mega Torque」で、その後、MTシリーズのコンセプトは「Torquey & Agile」へと発展しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MT Series Pedigree (Yamaha Motor)",
+      "source_url": "https://global.yamaha-motor.com/business/mc/lineup/mt/"
+    },
+    {
+      "id": "model:yamaha:vmax",
+      "summary": {
+        "en": "Yamaha’s development leader said the VMAX name means “maximum V power plant.”",
+        "zh-CN": "雅马哈首代 VMAX 开发负责人解释，VMAX 意为“maximum V power plant”。",
+        "zh-TW": "Yamaha 首代 VMAX 開發負責人解釋，VMAX 意為「maximum V power plant」。",
+        "ja": "初代VMAXの開発責任者によると、VMAXは「maximum V power plant」を意味します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "A Quarter Century of Unchanging Yamaha Spirit",
+      "source_url": "https://global.yamaha-motor.com/jp/showroom/cp/library/yamaha_news_eng/pdf/index/360_YamahaNews_E_2008.pdf"
+    }
+  ]
+}

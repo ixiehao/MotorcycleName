@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:vespa:primavera-50",
+      "summary": {
+        "en": "Vespa says “Primavera” is named after the spring season.",
+        "zh-CN": "Vespa 官方说明，“Primavera”取名自春天。",
+        "zh-TW": "Vespa 官方說明，「Primavera」取名自春天。",
+        "ja": "Vespa公式によると、「Primavera」は春の季節にちなんだ名前です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "A natural harmony",
+      "source_url": "https://www.vespa.com/au_EN/timeline/70/"
+    },
+    {
+      "id": "model:vespa:primavera-125",
+      "summary": {
+        "en": "Vespa says “Primavera” is named after the spring season.",
+        "zh-CN": "Vespa 官方说明，“Primavera”取名自春天。",
+        "zh-TW": "Vespa 官方說明，「Primavera」取名自春天。",
+        "ja": "Vespa公式によると、「Primavera」は春の季節にちなんだ名前です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "A natural harmony",
+      "source_url": "https://www.vespa.com/au_EN/timeline/70/"
+    },
+    {
+      "id": "model:vespa:vespa-946",
+      "summary": {
+        "en": "Piaggio says “946” recalls 1946, the year the Vespa scooter was first made.",
+        "zh-CN": "Piaggio 说明，“946”呼应 Vespa 踏板车诞生的年份——1946 年。",
+        "zh-TW": "Piaggio 說明，「946」呼應 Vespa 速克達誕生的年份——1946 年。",
+        "ja": "Piaggioによると、「946」はVespaスクーターが初めて製造された1946年を表しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Giorgio Armani presents the new Vespa 946 Emporio Armani",
+      "source_url": "https://www.piaggiogroup.com/en/archive/press-releases/giorgio-armani-presents-new-vespa-946-emporio-armani"
+    }
+  ]
+}

@@ -1002,7 +1002,7 @@
 | model:harley-davidson:hydra-glide | FL Hydra-Glide | FL Hydra-Glide 液压滑翔 旅行车（停产） | FL Hydra-Glide 液壓滑翔 旅行車（停產） | FL ハイドラグライド | class:disp:1000cc | body:touring | pt:ice | discontinued | 1949–1957 | 首款配备液压伸缩前叉的Panhead平头发动机车型，1949年推出，开创哈雷现代旅行车纪元 |
 | model:harley-davidson:iron-883 | Iron 883 (883N) | Iron 883 硬汉883N 巡航车（停产） | Iron 883 硬漢883N 巡航車（停產） | アイアン883(883N) | class:disp:750cc | body:cruiser | pt:ice | discontinued | 2009–2022 | Evolution 883cc V缸，暗黑风格，入门哈雷经典，2022年停产 |
 | model:harley-davidson:ironhead-sportster | Sportster Ironhead (XL) | Sportster Ironhead 铁头 巡航车（停产） | Sportster Ironhead 鐵頭 巡航車（停產） | スポーツスター アイアンヘッド | class:disp:750cc | body:cruiser | pt:ice | discontinued | 1957–1985 | 1957年推出的首代Sportster，OHV顶置气门铸铁缸头，883cc为主，1972年起增加1000cc版本 |
-| model:harley-davidson:knucklehead-el | EL Knucklehead | EL 指节头 巡航车（停产） | EL 指節頭 巡航車（停產） | EL ナックルヘッド | class:disp:1000cc | body:cruiser | pt:ice | discontinued | 1936–1947 | 哈雷首款顶置气门V型双缸车型，61立方英寸发动机，因汽缸盖形似指节得名，奠定哈雷大排量V缸王朝 |
+| model:harley-davidson:knucklehead-el | EL Knucklehead | EL 指节头 巡航车（停产） | EL 指節頭 巡航車（停產） | EL ナックルヘッド | class:disp:1000cc | body:cruiser | pt:ice | discontinued | 1936–1947 | 哈雷首款顶置气门V型双缸车型，61立方英寸发动机，并构成后续气冷V型双缸发动机的基本架构 |
 | model:harley-davidson:knucklehead-fl | FL Knucklehead | FL 指节头 巡航车（停产） | FL 指節頭 巡航車（停產） | FL ナックルヘッド | class:disp:1000cc | body:cruiser | pt:ice | discontinued | 1941–1947 | 74立方英寸（1200cc）大排量版指节头，二战前后哈雷旗舰级巡航车型 |
 | model:harley-davidson:livewire-one | LiveWire One | LiveWire One 纯电巡航车 | LiveWire One 純電巡航車 | ライブワイヤーワン | class:disp:1000cc | body:cruiser | pt:bev | current | 2021–present | Harley旗下LiveWire品牌纯电车型，105马力，续航约235km，即时扭矩 |
 | model:harley-davidson:low-rider-s | Low Rider S | Low Rider S 低骑手S 巡航车 | Low Rider S 低騎手S 巡航車 | ローライダーS | class:disp:1000cc | body:cruiser | pt:ice | current | 2020–present | Milwaukee-Eight 117，黑色风格运动巡航，低把宽后胎，软尾家族性能版 |
@@ -1114,7 +1114,7 @@
 | model:honda:cl72-scrambler | CL72 Scrambler | CL72 Scrambler 攀爬者 | CL72 Scrambler 攀爬者 | ドリームCL72スクランブラー | class:disp:250cc | body:scrambler | pt:ice | discontinued | 1962–1967 | 首款量产的CL系列攀爬车，247cc双缸高排气管设计，1960年代越野风格鼻祖 |
 | model:honda:cr125 | CR125 | CR125 二冲程场地越野 | CR125 二衝程場地越野 | CR125 | class:disp:125cc | body:motocross | pt:ice | discontinued | 1974–2007 | 经典二冲程125cc场地越野车，CR系列中坚力量，MX2组别常青树，2007年停产 |
 | model:honda:cr250 | CR250 | CR250 二冲程场地越野 | CR250 二衝程場地越野 | CR250 | class:disp:250cc | body:motocross | pt:ice | discontinued | 1973–2007 | 传奇250cc二冲程场地越野车，从CR250M Elsinore演化而来，MX组别常胜军 |
-| model:honda:cr250m-elsinore | CR250M Elsinore | CR250M Elsinore 场地越野 | CR250M Elsinore 場地越野 | CR250Mエルシノア | class:disp:250cc | body:motocross | pt:ice | discontinued | 1973–1976 | 本田首款二冲程量产越野赛车，Elsinore之名源于加州赛事，开创CR系列 |
+| model:honda:cr250m-elsinore | CR250M Elsinore | CR250M Elsinore 场地越野 | CR250M Elsinore 場地越野 | CR250Mエルシノア | class:disp:250cc | body:motocross | pt:ice | discontinued | 1973–1976 | 本田早期二冲程量产越野赛车；Elsinore 是美国加州城镇名，官方发布亦提及当地同名大奖赛 |
 | model:honda:cr500 | CR500 | CR500 二冲程大单缸 | CR500 二衝程大單缸 | CR500 | class:disp:600cc | body:motocross | pt:ice | discontinued | 1984–2001 | 491cc二冲程大单缸越野传奇，史上最暴力的MX赛车之一，动力狂野著称 |
 | model:honda:crf110f | CRF110F | CRF110F 迷你越野 | CRF110F 迷你越野 | CRF110F | class:disp:125cc | body:mini | pt:ice | current | 2013–present | 110cc气冷单缸迷你越野车，四速自动离合，儿童练车神器 |
 | model:honda:crf150f | CRF150F | CRF150F 林道车 | CRF150F 林道車 | CRF150F | class:disp:250cc | body:enduro | pt:ice | current | 2003–present | 149cc气冷单缸入门林道车，低座高+电启动，青少年越野入门首选 |
@@ -1861,7 +1861,7 @@
 | model:sym:adxtg-400 | ADXTG 400 | ADXTG 400 跨界越野踏板 | ADXTG 400 跨界越野踏板 | ADXTG 400 | class:disp:400cc | body:adventure | pt:ice | current | 2025–present | 三阳2025年上市的ADV跨界踏板，399cc单缸，中置发动机与链条传动，主打轻度越野能力 |
 | model:sym:drg-bt-158 | DRG BT 158 | DRG BT 158 运动踏板 | DRG BT 158 運動踏板 | DRG BT 158 | class:disp:125cc | body:scooter | pt:ice | current | 2019–present | 三阳旗舰运动踏板，158cc单缸水冷Z.R.G引擎，龙骨车架，同级运动标杆 |
 | model:sym:fnx-bt-125 | FNX BT 125 | FNX BT 125 火凤凰 踏板车 | FNX BT 125 火鳳凰 踏板車 | FNX BT 125 | class:disp:125cc | body:scooter | pt:ice | current | 2018–present | 凤凰涅盘设计语言，125cc单缸水冷，ABS+TCS，三阳主力通勤踏板 |
-| model:sym:formica-150 | Formica 150 (4MICA) | Formica 150 蚂蚁 跨界踏板 | Formica 150 螞蟻 跨界踏板 | フォーミカ150（4MICA） | class:disp:125cc | body:scooter | pt:ice | current | 2026–present | 三阳4MICA蚂蚁系列150cc版本，2026年1月大陆上市售价12980元，水冷发动机配TCS，多功能载货平台 |
+| model:sym:formica-150 | Formica 150 (4MICA) | Formica 150 蚂蚁 跨界踏板 | 4MICA 150 | フォーミカ150（4MICA） | class:disp:125cc | body:scooter | pt:ice | current | 2026–present | 三阳4MICA蚂蚁系列150cc版本，2026年1月大陆上市售价12980元，水冷发动机配TCS，多功能载货平台 |
 | model:sym:husky-125-adv | Husky 125 ADV | Husky 125 ADV 哈士奇 跨界探险踏板 | Husky 125 ADV 哈士奇 跨界探險踏板 | ハスキー125 ADV | class:disp:125cc | body:scooter | pt:ice | current | 2022–present | 以哈士奇命名的跨界探险踏板，150cc单缸水冷，13寸轮，ADV外观设计 |
 | model:sym:jet-sl-125 | Jet SL 125 | Jet SL 125 运动踏板 | Jet SL 125 運動踏板 | ジェットSL 125 | class:disp:125cc | body:scooter | pt:ice | current | 2020–present | 三阳Jet系列运动踏板，125cc单缸水冷，激进外观设计，台湾市场热门小踏板 |
 | model:sym:jet-sl-150 | Jet SL 150 (2026) | Jet SL 150 运动踏板（2026款） | Jet SL 150 運動踏板（2026款） | ジェットSL 150（2026年型） | class:disp:125cc | body:scooter | pt:ice | current | 2026–present | 厦杏三阳2026年1月发布，150cc运动踏板售价12980元，标配德国大陆双通道ABS与TCS |

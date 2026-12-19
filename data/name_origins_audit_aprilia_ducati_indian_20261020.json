@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:ducati:hypermotard-950",
+      "summary": {
+        "en": "Ducati says it was not a “Supermotard”; hence the name “Hyper.”",
+        "zh-CN": "杜卡迪称，它并非一般意义上的“Supermotard”，因此取名“Hyper”。",
+        "zh-TW": "杜卡迪稱，它並非一般意義上的「Supermotard」，因此取名「Hyper」。",
+        "ja": "ドゥカティによると、単なる「スーパーモタード」ではないことから「Hyper」と名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "MY26 - Hypermotard family: New Hypermotard V2 and Hypermotard V2 SP",
+      "source_url": "https://www.ducati.com/us/en/news/my26-hypermotard-family-new-hypermotard-v2-and-hypermotard-v2-sp",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ducati:hypermotard-698-mono",
+      "summary": {
+        "en": "Ducati says it was not a “Supermotard”; hence the name “Hyper.”",
+        "zh-CN": "杜卡迪称，它并非一般意义上的“Supermotard”，因此取名“Hyper”。",
+        "zh-TW": "杜卡迪稱，它並非一般意義上的「Supermotard」，因此取名「Hyper」。",
+        "ja": "ドゥカティによると、単なる「スーパーモタード」ではないことから「Hyper」と名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "MY26 - Hypermotard family: New Hypermotard V2 and Hypermotard V2 SP",
+      "source_url": "https://www.ducati.com/us/en/news/my26-hypermotard-family-new-hypermotard-v2-and-hypermotard-v2-sp",
+      "canonical_name_column": "en"
+    }
+  ]
+}

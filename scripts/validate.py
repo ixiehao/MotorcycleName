@@ -33,27 +33,46 @@ MODELS_DIR = os.path.join(DATA_DIR, "models")
 LANGS = ("en", "zh-CN", "zh-TW", "ja")
 VALID_STATUS = ("current", "discontinued", "concept")
 OFFICIAL_ORIGIN_HOSTS = {
-    "Suzuki": {"www.suzuki.co.jp"},
-    "Honda": {"global.honda", "www.honda.co.jp"},
-    "Yamaha": {"global.yamaha-motor.com"},
-    "Kawasaki": {"faq.kawasaki-motors.com"},
+    "Suzuki": {"www.suzuki.co.jp", "www1.suzuki.co.jp", "www.globalsuzuki.com", "www.marutisuzuki.com"},
+    # Qingqi Gixxer records borrow Suzuki's cross-market model name; allow Suzuki's own GIXXER name-origin FAQ for that exact name only.
+    "Qingqi": {"www.suzuki.co.jp"},
+    "Honda": {"global.honda", "www.honda.co.jp", "www.honda.de"},
+    "Yamaha": {"global.yamaha-motor.com", "www.yamaha-motor.co.jp", "cdn2.yamaha-motor.eu", "www.yamaha-motor.eu"},
+    "Kawasaki": {"faq.kawasaki-motors.com", "content2.kawasaki.com"},
     "Harley-Davidson": {"www.harley-davidson.com", "h-dmediakit.com"},
-    "BMW Motorrad": {"www.bmwgroup.com", "www.press.bmwgroup.com"},
-    "Triumph": {"www.triumphmotorcycles.com"},
+    "BMW Motorrad": {"www.bmwgroup.com", "www.press.bmwgroup.com", "support.bmw-motorrad.com"},
+    "Triumph": {"www.triumphmotorcycles.com", "triumph-mediakits.com"},
     "Ducati": {"mediahouse.ducati.com", "www.ducati.com"},
-    "Aprilia": {"www.aprilia.com", "wide.piaggiogroup.com"},
-    "Moto Guzzi": {"www.motoguzzi.com"},
+    "Aprilia": {"www.aprilia.com", "wide.piaggiogroup.com", "press.piaggiogroup.com"},
+    "Moto Guzzi": {"www.motoguzzi.com", "www.piaggiogroup.com", "wide.piaggiogroup.com"},
     "Royal Enfield": {"www.royalenfield.com"},
     "BSA": {"www.bsacompany.co.uk"},
-    "Vespa": {"www.piaggiogroup.com"},
-    "Piaggio": {"www.piaggiogroup.com"},
+    "Vespa": {"www.piaggiogroup.com", "www.vespa.com"},
+    "Bimota": {"www.bimota.com"},
+    # Montesa's own model-history/news pages explain the Cota 301RR suffix.
+    "Montesa": {"montesa.com"},
+    "Can-Am": {"can-am.brp.com"},
+    "KYMCO": {"front.kymco.com"},
+    "Piaggio": {"www.piaggiogroup.com", "press.piaggiogroup.com", "www.vespa.com", "wide.piaggiogroup.com"},
+    "SYM": {"tw.sym-global.com"},
     "Bajaj": {"www.chetak.com"},
     "TVS": {"www.tvsmotor.com"},
     "Benelli": {"www.benelli.com"},
     "Jawa": {"www.jawa.eu"},
     "MV Agusta": {"www.mvagusta.com"},
-    "Indian": {"www.indianmotorcycle.com"},
+    "Indian": {"www.indianmotorcycle.com", "www.indianmotorcycle.media"},
     "Energica": {"www.energicamotor.com"},
+    "KTM": {"www.ktm.com", "press.ktm.com"},
+    "CFMoto": {"www.cfmoto.com"},
+    "Niu": {"www.niu.com", "newsroom.niu.com"},
+    "Norton": {"www.nortonresurgence.com"},
+    "Bultaco": {"www.bultaco.es"},
+    # Zero's own manuals are hosted on its media subdomain and define the DSR model designation.
+    "Zero": {"media.zeromotorcycles.com"},
+}
+OFFICIAL_ORIGIN_URL_PREFIXES = {
+    # Honda R&D's own technical journal is hosted on J-STAGE; restrict this exception to that journal.
+    "Honda": ("https://www.jstage.jst.go.jp/article/hondatechnicalreview/",),
 }
 
 _DISCORD = str.maketrans({"ë": "e", "é": "e", "è": "e", "ü": "u", "ç": "c", "ä": "a", "ö": "o", "š": "s", "ß": "ss"})
@@ -246,6 +265,10 @@ def main():
             errors.append(f"车型 {mid} status={st} 非法, 必须是 {VALID_STATUS} (@ {src})")
 
     # 官方车名释义：只允许可追溯、按车型 ID 精确绑定的人工核验记录。
+    # source_language 记录来源网页语言；canonical_name_column 指向名称释义应贴近的本地化名称栏，两者不可混为一谈。
+    # 优先选官方释义所解释的原始词形/词根所在栏，而不是恰好提供来源页面的语言栏。
+    # 若同一名称在多栏完全相同，按有官方依据的首发/主要命名市场选栏；该市场语言未提供时，以 en 作为共享拉丁字母名称的唯一锚点。
+    # 释义正文随界面语言本地化；名称栏无法可靠判定时不收录、不猜。
     origin_entries = []
     origin_paths = sorted(glob.glob(os.path.join(DATA_DIR, "name_origins*.json")))
     if not origin_paths:
@@ -277,17 +300,45 @@ def main():
                 errors.append(f"车名释义 {mid} 必须提供四种语言的非空简述")
             if not isinstance(origin.get("source_language"), str) or not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", origin["source_language"]):
                 errors.append(f"车名释义 {mid} 的 source_language 无效")
-            if origin.get("canonical_name_column") not in LANGS:
+            canonical_name_column = origin.get("canonical_name_column")
+            if canonical_name_column not in LANGS:
                 errors.append(f"车名释义 {mid} 的 canonical_name_column 必须是四种名称列之一")
+            elif model is not None:
+                names = model.get("names")
+                canonical_name = names.get(canonical_name_column) if isinstance(names, dict) else None
+                if not isinstance(canonical_name, str) or not canonical_name.strip() or canonical_name.strip().lower() in {"—", "-", "n/a"}:
+                    errors.append(f"车名释义 {mid} 指向的 {canonical_name_column} 名称列为空或缺失")
+                explained_form = origin.get("explained_name_form")
+                displayed_form = origin.get("canonical_name_form")
+                if displayed_form is not None:
+                    if not isinstance(displayed_form, str) or not displayed_form.strip():
+                        errors.append(f"车名释义 {mid} 的 canonical_name_form 必须是非空字符串")
+                    else:
+                        displayed_key = re.sub(r"[\W_]+", "", displayed_form.casefold(), flags=re.UNICODE)
+                        name_key = re.sub(r"[\W_]+", "", str(canonical_name or "").casefold(), flags=re.UNICODE)
+                        if not displayed_key or displayed_key not in name_key:
+                            errors.append(f"车名释义 {mid} 的 canonical_name_form 未出现在目标名称列 {canonical_name_column}")
+                if explained_form is not None:
+                    if not isinstance(explained_form, str) or not explained_form.strip():
+                        errors.append(f"车名释义 {mid} 的 explained_name_form 必须是非空字符串")
+                    else:
+                        form_key = re.sub(r"[\W_]+", "", explained_form.casefold(), flags=re.UNICODE)
+                        name_key = re.sub(r"[\W_]+", "", str(canonical_name or "").casefold(), flags=re.UNICODE)
+                        if not form_key or (form_key not in name_key and displayed_form is None):
+                            errors.append(f"车名释义 {mid} 的 explained_name_form 未出现在目标名称列 {canonical_name_column}，且没有官方对应的 canonical_name_form")
             if not isinstance(origin.get("source_title"), str) or not origin["source_title"].strip():
                 errors.append(f"车名释义 {mid} 缺少 source_title")
             source_url = origin.get("source_url")
             parsed_url = urlparse(source_url) if isinstance(source_url, str) else None
             allowed_hosts = OFFICIAL_ORIGIN_HOSTS.get(model.get("brand"), set()) if model else set()
+            allowed_prefixes = OFFICIAL_ORIGIN_URL_PREFIXES.get(model.get("brand"), ()) if model else ()
             if (
                 parsed_url is None
                 or parsed_url.scheme != "https"
-                or parsed_url.hostname not in allowed_hosts
+                or (
+                    parsed_url.hostname not in allowed_hosts
+                    and not any(source_url.startswith(prefix) for prefix in allowed_prefixes)
+                )
             ):
                 errors.append(f"车名释义 {mid} 的来源必须是该品牌许可的 HTTPS 官方域名")
 

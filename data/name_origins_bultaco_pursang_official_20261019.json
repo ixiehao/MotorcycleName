@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:bultaco:pursang-250",
+      "summary": {
+        "en": "Bultaco’s history says Paco Bultó wanted a “thoroughbred,” not a half-bred motorcycle, and glosses Pursang as “thoroughbred.”",
+        "zh-CN": "Bultaco 官方历史记载，Paco Bultó 想造“纯种”而非“杂交”摩托，并将 Pursang 释作“纯种”。",
+        "zh-TW": "Bultaco 官方歷史記載，Paco Bultó 想打造「純種」而非「混種」機車，並將 Pursang 釋作「純種」。",
+        "ja": "Bultacoの公式史では、Paco Bultóが「中途半端な混血車ではなく、サラブレッドを」と語ったと紹介し、Pursangを「サラブレッド」と説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Bultaco — official history",
+      "source_url": "https://www.bultaco.es/index-eng"
+    }
+  ]
+}

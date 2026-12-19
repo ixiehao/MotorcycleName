@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "id": "model:ducati:900-mhr",
+      "summary": {
+        "en": "Ducati’s historical account calls it the Mike Hailwood Replica, linking the name to Hailwood’s 1978 TT-winning race bike.",
+        "zh-CN": "杜卡迪历史资料称其为 Mike Hailwood Replica，并将名称与海尔伍德 1978 年曼岛 TT 冠军赛车联系起来。",
+        "zh-TW": "杜卡迪歷史資料稱其為 Mike Hailwood Replica，並將名稱與海爾伍德 1978 年曼島 TT 冠軍賽車連結起來。",
+        "ja": "ドゥカティの公式資料では「Mike Hailwood Replica」と呼ばれ、1978年マン島TT優勝車に由来する名称として紹介されています。"
+      },
+      "source_language": "en",
+      "source_title": "1978 Mike Hailwood F1 Ducati comes to Goodwood Festival of Speed, with rider Chris Walker",
+      "source_url": "https://www.ducati.com/gb/en/news/1978-mike-hailwood-f1-ducati-comes-to-goodwood-festival-of-speed-with-rider-chris-walker",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:ducati:1098",
+    "model:ducati:1198",
+    "model:ducati:250-mach-1",
+    "model:ducati:250-monza",
+    "model:ducati:748",
+    "model:ducati:750-gt",
+    "model:ducati:750-sport",
+    "model:ducati:750-super-sport",
+    "model:ducati:851",
+    "model:ducati:888",
+    "model:ducati:900-mhr",
+    "model:ducati:900-super-sport",
+    "model:ducati:900-supersport",
+    "model:ducati:916",
+    "model:ducati:996",
+    "model:ducati:998",
+    "model:ducati:999",
+    "model:ducati:desertx",
+    "model:ducati:desertx-rally",
+    "model:ducati:hyperstrada",
+    "model:ducati:mh900e",
+    "model:ducati:pantah",
+    "model:ducati:st2",
+    "model:ducati:st4",
+    "model:ducati:streetfighter-v2",
+    "model:ducati:streetfighter-v2-2025",
+    "model:ducati:streetfighter-v4",
+    "model:ducati:supersport-939",
+    "model:ducati:supersport-950"
+  ],
+  "review_note": "2026-10-20：按当前 dist 逐一审查本批 29 款 Ducati 车型；每款在审查前均无现有 name_origin，且未出现在任何 name_origins*.json 的顶层 reviewed_model_ids 中。检索 Ducati 官方 Heritage 历史车型页、官网车型/技术资料与 Ducati News/Media House 新闻资料。仅 900 MHR 找到直接相关的官方名称证据：Ducati 新闻稿将同一时期、同一车型明确称为 Mike Hailwood Replica，并关联到 Hailwood 的 1978 年 TT 冠军赛车，故只记录该有来源支持的名称说明。其余 28 款未发现厂商明确解释车名或命名由来的材料：纯数字排量/型号代码、Mach 1、Monza、DesertX、Hyperstrada、Pantah、ST、Streetfighter、SuperSport 等字样仅见于车型名称、规格、定位或历史叙述，未见对应的官方命名解释；未据字面意思、缩写推测或第三方说法补写。重点官方资料包括 Ducati Heritage 的 500 Pantah（https://www.ducati.com/us/en/heritage/bikes/500-pantah）、900 Replica（https://www.ducati.com/ww/en/heritage/bikes/900-replica）、DesertX 官方发布资料（https://media.ducati.com/dam/MY22_DesertX_PressKit_ENG_UC356532.pdf）及上述 900 MHR 对应新闻稿。"
+}

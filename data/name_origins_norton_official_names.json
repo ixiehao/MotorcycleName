@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:norton:manx-500",
+      "summary": {
+        "en": "Norton says Manx is named after the Isle of Man, home of its TT racing heritage.",
+        "zh-CN": "Norton 称，Manx 取名自马恩岛，纪念品牌与当地 TT 赛事的渊源。",
+        "zh-TW": "Norton 稱，Manx 取名自曼島，紀念品牌與當地 TT 賽事的淵源。",
+        "ja": "Nortonによると、Manxはマン島にちなみ、同地のTTレースとの縁を受け継ぐ名称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Manx R - Norton Media",
+      "source_url": "https://www.nortonresurgence.com/en/models/manx-r.html"
+    },
+    {
+      "id": "model:norton:big-four",
+      "summary": {
+        "en": "Norton says Big Four came from the model’s classification in the 4 hp tax bracket.",
+        "zh-CN": "Norton 称，Big Four 得名于该车型当时被归入 4 hp 税级。",
+        "zh-TW": "Norton 稱，Big Four 得名於該車型當時被歸入 4 hp 稅級。",
+        "ja": "Nortonによると、Big Fourは当時の4 hp課税区分に由来する名称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Manx R - Norton Media",
+      "source_url": "https://www.nortonresurgence.com/en/models/manx-r.html"
+    }
+  ]
+}

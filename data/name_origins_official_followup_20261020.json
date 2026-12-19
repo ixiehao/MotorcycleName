@@ -1,0 +1,172 @@
+{
+  "models": [
+    {
+      "id": "model:bimota:tesi-h2",
+      "explained_name_form": "Tesi",
+      "summary": {
+        "en": "Bimota says the Tesi steering system was named after designer Pierluigi Marconi’s graduation thesis.",
+        "zh-CN": "Bimota称，Tesi 转向系统得名于设计者 Pierluigi Marconi 的毕业论文。",
+        "zh-TW": "Bimota稱，Tesi 轉向系統得名於設計者 Pierluigi Marconi 的畢業論文。",
+        "ja": "ビモータによると、Tesiステアリングシステムの名は、設計者ピエルルイジ・マルコーニの卒業論文に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "More Than Half a Century of Beauty, Passion and Tradition",
+      "source_url": "https://www.bimota.com/it/en/heritage",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:can-am:ryker-900",
+      "explained_name_form": "Ryker",
+      "summary": {
+        "en": "BRP says “Ryker” uses Y to echo Can-Am’s Y-frame design.",
+        "zh-CN": "BRP称，“Ryker”用 Y 拼写，是呼应 Can-Am 的 Y 形车架。",
+        "zh-TW": "BRP稱，「Ryker」使用 Y 拼寫，是呼應 Can-Am 的 Y 形車架。",
+        "ja": "BRPによると、「Ryker」のY表記はCan-AmのYフレームにちなんだものです。"
+      },
+      "source_language": "en",
+      "source_title": "3-wheel motorcycle FAQ - Can-Am On-Road",
+      "source_url": "https://can-am.brp.com/on-road/gb/en/owners/services/faq.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:can-am:spyder-f3",
+      "explained_name_form": "Spyder",
+      "summary": {
+        "en": "BRP says “Spyder” uses Y to echo Can-Am’s Y-frame design.",
+        "zh-CN": "BRP称，“Spyder”用 Y 拼写，是呼应 Can-Am 的 Y 形车架。",
+        "zh-TW": "BRP稱，「Spyder」使用 Y 拼寫，是呼應 Can-Am 的 Y 形車架。",
+        "ja": "BRPによると、「Spyder」のY表記はCan-AmのYフレームにちなんだものです。"
+      },
+      "source_language": "en",
+      "source_title": "3-wheel motorcycle FAQ - Can-Am On-Road",
+      "source_url": "https://can-am.brp.com/on-road/gb/en/owners/services/faq.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:can-am:spyder-rt",
+      "explained_name_form": "Spyder",
+      "summary": {
+        "en": "BRP says “Spyder” uses Y to echo Can-Am’s Y-frame design.",
+        "zh-CN": "BRP称，“Spyder”用 Y 拼写，是呼应 Can-Am 的 Y 形车架。",
+        "zh-TW": "BRP稱，「Spyder」使用 Y 拼寫，是呼應 Can-Am 的 Y 形車架。",
+        "ja": "BRPによると、「Spyder」のY表記はCan-AmのYフレームにちなんだものです。"
+      },
+      "source_language": "en",
+      "source_title": "3-wheel motorcycle FAQ - Can-Am On-Road",
+      "source_url": "https://can-am.brp.com/on-road/gb/en/owners/services/faq.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:kymco:cv3",
+      "explained_name_form": "V3",
+      "summary": {
+        "en": "KYMCO says “V3” marks the three-wheeled vehicle in its C Series.",
+        "zh-CN": "KYMCO称，C 系列名称中的“V3”表示三轮车型。",
+        "zh-TW": "KYMCO稱，C 系列名稱中的「V3」表示三輪車款。",
+        "ja": "KYMCOによると、Cシリーズの「V3」は三輪車を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Welcome to the KYMCO Booth at EICMA 2017",
+      "source_url": "https://front.kymco.com/news/welcome-to-the-kymco-booth-at-eicma-2017",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:tvs:apache-rr-310",
+      "explained_name_form": "RR",
+      "summary": {
+        "en": "TVS identifies “RR” in Apache RR 310 as “Race Replica.”",
+        "zh-CN": "TVS 将 Apache RR 310 中的“RR”解释为 Race Replica（仿赛车型）。",
+        "zh-TW": "TVS 將 Apache RR 310 中的「RR」解釋為 Race Replica（仿賽車款）。",
+        "ja": "TVSはApache RR 310の「RR」を「Race Replica」と説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "TVS Motor Company's premium motorcycle brand TVS Apache crosses the 4 Million global sales milestone",
+      "source_url": "https://www.tvsmotor.com/media/press-release/tvs-motor-companys-premium-motorcycle-brand-tvs-apache-crosses-the-4-million-global-sales-milestone",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:piaggio:ciao",
+      "explained_name_form": "Ciao",
+      "summary": {
+        "en": "Piaggio says the Italian greeting “ciao” became the name of its first high-wheel moped in 1967.",
+        "zh-CN": "Piaggio 称，意大利常用问候语“ciao”在 1967 年成为其首款高轮轻便摩托的名称。",
+        "zh-TW": "Piaggio 稱，義大利常用問候語「ciao」於 1967 年成為其首款高輪輕型機車的名稱。",
+        "ja": "ピアッジオによると、イタリア語の挨拶「ciao」が1967年に同社初のハイホイール・モペッドの車名になりました。"
+      },
+      "source_language": "en",
+      "source_title": "I adopted a Ciao",
+      "source_url": "https://wide.piaggiogroup.com/archive/wide2_14/scooter/index_en.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:sym:formica-150",
+      "explained_name_form": "4MICA",
+      "summary": {
+        "en": "SYM says “4MICA” comes from Italian “formica,” meaning ant.",
+        "zh-CN": "SYM 称，“4MICA”取自意大利语“formica”，意为“蚂蚁”。",
+        "zh-TW": "SYM 稱，「4MICA」取自義大利文「formica」，意為「螞蟻」。",
+        "ja": "SYMによると、「4MICA」はアリを意味するイタリア語「formica」に由来します。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "SYM 三陽機車｜日常變不尋常 4MICA",
+      "source_url": "https://tw.sym-global.com/4mica150",
+      "canonical_name_column": "zh-TW"
+    },
+    {
+      "id": "model:sym:drg-bt-158",
+      "explained_name_form": "DRG BT",
+      "summary": {
+        "en": "SYM says “DRG BT” comes from Italian “drago,” meaning dragon.",
+        "zh-CN": "SYM 称，“DRG BT”源自意大利语“drago”，意为“龙”。",
+        "zh-TW": "SYM 稱，「DRG BT」源自義大利文「drago」，意為「龍」。",
+        "ja": "SYMによると、「DRG BT」はドラゴンを意味するイタリア語「drago」に由来します。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "SYM 三陽機車｜DRGBT 極限 不設限",
+      "source_url": "https://tw.sym-global.com/drgbt2",
+      "canonical_name_column": "zh-TW"
+    },
+    {
+      "id": "model:sym:fnx-bt-125",
+      "explained_name_form": "FNX BT",
+      "summary": {
+        "en": "SYM officially associates “FNX BT” with the phoenix; it gives no letter-by-letter expansion.",
+        "zh-CN": "SYM 官方将“FNX BT”与凤凰相联系；资料没有给出逐字母释义。",
+        "zh-TW": "SYM 官方將「FNX BT」與鳳凰相聯；資料沒有提供逐字母釋義。",
+        "ja": "SYM公式資料は「FNX BT」を鳳凰のイメージと結び付けています。各文字の展開説明はありません。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "2024 EICMA車展 SYM七十週年新旗艦車款靈龜登場「開創、啟動」三陽啟動三年佈局",
+      "source_url": "https://tw.sym-global.com/newslist-58-page451",
+      "canonical_name_column": "zh-TW"
+    },
+    {
+      "id": "model:sym:krn-bt-125",
+      "explained_name_form": "KRN BT",
+      "summary": {
+        "en": "SYM officially associates “KRN BT” with the Qilin; it gives no letter-by-letter expansion.",
+        "zh-CN": "SYM 官方将“KRN BT”与麒麟相联系；资料没有给出逐字母释义。",
+        "zh-TW": "SYM 官方將「KRN BT」與麒麟相聯；資料沒有提供逐字母釋義。",
+        "ja": "SYM公式資料は「KRN BT」を麒麟のイメージと結び付けています。各文字の展開説明はありません。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "2024 EICMA車展 SYM七十週年新旗艦車款靈龜登場「開創、啟動」三陽啟動三年佈局",
+      "source_url": "https://tw.sym-global.com/newslist-58-page451",
+      "canonical_name_column": "zh-TW"
+    },
+    {
+      "id": "model:sym:ttlbt-lingui",
+      "explained_name_form": "TTLBT",
+      "summary": {
+        "en": "SYM says “TTLBT” is named after Italian “tartaruga,” meaning turtle.",
+        "zh-CN": "SYM 称，“TTLBT”取名自意大利语“tartaruga”，意为“乌龟”。",
+        "zh-TW": "SYM 稱，「TTLBT」取名自義大利文「tartaruga」，意為「烏龜」。",
+        "ja": "SYMによると、「TTLBT」はカメを意味するイタリア語「tartaruga」にちなんで名付けられました。"
+      },
+      "source_language": "zh-TW",
+      "source_title": "旗艦巡航之最! SYM TTLBT滿配上市 BT靈獸車系壓軸之作，「靈龜」登場",
+      "source_url": "https://tw.sym-global.com/newslist-55-page465",
+      "canonical_name_column": "zh-TW"
+    }
+  ]
+}

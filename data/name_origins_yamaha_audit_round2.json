@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:xsr700-xsr900",
+      "summary": {
+        "en": "Yamaha says the “XS” in XSR700/XSR900 denotes the road-model history beginning with the XS-1, its first four-stroke model; “R” represents Yamaha’s racing activity. Together, XSR signifies a fusion of Yamaha sport-model history and advanced technology.",
+        "zh-CN": "雅马哈说明，XSR700/XSR900 名称中的“XS”指从首款四冲程车型 XS-1 开始的道路车型历史，“R”代表雅马哈持续开展的赛车活动；XSR 合起来寓意雅马哈运动车型历史与先进技术的融合。",
+        "zh-TW": "山葉說明，XSR700/XSR900 名稱中的「XS」指從首款四行程車款 XS-1 開始的道路車款歷史，「R」代表山葉持續投入的賽車活動；XSR 合起來意指山葉運動車款歷史與先進技術的融合。",
+        "ja": "ヤマハによると、XSR700/XSR900の「XS」は初の4ストローク車XS-1に始まるロードモデルの歴史を示し、「R」は創立以来のレース活動を表します。XSRはヤマハスポーツモデルの歴史と先進技術の融合を意味します。"
+      },
+      "source_language": "ja",
+      "source_title": "スポーツヘリテージ「XSR125 ABS」新発売～“XSRシリーズ”のスピリットを原付二種クラスに展開～ - ニュースリリース | ヤマハ発動機株式会社",
+      "source_url": "https://global.yamaha-motor.com/jp/news/2023/1109/xsr125.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:yamaha:xsr900-gp",
+      "summary": {
+        "en": "For the XSR name used in XSR900 GP, Yamaha says “XS” denotes its road-model history beginning with the XS-1, its first four-stroke model, while “R” represents Yamaha’s racing activity; together, XSR signifies a fusion of sport-model history and advanced technology.",
+        "zh-CN": "对 XSR900 GP 名称中的 XSR，雅马哈说明“XS”指从首款四冲程车型 XS-1 开始的道路车型历史，“R”代表雅马哈持续开展的赛车活动；合起来寓意运动车型历史与先进技术的融合。",
+        "zh-TW": "對 XSR900 GP 名稱中的 XSR，山葉說明「XS」指從首款四行程車款 XS-1 開始的道路車款歷史，「R」代表山葉持續投入的賽車活動；合起來意指運動車款歷史與先進技術的融合。",
+        "ja": "XSR900 GPの「XSR」について、ヤマハは「XS」が初の4ストローク車XS-1に始まるロードモデルの歴史、「R」が創立以来のレース活動を表し、ヤマハスポーツモデルの歴史と先進技術の融合を意味すると説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "スポーツヘリテージ「XSR125 ABS」新発売～“XSRシリーズ”のスピリットを原付二種クラスに展開～ - ニュースリリース | ヤマハ発動機株式会社",
+      "source_url": "https://global.yamaha-motor.com/jp/news/2023/1109/xsr125.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

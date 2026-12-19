@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:aprilia:scarabeo-50",
+      "summary": {
+        "en": "Aprilia says Scarabeo was named from ancient Egyptian culture; the original model became a lucky forebear of its off-road line.",
+        "zh-CN": "Aprilia 表示，Scarabeo 之名取自古埃及文化；最初的车型后来成为品牌越野车系的幸运先驱。",
+        "zh-TW": "Aprilia 表示，Scarabeo 之名取自古埃及文化；最初的車型後來成為品牌越野車系的幸運先驅。",
+        "ja": "Apriliaによると、Scarabeoの名は古代エジプト文化に由来し、初代モデルはオフロード車系の幸運な先駆けとなりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Scarabeo, a history of successes",
+      "source_url": "https://press.piaggiogroup.com/en_EN/post/show/127703/scarabeo-una-storia-di-success.html"
+    }
+  ]
+}

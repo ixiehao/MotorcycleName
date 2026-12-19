@@ -1,0 +1,131 @@
+{
+  "models": [
+    {
+      "id": "model:niu:mqi",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not expand the M-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 M 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 M 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。Mシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:mqi-plus",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not explain the “+” or the M-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释“+”或 M 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋「+」或 M 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。「+」とMシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:mqi-s",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not explain the “S” or the M-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释“S”或 M 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋「S」或 M 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。「S」とMシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:nqi",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not expand the N-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 N 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 N 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。Nシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:nqi-gts",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not explain the N-series initial or “GTS”.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 N 系列字母或“GTS”的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 N 系列字母或「GTS」的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。Nシリーズの頭文字や「GTS」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:nqix-1000",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter product names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not explain the N/X letters or “1000”.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 N、X 字母或“1000”的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 N、X 字母或「1000」的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。N/Xの文字や「1000」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:sqi",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not explain the S-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 S 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 S 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。Sシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    },
+    {
+      "id": "model:niu:uqi",
+      "explained_name_form": "Qi",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "NIU says it added “Qi” to its e-scooter model names as a variation on “IQ” (intelligence quotient), to signal product intelligence and establish a global trademark; it does not expand the U-series initial.",
+        "zh-CN": "小牛官方称，电动踏板车名称中的“Qi”是英文“IQ”（Intelligence Quotient，智商）的变体，用来体现产品的智能属性并形成全球商标；官方未解释 U 系列字母的含义。",
+        "zh-TW": "小牛官方稱，電動速克達名稱中的「Qi」是英文「IQ」（Intelligence Quotient，智商）的變體，用來體現產品的智慧屬性並形成全球商標；官方未解釋 U 系列字母的含義。",
+        "ja": "NIU公式によると、電動スクーター名の「Qi」は「IQ」（Intelligence Quotient）の変形で、製品の知能性を示し、グローバル商標を得るために加えられました。Uシリーズの頭文字の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "NIU Reveals Alterations to Product Naming",
+      "source_url": "https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:niu:mqi",
+    "model:niu:mqi-plus",
+    "model:niu:mqi-s",
+    "model:niu:nqi",
+    "model:niu:nqi-gts",
+    "model:niu:nqix-1000",
+    "model:niu:nx",
+    "model:niu:nx-2026",
+    "model:niu:nx-windspeed",
+    "model:niu:nxt-sport",
+    "model:niu:sqi",
+    "model:niu:uqi"
+  ],
+  "review_note": "2026-10-19：以当前 dist/motorcycle-names-database.json 中 brand=Niu 的车型与全部 name_origins*.json 中 reviewed_model_ids 及 models 条目精确求差：共 12 款，既有覆盖 0 款，本批缺口 12 款。逐项检查 NIU 官方产品/发布资料；唯一明确解释名称组件的来源为 NIU 官方《NIU Reveals Alterations to Product Naming》（https://newsroom.niu.com/niu-reveals-alterations-to-product-naming/）。该文明确说 NIU 在电动踏板车名称中加入 Qi，作为 Intelligence Quotient (IQ) 的变体，以体现产品智能属性并取得全球商标；文章将 N、M、U 称为系列名称，但不展开这些字母，也不解释 +、S、GTS、X 或数字。故仅在名称确实包含原文所说明 Qi 标记的八款系列/衍生车型（MQi、MQi+、MQi S、NQi、NQi GTS、NQiX 1000、SQi、UQi）记录 Qi 这一部分，不推断其他代码；其中 NQiX 1000 的具体 X 和数字部分没有获得解释。NX、NX 2026、NX Wind Speed、NXT Sport 未找到官方对名称或代码的直接释义，故仅标记已审；不据普通词义、设计描述或媒体猜测作释义。"
+}

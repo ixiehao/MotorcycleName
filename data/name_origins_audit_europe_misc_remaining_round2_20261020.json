@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "model:montesa:cota-301rr",
+      "summary": {
+        "en": "Montesa says the “RR” suffix in Cota 301RR means “Race Ready”; it does not explain “Cota” or the number 301.",
+        "zh-CN": "Montesa 说明，Cota 301RR 名称中的“RR”是“Race Ready”（为比赛做好准备）；官方未解释“Cota”或数字 301。",
+        "zh-TW": "Montesa 說明，Cota 301RR 名稱中的「RR」是「Race Ready」（為比賽做好準備）；官方未解釋「Cota」或數字 301。",
+        "ja": "Montesaによると、Cota 301RRの「RR」は「Race Ready」を意味します。「Cota」と数字の301の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "explained_name_form": "RR",
+      "source_title": "Montesa presents its 23YM motorcycle line-up",
+      "source_url": "https://montesa.com/en/actualidad/montesa-presents-23ym-motorcycle-line-up/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:bmw-motorrad:ce-02",
+    "model:bmw-motorrad:g-310-rr",
+    "model:dkw:nz-350",
+    "model:dkw:rt-125",
+    "model:husaberg:fe-450",
+    "model:husaberg:fe-501",
+    "model:maico:mc-250",
+    "model:maico:mc-500",
+    "model:montesa:cota-4rt",
+    "model:munch:mammut-1200",
+    "model:munch:mammut-2000",
+    "model:nsu:250-renmax",
+    "model:nsu:251-osl",
+    "model:polaris:slingshot",
+    "model:polaris:victory-octane",
+    "model:puch:250-sgs",
+    "model:puch:maxi",
+    "model:sherco:300-se",
+    "model:sherco:450-sef",
+    "model:voxan:cafe-racer-996",
+    "model:voxan:wattman",
+    "model:vyrus:986-m2",
+    "model:vyrus:987-c3-4v"
+  ],
+  "review_note": "2026-10-20: 以当前生成的主车型列表与全部 data/name_origins*.json 的 models / reviewed_model_ids / 现有 name_origin 精确计算本批差集，覆盖 BMW Motorrad、DKW、Husaberg、Maico、Montesa、Münch、NSU、Polaris、Puch、Sherco、Voxan、Vyrus 共24款。逐款对照各厂商或现品牌继承者的官网、历史/新闻资料及官方车型资料；仅 Montesa 官方明确写出 Cota 301RR 中 RR = Race Ready，故只释义该后缀，不延伸解释 Cota 或 301（https://montesa.com/en/actualidad/montesa-presents-23ym-motorcycle-line-up/）。其余23款未找到直接解释这些具体车型正式名称的厂商声明，均只标记已逐项审核，不按普通词义、车型用途、字母数字惯例或发动机排量推断。参考资料包括 BMW 官方 CE 02/G 310 RR 产品新闻（https://www.press.bmwgroup.com/canada/article/detail/T0423304EN/the-new-bmw-ce-02?language=en；https://www.press.bmwgroup.com/india/article/detail/T0402286EN/reveal-your-racing-attitude-the-first-ever-bmw-g-310-rr-launched-in-india）、Audi 对 DKW/NSU 历史车型的官方回顾（https://www.audi.com/en/press-releases/history-of-the-four-rings-4093；https://www.audi.com/en/company-history-17227），Husqvarna 对 Husaberg 品牌历史的官方介绍及现存 FE 车型资料（https://www.husqvarna-motorcycles.com/en-us/the-brand.html；https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-takt/fe-450-2027.html），Maico 当前车型目录（https://www.maico-bikeworld.de/en），Montesa 官方历史页（https://www.montesa.com/en/history/）与车型资料，Polaris Slingshot 官方车型历史/介绍（https://slingshot.polaris.com/en-us/history/；https://slingshot.polaris.com/en-us/what-is-a-slingshot/），Puch 官方品牌史（https://www.puch.de/UEber-Puch/Geschichte/），Sherco 官方车型目录（https://www.sherco.com/en/racing-en/sherco-new-enduro-range-my25；https://www.sherco.com/es/tag/produits-es），Venturi 对 Voxan Wattman 的官方介绍（https://www.venturi.com/en/voxan-motors/），以及 Vyrus 官方车型页面（https://vyrus.it/987-2/；https://vyrus.it/）。Audi 资料解释相邻型号 RT 125 W 的 W 为 West，但目标记录 RT 125 不含 W，因此不移植该解释；雷茵兰-普法尔茨州博物馆的 Friedel Münch 展览资料称，Mammut 是车迷对 Münch-4 的通称，且当时因商标限制不能正式使用；这只是历史背景，不作为车型词源（https://www.museumsportal-rlp.de/ausstellungen/friedel-muench-ausstellung）。Vyrus 页面只给出型号与规格，不解释 986 M2、987 C3 4V。"
+}

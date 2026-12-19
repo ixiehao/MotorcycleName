@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:kawasaki:kx250f",
+      "summary": {
+        "en": "Kawasaki describes the F suffix as the designation used again for its four-stroke KX models; it does not expand KX itself.",
+        "zh-CN": "川崎说明，F 后缀重新用于四冲程 KX 车型；官方未解释 KX 字母本身。",
+        "zh-TW": "川崎說明，F 後綴重新用於四行程 KX 車型；官方未解釋 KX 字母本身。",
+        "ja": "カワサキはFを4ストロークKXモデルに再び用いた名称として説明。KX自体の意味は示していません。"
+      },
+      "source_language": "ja",
+      "source_title": "2027年式KX250F / KX250FXのカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/5772",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:kawasaki:w1",
+      "summary": {
+        "en": "Kawasaki traces the W name to the 1960s and says it established the marque’s large-bike image in the 1970s.",
+        "zh-CN": "川崎将 W 这一名称追溯到 20 世纪 60 年代，并称它在 70 年代确立了品牌的大型摩托车形象。",
+        "zh-TW": "川崎將 W 這個名稱追溯至 1960 年代，並表示它在 1970 年代確立了品牌的大型重機形象。",
+        "ja": "カワサキはWの名称を1960年代にさかのぼり、1970年代に大型二輪車のイメージを確立したと説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "2025年式W230のカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/3294",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:kawasaki:w2",
+      "summary": {
+        "en": "Kawasaki traces the W name to the 1960s and says it established the marque’s large-bike image in the 1970s.",
+        "zh-CN": "川崎将 W 这一名称追溯到 20 世纪 60 年代，并称它在 70 年代确立了品牌的大型摩托车形象。",
+        "zh-TW": "川崎將 W 這個名稱追溯至 1960 年代，並表示它在 1970 年代確立了品牌的大型重機形象。",
+        "ja": "カワサキはWの名称を1960年代にさかのぼり、1970年代に大型二輪車のイメージを確立したと説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "2025年式W230のカラー、発売日、価格、諸元などを知りたい。",
+      "source_url": "https://faq.kawasaki-motors.com/faq/show/3294",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

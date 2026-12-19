@@ -99,6 +99,8 @@ Visit the [Motorcycle Name Database](https://ixiehao.github.io/MotorcycleName/) 
 
 `source_url` 为新近录入或更新车型的可选核验链接，应优先使用制造商或展会主办方的页面。
 
+官方车名由来另存于 `data/name_origins*.json`：`source_language` 表示官方来源页面的语言；`explained_name_form` 记录官方实际解释的词形或词缀；`canonical_name_column` 指定“车名由来”入口出现在哪个名称列，不代表来源网页语言或当前界面语言。先确认官方解释的具体形式及其语言依赖：特定语言的谐音或双关放在该含义成立的语言列；若官方明确把词源写法对应到本地官方表记（如罗马字与假名），可填写 `canonical_name_form` 记录目标列实际显示的名称形式，并以官方来源为依据，不得自行转写或猜测。校验器会核对 `explained_name_form` 或官方对应的 `canonical_name_form` 是否出现在目标名称列。相同拉丁拼写跨多列时，优先有依据的原始/主要命名市场列；只有无法区分时才以 `en` 列作为回退锚点。展开文案随界面语言变化，但入口固定在同一个名称列且只出现一次。若官方只解释名称的一部分，简述须限定范围；无法确认解释、词形对应或语义所属语言时，不添加释义。
+
 `segment`, `body_style`, and `powertrain` reference IDs defined in `data/motorcycle_classes.json`.
 
 ## 数据政策 / Data Policy

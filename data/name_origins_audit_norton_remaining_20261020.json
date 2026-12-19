@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "id": "model:norton:atlas",
+      "summary": {
+        "en": "Norton says the Atlas name came to symbolise its ambition for international adventure.",
+        "zh-CN": "Norton 表示，Atlas 之名后来象征其面向国际、探索冒险的雄心。",
+        "zh-TW": "Norton 表示，Atlas 之名後來象徵其面向國際、探索冒險的雄心。",
+        "ja": "Nortonは、Atlasの名が国際的な冒険への意欲を象徴するようになったと説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "explained_name_form": "Atlas",
+      "source_title": "The Norton Atlas and Atlas GT in Full Technical Detail — The Atlas nameplate",
+      "source_url": "https://www.nortonresurgence.com/en/news-articles/the-norton-atlas-and-atlas-gt-in-full-technical-detail.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:norton:atlas",
+    "model:norton:commander",
+    "model:norton:commando-750",
+    "model:norton:commando-850",
+    "model:norton:commando-961",
+    "model:norton:commando-fastback",
+    "model:norton:commando-hi-rider",
+    "model:norton:commando-interstate",
+    "model:norton:commando-roadster",
+    "model:norton:cs1",
+    "model:norton:dominator-650ss",
+    "model:norton:dominator-88",
+    "model:norton:dominator-99",
+    "model:norton:energette",
+    "model:norton:es2",
+    "model:norton:f1-sport",
+    "model:norton:international-model-30",
+    "model:norton:international-model-40",
+    "model:norton:interpol",
+    "model:norton:interpol-2",
+    "model:norton:model-16h",
+    "model:norton:model-18",
+    "model:norton:model-50",
+    "model:norton:p11"
+  ],
+  "review_note": "2026-10-20: Recomputed Norton coverage from the current generated model list, all top-level reviewed_model_ids lists, and existing model name_origin entries. Reviewed all 24 previously uncovered Norton IDs individually against Norton Motorcycles/Norton Resurgence official history, model and press materials. One direct name statement met the threshold: Norton’s official Atlas/Atlas GT press material says the Atlas name came to symbolise Norton’s ambitions of international adventure; the short summary is deliberately limited to that stated symbolism and does not claim an etymology from the mythological Atlas (https://nortonresurgence.com/en/news-articles/the-norton-atlas-and-atlas-gt-in-full-technical-detail.html). Norton’s official historical page identifies Energette as its first motorcycle and describes the Commando’s launch, but gives no naming rationale for either (https://www.nortonmotorcycles.com/en-us/about-us). The official Atlas rollout release traces the original 1962 model, export focus and the name’s succession by Commando, but does not explain the word Commando (https://nortonresurgence.com/en/news-articles/first-norton-atlas-rolls-out-at-hosur-factory.html). Official materials mention Dominator, CS1 and other historic names as models or racing heritage, without explaining their naming. Period factory brochures/catalogues and Norton manuals available in literature archives were also checked for the cohort names; they establish model names, series and specifications rather than name origins. Excluded near-misses include ordinary word meanings for Commander, Dominator, Interpol, Roadster, Fastback and Interstate; commonly circulated expansions of CS1/ES2 or 16H and other letter-number codes; and descriptions of style, intended market, or displacement. None was treated as a name explanation without a direct manufacturer statement."
+}

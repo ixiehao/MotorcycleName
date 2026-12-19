@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:cygnus-x",
+      "summary": {
+        "en": "Yamaha says “Cygnus” refers to the Swan constellation, evoking the swan’s grace and the constellation’s grandeur.",
+        "zh-CN": "雅马哈称，Cygnus 指天鹅座；取其天鹅的华丽与星座的雄伟意象。",
+        "zh-TW": "雅馬哈表示，Cygnus 指天鵝座；取其天鵝的華麗與星座的雄偉意象。",
+        "ja": "ヤマハによると、Cygnusは白鳥座を指し、白鳥の華麗さと星座の雄大さを象徴します。"
+      },
+      "source_language": "ja",
+      "source_title": "ヤマハ「シグナス XC180」開発の背景",
+      "source_url": "https://global.yamaha-motor.com/jp/stories/history/products/img/cv/AP000037533.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

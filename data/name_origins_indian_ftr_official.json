@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:indian:ftr-1200-s",
+      "summary": {
+        "en": "Indian says FTR stands for “Flat Track Racer.”",
+        "zh-CN": "Indian 官方说明，FTR 是 “Flat Track Racer”（平地赛赛车）的缩写。",
+        "zh-TW": "Indian 官方說明，FTR 是「Flat Track Racer」（平地賽賽車）的縮寫。",
+        "ja": "Indian公式によると、FTRは「Flat Track Racer」の略です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Indian Motorcycle’s FTR750 flat-track racer is unveiled at the Sturgis Rally",
+      "source_url": "https://www.indianmotorcycle.media/indian-motorcycles-ftr750-flat-track-racer-is-unveiled-at-the-sturgis-rally-110901/"
+    },
+    {
+      "id": "model:indian:ftr-r-carbon",
+      "summary": {
+        "en": "Indian says FTR stands for “Flat Track Racer.”",
+        "zh-CN": "Indian 官方说明，FTR 是 “Flat Track Racer”（平地赛赛车）的缩写。",
+        "zh-TW": "Indian 官方說明，FTR 是「Flat Track Racer」（平地賽賽車）的縮寫。",
+        "ja": "Indian公式によると、FTRは「Flat Track Racer」の略です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Indian Motorcycle’s FTR750 flat-track racer is unveiled at the Sturgis Rally",
+      "source_url": "https://www.indianmotorcycle.media/indian-motorcycles-ftr750-flat-track-racer-is-unveiled-at-the-sturgis-rally-110901/"
+    }
+  ]
+}

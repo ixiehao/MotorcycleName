@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:yamaha:pw50",
+      "summary": {
+        "en": "Yamaha says children’s test-ride events helped make “Peewee” a widely known nickname for the PW50; it does not explain “PW.”",
+        "zh-CN": "雅马哈记载，儿童试骑活动让“Peewee”成为 PW50 广为人知的昵称；官方未说明“PW”的含义。",
+        "zh-TW": "山葉記載，兒童試乘活動讓「Peewee」成為 PW50 廣為人知的暱稱；官方未說明「PW」的含義。",
+        "ja": "ヤマハによると、子ども向け試乗イベントを通じて「Peewee」の愛称がPW50に広まりました。「PW」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Chapter VI: It Was a Labor of Love",
+      "source_url": "https://global.yamaha-motor.com/stories/offroadmania/ch6/"
+    }
+  ]
+}

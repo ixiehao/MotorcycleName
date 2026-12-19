@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:ktm:1290-super-adventure-r",
+      "summary": {
+        "en": "KTM’s product manager says the R in 1290 Super Adventure R stands for Rally and Racing.",
+        "zh-CN": "KTM 产品经理明确表示，1290 Super Adventure R 中的 R 代表 Rally（拉力）与 Racing（竞赛）。",
+        "zh-TW": "KTM 產品經理明確表示，1290 Super Adventure R 中的 R 代表 Rally（拉力）與 Racing（競賽）。",
+        "ja": "KTMの製品マネージャーによると、1290 Super Adventure Rの「R」はRallyとRacingを表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Fresh in dealers soon: The all-new KTM 1290 SUPER ADVENTURE R allows for limitless travel possibilities, even where the road ends",
+      "source_url": "https://press.ktm.com/news-fresh-in-dealers-soon-the-all-new-ktm-1290-super-adventure-r-allows-for-limitless-travel-possibilities-even-where-the-road-ends?id=126283&l=cee&menueid=6030"
+    }
+  ]
+}

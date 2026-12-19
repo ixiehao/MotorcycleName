@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:aprilia:tuareg-600",
+      "summary": {
+        "en": "Aprilia links the Tuareg name to the Tuareg people, who identify with “imohag” (“free people”), and with freedom and exploration.",
+        "zh-CN": "Aprilia 将 Tuareg 之名与图阿雷格人联系起来；该族群以 imohag（“自由的人”）自称，品牌也借此表达自由与探索。",
+        "zh-TW": "Aprilia 將 Tuareg 之名與圖阿雷格人連結；該族群以 imohag（「自由的人」）自稱，品牌也藉此表達自由與探索。",
+        "ja": "ApriliaはTuaregの名をトゥアレグの人々と結び付けています。彼らは自らを「自由な人々」を意味するimohagと呼び、同社はこの名に自由と探求の思いを重ねています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Aprilia Tuareg 660: Engineered for Adventure",
+      "source_url": "https://wide.piaggiogroup.com/en/articles/products/aprilia-tuareg-660-engineered-for-adventure/index.html"
+    }
+  ]
+}
