@@ -100,9 +100,9 @@
   }
 
   function nameOriginColumn(model) {
-    // Follow the model's canonical spelling column; source_language describes only the cited page.
+    // Anchor beside the verified name form, not the current UI/source language; never guess a column.
     return ["en", "zh-CN", "zh-TW", "ja"].includes(model.name_origin?.canonical_name_column)
-      ? model.name_origin.canonical_name_column : "en";
+      ? model.name_origin.canonical_name_column : "";
   }
 
   function nicknamesMarkup(model, column) {
