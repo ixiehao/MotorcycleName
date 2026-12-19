@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and this proj
 
 ## [Unreleased]
 
+新增 300 条官方车名由来，均按车型 ID 绑定并注明官方来源与名称列；同步扩充校验脚本的官方来源域名许可列表，新增 `explained_name_form` 与 `canonical_name_form` 校验，确认官方实际解释的词形确实出现在目标名称列。修订既有 Suzuki、Yamaha、Kawasaki 车名由来，更正 14 条 `canonical_name_column` 归属，并补充 Address/Let's 与 Colleda ST 的官方出处及释义。
+
+更正三阳 Formica 150 的繁体中文名称，修订本田 CR250M Elsinore 与哈雷 EL Knucklehead 的注释，去除缺乏官方依据的推断。官网在缺少 `canonical_name_column` 时不再回退到英文列，并放大车名由来文字、增强键盘焦点可见性。README 补充官方车名由来字段与校验规则说明。
+
+Added 300 official name-origin entries bound to exact model IDs with official sources and canonical name columns; expanded the validator's official-source host allowlist and added `explained_name_form` and `canonical_name_form` checks so the explained form must appear in the target name column. Revised existing Suzuki, Yamaha and Kawasaki name origins, corrected 14 `canonical_name_column` assignments, and updated the official sourcing and wording for Address/Let's and Colleda ST.
+
+Corrected the Traditional Chinese name for SYM Formica 150 and revised notes for Honda CR250M Elsinore and Harley-Davidson EL Knucklehead to drop claims without official support. The website no longer falls back to the English column when `canonical_name_column` is absent, enlarges name-origin text and strengthens focus visibility. README now documents the name-origin fields and validation rules.
+
 ## [1.1.2] — 2026-12-12
 
 补齐台湾铃木 Saluto 125、SUI 125、Swish 125、NEX 125；UY/UU/UE/US125 按 Suzuki 品牌检索，并保留济南轻骑铃木制造商信息及原有车型 ID。逐车检索记录随核验批次持续更新。
