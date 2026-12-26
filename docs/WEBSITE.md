@@ -8,6 +8,8 @@
 - 公开地址：https://ixiehao.github.io/MotorcycleName/
 - 完整数据：`dist/motorcycle-names-database.json`。
 - 预览生成器：`scripts/build_pages_preview.py`。
+- 语言页与 Markdown 生成器：[`scripts/build_pages_languages.py`](../scripts/build_pages_languages.py)。
+- AI 检索入口：[`website/llms.txt`](../website/llms.txt) 指向四语 `.md` 镜像；robots 放行常规与 AI 搜索抓取，sitemap 列出四语 `.html` 地址及 `hreflang` 互指。
 - 部署工作流：[`deploy-pages.yml`](../.github/workflows/deploy-pages.yml)。
 
 `docs/` 仅放维护文档。权威数据与生成数据保留原位置，部署时组合到临时 `_site/`，不在 `website/` 复制一份手工维护的数据。
@@ -24,7 +26,7 @@
 
 - 根 README 目前是中英双语，未维护独立的语言版 README；其横幅使用同一张公开 WebP。若新增语言版 README，应继续复用该语种对应的公开图片，而非复制二进制文件。
 - 分享卡以 Pages 的绝对 HTTPS URL 提供，并在页面中声明 `og:image`、MIME、宽高、替代文字和 `twitter:image`。界面语言切换会同步更新分享卡替代文字；卡片本身保持多语、语言中立的产品标题。
-- `scripts/build_pages_languages.py` 在发布目录生成 `en.html`、`zh-CN.html`、`zh-TW.html`、`ja.html`，从 `promotion.js` 读取标题与描述，写入各语言的静态分享元数据。分享时使用这些地址；旧 `?lang=` 链接在浏览器中跳转，静态托管无法为旧查询链接向不执行脚本的抓取器提供不同元数据。
+- `scripts/build_pages_languages.py` 在发布目录生成 `en.html`、`zh-CN.html`、`zh-TW.html`、`ja.html` 与同名 `.md` 镜像，从 `promotion.js` 读取标题、描述、导语与信任说明，写入各语言的静态分享元数据、`hreflang`、canonical、`<link rel="alternate" type="text/markdown">` 与 `<link rel="describedby" type="text/plain" href="…/llms.txt">`，并把语言导航的 `aria-current` 落到当前语言。分享时使用这些地址；旧 `?lang=` 链接在浏览器中跳转，静态托管无法为旧查询链接向不执行脚本的抓取器提供不同元数据。
 - 当前首页首屏与正文没有位图：品牌标识均为内联 SVG 或 `tabler-icons.svg` 精灵，故没有不必要的首屏图片请求。后续加入首屏主图时，必须声明 `width`、`height`，使用 `fetchpriority="high"`；首屏以下的 `<img>` 使用 `loading="lazy" decoding="async"`。
 
 ## 界面图标

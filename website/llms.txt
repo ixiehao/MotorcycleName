@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [English](https://ixiehao.github.io/MotorcycleName/?lang=en)
-- [简体中文](https://ixiehao.github.io/MotorcycleName/?lang=zh-CN)
-- [繁體中文](https://ixiehao.github.io/MotorcycleName/?lang=zh-TW)
-- [日本語](https://ixiehao.github.io/MotorcycleName/?lang=ja)
+- [English](https://ixiehao.github.io/MotorcycleName/en.md)
+- [简体中文](https://ixiehao.github.io/MotorcycleName/zh-CN.md)
+- [繁體中文](https://ixiehao.github.io/MotorcycleName/zh-TW.md)
+- [日本語](https://ixiehao.github.io/MotorcycleName/ja.md)
 
 ## Data
 
