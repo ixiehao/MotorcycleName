@@ -265,20 +265,17 @@
     if (node) node.content = t.meta;
   });
 
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    name: "MotorcycleName",
-    description: t.desc,
-    url: canonical,
-    sameAs: "https://github.com/ixiehao/MotorcycleName",
-    license: "https://creativecommons.org/licenses/by-sa/4.0/",
-    inLanguage: supported
-  };
-  const schemaScript = document.createElement("script");
-  schemaScript.type = "application/ld+json";
-  schemaScript.textContent = JSON.stringify(schema);
-  document.head.append(schemaScript);
+  const schemaScript = document.querySelector('script[type="application/ld+json"]');
+  if (schemaScript) {
+    const data = JSON.parse(schemaScript.textContent);
+    const dataset = (data["@graph"] ?? [data]).find((node) => node["@type"] === "Dataset");
+    if (dataset) {
+      dataset.url = canonical;
+      dataset.description = t.desc;
+      dataset.inLanguage = supported;
+      schemaScript.textContent = JSON.stringify(data);
+    }
+  }
 
   const labels = {
     "#brand-caption": lang === "en" ? "Multilingual motorcycle name index" : lang === "ja" ? "多言語バイク名データベース" : lang === "zh-TW" ? "多語摩托車名稱資料庫" : "摩托车名称资料库",

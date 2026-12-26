@@ -30,6 +30,56 @@
     <link rel="stylesheet" href="styles.css?v=20261212-icons" />
     <script src="promotion.js?v=20261212-inventory" defer></script>
     <script src="app.js?v=20261212-inventory" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ixiehao.github.io/MotorcycleName/#website",
+      "url": "https://ixiehao.github.io/MotorcycleName/",
+      "name": "MotorcycleName 摩托车名称资料库",
+      "alternateName": ["多语言摩托车车名资料库", "Multilingual Motorcycle Name Database"],
+      "inLanguage": ["en", "zh-CN", "zh-TW", "ja"],
+      "publisher": { "@id": "https://ixiehao.github.io/MotorcycleName/#author" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://ixiehao.github.io/MotorcycleName/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ixiehao.github.io/MotorcycleName/#author",
+      "name": "ixiehao",
+      "url": "https://github.com/ixiehao"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ixiehao.github.io/MotorcycleName/#dataset",
+      "name": "Multilingual Motorcycle Name Database",
+      "alternateName": "多语言摩托车车名资料库",
+      "description": "摩托车品牌、车型、分类与跨市场别名的四语资料库：90 个品牌、1,597 款车型、41 个分类、116 条术语，提供英文、简体中文、繁体中文与日文对照。",
+      "url": "https://ixiehao.github.io/MotorcycleName/",
+      "version": "1.1.2",
+      "dateModified": "2026-12-12",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creator": { "@id": "https://ixiehao.github.io/MotorcycleName/#author" },
+      "inLanguage": ["en", "zh-CN", "zh-TW", "ja"],
+      "isAccessibleForFree": true,
+      "keywords": ["摩托车名称", "车型对照", "多语言资料库", "motorcycle names", "bike models"],
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/ixiehao/MotorcycleName/main/dist/motorcycle-names-database.json"
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body
     data-preview-source="./data/motorcycle-names-preview.json"

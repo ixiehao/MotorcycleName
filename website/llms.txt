@@ -1,0 +1,19 @@
+# MotorcycleName
+
+> 四语摩托车名称资料库：90 个品牌、1,597 款车型、41 个分类与 116 条术语，提供英文、简体中文、繁体中文和日文的名称对照。可按车型、品牌或数据编号检索，并比较不同市场的用名。
+
+## Pages
+
+- [English](https://ixiehao.github.io/MotorcycleName/?lang=en)
+- [简体中文](https://ixiehao.github.io/MotorcycleName/?lang=zh-CN)
+- [繁體中文](https://ixiehao.github.io/MotorcycleName/?lang=zh-TW)
+- [日本語](https://ixiehao.github.io/MotorcycleName/?lang=ja)
+
+## Data
+
+- [JSON database](https://raw.githubusercontent.com/ixiehao/MotorcycleName/main/dist/motorcycle-names-database.json)
+- License: CC BY-SA 4.0. 正式用名以制造商公布的信息为准。
+
+## Optional
+
+- [Source, schema and contribution guide](https://github.com/ixiehao/MotorcycleName)
