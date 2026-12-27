@@ -68,6 +68,7 @@
       next: "Next",
       footerVersion: (version, date) => "Data v" + version + " · Updated " + date,
       license: "CC BY-SA 4.0",
+      starAsk: "If this database is useful to you, give it a star on GitHub — it helps more people find it.",
       statuses: { current: "Current", discontinued: "Discontinued", concept: "Concept" }
     },
     "zh-CN": {
@@ -124,6 +125,7 @@
       next: "下一页",
       footerVersion: (version, date) => "数据版本 " + version + " · 更新于 " + date,
       license: "CC BY-SA 4.0",
+      starAsk: "如果这个资料库对你有用，欢迎在 GitHub 上点一颗 star，让更多人发现它。",
       statuses: { current: "在售", discontinued: "停产", concept: "概念" }
     },
     "zh-TW": {
@@ -180,6 +182,7 @@
       next: "下一頁",
       footerVersion: (version, date) => "資料版本 " + version + " · 更新於 " + date,
       license: "CC BY-SA 4.0",
+      starAsk: "如果這個資料庫對你有用，歡迎在 GitHub 上點一顆 star，讓更多人發現它。",
       statuses: { current: "現售", discontinued: "停產", concept: "概念" }
     },
     ja: {
@@ -236,6 +239,7 @@
       next: "次へ",
       footerVersion: (version, date) => "データ " + version + " · 更新日 " + date,
       license: "CC BY-SA 4.0",
+      starAsk: "このデータベースが役に立ったら、GitHub でスターを付けていただけると嬉しいです。",
       statuses: { current: "販売中", discontinued: "生産終了", concept: "コンセプト" }
     }
   };
@@ -306,6 +310,7 @@
     "#trust-title": t.trustTitle,
     "#footer-note": t.trust,
     "#license-link": t.license,
+    "#star-ask": t.starAsk,
     "#previous": t.previous,
     "#next": t.next,
     "#table-caption": t.tableCaption("…")

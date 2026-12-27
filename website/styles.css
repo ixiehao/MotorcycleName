@@ -451,6 +451,10 @@ tbody tr:not(.loading-row):not(.empty-row):hover { background: #fbf8f5; }
 .footer-inner > span:first-child { color: var(--muted); font-weight: 740; }
 .footer-inner a { color: var(--muted); text-decoration: none; }
 .footer-inner a:hover { color: var(--accent-deep); text-decoration: underline; }
+.star-ask { padding-top: 14px; }
+.star-ask a { display: inline-flex; gap: 6px; align-items: flex-start; color: var(--accent-deep); font-size: 11px; font-weight: 720; text-decoration: none; }
+.star-ask a:hover { text-decoration: underline; }
+.star-ask svg { width: 13px; height: 13px; flex: none; margin-top: .15em; fill: currentColor; }
 
 :focus-visible { outline: 3px solid rgba(185, 81, 49, .38); outline-offset: 3px; }
 @media (max-width: 900px) {
