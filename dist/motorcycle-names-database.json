@@ -29937,7 +29937,21 @@
         "years": "2009–present",
         "verified": "verified",
         "note": "台湾铃木NEX 125，现行认证型号UT125XDA，124cc气冷单缸；NEX于2009年上市，2016年官方发布New NEX改款。",
-        "source_url": "https://www.suzukimotor.com.tw/product/nex-125_22/style_price.html"
+        "source_url": "https://www.suzukimotor.com.tw/product/nex-125_22/style_price.html",
+        "name_origin": {
+          "canonical_name_column": "zh-TW",
+          "explained_name_form": "NEX GSR 125",
+          "canonical_name_form": "NEX 125",
+          "summary": {
+            "en": "Tai Ling Motor says the name of the 2022 NEX GSR 125 comes from Japan’s Shinkansen and conveys swift travel.",
+            "zh-CN": "台铃称，2022 年发布的 NEX GSR 125 以日本新干线为命名灵感，寓意快速行进。",
+            "zh-TW": "台鈴表示，2022 年推出的 NEX GSR 125 命名靈感源自日本新幹線，寓意快速行進。",
+            "ja": "台鈴工業によると、2022年発表のNEX GSR 125の名称は日本の新幹線にちなみ、速く進むことを表しています。"
+          },
+          "source_language": "zh-TW",
+          "source_title": "馭望，無可限量 NEX GSR 125 七期耀眼新色 大器登場（2022.05.16）",
+          "source_url": "https://www.suzukimotor.com.tw/index.php?a=show&id=306&m=News"
+        }
       },
       {
         "id": "model:suzuki:power-free",
@@ -30347,6 +30361,19 @@
         "verified": "verified",
         "note": "台湾铃木SUI 125，认证型号UQ125DA，124cc气冷单缸CVT；2023年3月在台湾上市。",
         "source_url": "https://www.suzukimotor.com.tw/product/sui_125/style_price.html",
+        "name_origin": {
+          "canonical_name_column": "zh-TW",
+          "explained_name_form": "SUI",
+          "summary": {
+            "en": "Tai Ling Motor says SUI combines the initials of Suzuki Urban Icon with a Taiwanese Hokkien word pronounced sui, meaning beautiful or good-looking.",
+            "zh-CN": "台铃称，SUI 取自 Suzuki Urban Icon 的首字母，同时借用台湾闽南语中谐音“水”的“漂亮、好看”之意。",
+            "zh-TW": "台鈴表示，SUI 取自 Suzuki Urban Icon 的字首，並結合台語「水」的發音，意為漂亮、好看。",
+            "ja": "台鈴工業によると、SUIはSuzuki Urban Iconの頭文字と、台湾語で「きれい、見栄えがよい」を意味する「水（sui）」の音を組み合わせた名称です。"
+          },
+          "source_language": "zh-TW",
+          "source_title": "讓都市出行自遊自在！ SUI 125 玩轉5色解壓生活 嶄新登場！（2023.03.12）",
+          "source_url": "https://www.suzukimotor.com.tw/index.php?a=show&id=319&m=News"
+        },
         "nicknames": [
           {
             "name": "小鴨鴨",
@@ -30384,7 +30411,20 @@
         "years": "2026–present",
         "verified": "verified",
         "note": "645cc液冷V型双缸跨界旅行车型；2025年EICMA公布，2026年起销售。台湾铃木于2026年7月8日发表上市，非仅有展示概念的车型。",
-        "source_url": "https://www.globalsuzuki.com/globalnews/2025/1105.html"
+        "source_url": "https://www.globalsuzuki.com/globalnews/2025/1105.html",
+        "name_origin": {
+          "canonical_name_column": "en",
+          "explained_name_form": "GX",
+          "summary": {
+            "en": "Suzuki GB explains that the GX suffix denotes the sports crossover category, shared with the GSX-S1000GX.",
+            "zh-CN": "铃木英国官方说明，车名后缀 GX 表示运动跨界车型类别，与 GSX-S1000GX 共用这一命名标识。",
+            "zh-TW": "鈴木英國官方說明，車名後綴 GX 代表運動跨界車款類別，與 GSX-S1000GX 共用這項命名標識。",
+            "ja": "スズキ英国は、末尾のGXがGSX-S1000GXと共通するスポーツクロスオーバーのカテゴリーを示すと説明しています。"
+          },
+          "source_language": "en",
+          "source_title": "Suzuki reveals SV-7GX at Eicma",
+          "source_url": "https://bikes.suzuki.co.uk/news/suzuki-reveals-sv-7gx-at-eicma/"
+        }
       },
       {
         "id": "model:suzuki:sv650",

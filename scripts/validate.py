@@ -33,7 +33,11 @@ MODELS_DIR = os.path.join(DATA_DIR, "models")
 LANGS = ("en", "zh-CN", "zh-TW", "ja")
 VALID_STATUS = ("current", "discontinued", "concept")
 OFFICIAL_ORIGIN_HOSTS = {
-    "Suzuki": {"www.suzuki.co.jp", "www1.suzuki.co.jp", "www.globalsuzuki.com", "www.marutisuzuki.com"},
+    # Tai Ling Motor and Suzuki GB motorcycle sites are listed by Global Suzuki.
+    "Suzuki": {
+        "www.suzuki.co.jp", "www1.suzuki.co.jp", "www.globalsuzuki.com", "www.marutisuzuki.com",
+        "www.suzukimotor.com.tw", "bikes.suzuki.co.uk",
+    },
     # Qingqi Gixxer records borrow Suzuki's cross-market model name; allow Suzuki's own GIXXER name-origin FAQ for that exact name only.
     "Qingqi": {"www.suzuki.co.jp"},
     "Honda": {"global.honda", "www.honda.co.jp", "www.honda.de"},

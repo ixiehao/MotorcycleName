@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and this proj
 
 ## [Unreleased]
 
+完成剩余五款 Suzuki 车型的官方车名由来审查，补充 NEX 125（2022 年 NEX GSR 125）、SUI 125 及 SV-7GX 的三条有明确官方出处的释义；Saluto 125、Swish 125 记录已审，暂未确认符合收录要求的官方解释。同步校验台铃及英国铃木官方域名。
+
+Completed the name-origin review of the five remaining Suzuki models. Added three officially documented origins for NEX 125 (2022 NEX GSR 125), SUI 125, and SV-7GX; recorded reviews of Saluto 125 and Swish 125 without adding unsupported explanations. Added official Tai Ling Motor and Suzuki GB motorcycle domains to validation.
+
 新增 300 条官方车名由来，均按车型 ID 绑定并注明官方来源与名称列；同步扩充校验脚本的官方来源域名许可列表，新增 `explained_name_form` 与 `canonical_name_form` 校验，确认官方实际解释的词形确实出现在目标名称列。修订既有 Suzuki、Yamaha、Kawasaki 车名由来，更正 14 条 `canonical_name_column` 归属，并补充 Address/Let's 与 Colleda ST 的官方出处及释义。
 
 更正三阳 Formica 150 的繁体中文名称，修订本田 CR250M Elsinore 与哈雷 EL Knucklehead 的注释，去除缺乏官方依据的推断。官网在缺少 `canonical_name_column` 时不再回退到英文列，并放大车名由来文字、增强键盘焦点可见性。README 补充官方车名由来字段与校验规则说明。
