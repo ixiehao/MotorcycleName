@@ -28,18 +28,30 @@
 
 ## 验证与构建
 
-从仓库根目录运行：
+从仓库根目录运行。统一维护入口需要 Python 和 Node.js（用于现有 JavaScript 语法检查）：
+
+```sh
+# 检查现有分发数据与官网生成
+python3 scripts/maintain.py check
+# 修改源数据后，验证并重新生成分发数据
+python3 scripts/maintain.py build
+```
+
+`check` 在临时目录重新构建，逐字节比对两份 `dist/`，运行数据校验、自动发现的全部回归测试、JavaScript 语法检查及官网生成。`build` 执行同样的检查并更新有变化的分发数据。两者均支持 `--site-dir PATH` 将验证过的官网输出到一个新目录。
+
+也可单独执行原有脚本：
 
 ```sh
 python3 scripts/validate.py
 python3 scripts/test_nicknames.py
 python3 scripts/test_nickname_reviews.py
+python3 scripts/test_model_inventory.py
 python3 scripts/build.py
 git diff -- dist
 git diff --check
 ```
 
-构建会更新 `dist/`；提交源数据时一起审查生成结果，不将已跟踪的分发数据误加入忽略规则。当前工作流只负责官网部署，不能将部署成功当作数据校验通过；发布前需完成上述本地校验。
+构建会更新 `dist/`；提交源数据时一起审查生成结果，不将已跟踪的分发数据误加入忽略规则。Pages 工作流复用 `maintain.py check`：包含数据源码的改动会触发验证，生成数据过期会使验证失败。通过验证后使用同一份官网产物部署。发布前仍需完成本地校验与差异审查。
 
 ## 官网与版本
 

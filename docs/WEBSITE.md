@@ -37,7 +37,15 @@
 
 ## 本地预览
 
-以下命令从仓库根目录运行。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：
+以下命令从仓库根目录运行，验证数据与官网后通过临时目录启动本地预览：
+
+```sh
+python3 scripts/maintain.py preview
+```
+
+打开 <http://127.0.0.1:8000/>，按 Ctrl+C 停止临时预览。也可用 `python3 scripts/maintain.py check --site-dir _site` 生成可单独检查的官网目录（目标目录须不存在）。
+
+原有分步预览方式仍可使用；先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：
 
 ```sh
 mkdir -p _site/data
@@ -62,6 +70,6 @@ git diff --check
 
 ## 发布
 
-Pages 使用 **GitHub Actions**。工作流监听官网、完整数据、预览生成器和自身配置；先复制 `website/`，再加入数据并上传 `_site/`。公开地址不增加 `website/`。
+Pages 使用 **GitHub Actions**。工作流监听官网、权威数据、分发数据、维护脚本及自身配置。验证阶段生成并上传 `_site/`；部署阶段直接使用该产物。公开地址不增加 `website/`。
 
 取得发布授权后推送；部署完成再回读官网、语言与搜索功能、数据请求、robots 和 sitemap。源码移动不需要重发数据库版本或更改数据许可。
