@@ -8,6 +8,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from check_pages import readback, site_manifest
+
 ROOT = Path(__file__).resolve().parents[1]
 DIST_FILES = ("motorcycle-names-database.json", "motorcycle-names-database.md")
 
@@ -63,6 +65,8 @@ def maintain(mode, site_directory):
         if site_directory is not None:
             shutil.copytree(site, site_directory)
             print(f"[OK] Prepared {site_directory}")
+        if mode == "readback" and not readback(site_manifest(site)):
+            raise ValueError("Public Pages readback did not match the verified site")
         if mode == "preview":
             print("Serving http://127.0.0.1:8000/ (Ctrl+C to stop)", flush=True)
             run(sys.executable, "-B", "-m", "http.server", "8000",
@@ -73,14 +77,14 @@ def maintain(mode, site_directory):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("check", "build", "preview"),
-                        help="check dist; rebuild dist; or serve a temporary, freshly generated site")
+    parser.add_argument("mode", choices=("check", "build", "preview", "readback"),
+                        help="check dist, rebuild dist, preview the site, or verify the public site")
     parser.add_argument("--site-dir", type=Path,
                         help="optionally copy the verified Pages site to a new directory")
     args = parser.parse_args()
     try:
-        # Preview has the same freshness requirement as check.
-        if args.mode == "preview" and args.site_dir is not None:
+        # Preview and readback use the same freshness requirement as check.
+        if args.mode in ("preview", "readback") and args.site_dir is not None:
             parser.error("--site-dir is only available with check or build")
         maintain(args.mode, args.site_dir)
     except KeyboardInterrupt:

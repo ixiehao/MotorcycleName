@@ -28,11 +28,18 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    outputs:
+      manifest: ${{ steps.manifest.outputs.hashes }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Validate data and generate site preview
         run: python3 scripts/maintain.py check --site-dir _site
+      - name: Fingerprint verified Pages artifact
+        id: manifest
+        run: |
+          manifest=$(python3 scripts/check_pages.py manifest _site)
+          printf 'hashes=%s\n' "$manifest" >> "$GITHUB_OUTPUT"
       - name: Upload verified Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
@@ -56,3 +63,15 @@ jobs:
       - name: Deploy verified Pages artifact
         id: deployment
         uses: actions/deploy-pages@v5
+  readback:
+    needs: [verify, deploy]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Check published Pages responses and SHA-256
+        env:
+          VERIFIED_SITE_MANIFEST: ${{ needs.verify.outputs.manifest }}
+        run: printf '%s' "$VERIFIED_SITE_MANIFEST" | python3 scripts/check_pages.py readback

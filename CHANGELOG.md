@@ -14,6 +14,10 @@ Added 300 official name-origin entries bound to exact model IDs with official so
 
 Corrected the Traditional Chinese name for SYM Formica 150 and revised notes for Honda CR250M Elsinore and Harley-Davidson EL Knucklehead to drop claims without official support. The website no longer falls back to the English column when `canonical_name_column` is absent, enlarges name-origin text and strengthens focus visibility. README now documents the name-origin fields and validation rules.
 
+统一维护入口新增正式官网回读，Pages 部署后自动比较已验证产物与公开站点所有文件的 HTTP 状态和 SHA-256；暂时失配的文件可有限重试，持续失配会使回读作业失败。
+
+Added public-site readback to the maintenance command and Pages workflow. It checks HTTP responses and SHA-256 against the verified artifact, retries transient failures, and fails the readback job for persistent mismatches.
+
 ## [1.1.2] — 2026-12-12
 
 补齐台湾铃木 Saluto 125、SUI 125、Swish 125、NEX 125；UY/UU/UE/US125 按 Suzuki 品牌检索，并保留济南轻骑铃木制造商信息及原有车型 ID。逐车检索记录随核验批次持续更新。
