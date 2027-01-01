@@ -1,6 +1,6 @@
 # MotorcycleName 开发与数据维护
 
-[文档索引](README.md) · [贡献指南](../CONTRIBUTING.md)
+[文档索引](README.md) · [贡献指南](docs/CONTRIBUTING.md)
 
 ## 环境与目录
 
@@ -55,4 +55,4 @@ git diff --check
 
 ## 官网与版本
 
-官网从生成数据构建小型预览与完整检索数据，详见 [WEBSITE.md](WEBSITE.md)。数据修正同步 [CHANGELOG](../CHANGELOG.md)；只整理文档或官网目录时不虚增数据版本。使用与再分发以 [LICENSE](../LICENSE) 及[免责声明](../DISCLAIMER.md)为准。
+官网从生成数据构建小型预览与完整检索数据，详见 [WEBSITE.md](WEBSITE.md)。数据修正同步 [CHANGELOG](docs/CHANGELOG.md)；只整理文档或官网目录时不虚增数据版本。使用与再分发以 [LICENSE](../LICENSE) 及[免责声明](docs/DISCLAIMER.md)为准。

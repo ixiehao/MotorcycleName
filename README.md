@@ -110,7 +110,7 @@ Visit the [Motorcycle Name Database](https://ixiehao.github.io/MotorcycleName/) 
 
 ## 参与贡献 / Contributing
 
-参见 / See [CONTRIBUTING.md](CONTRIBUTING.md)。
+参见 / See [CONTRIBUTING.md](docs/CONTRIBUTING.md)。
 
 ## 许可证 / License
 
@@ -118,7 +118,7 @@ Visit the [Motorcycle Name Database](https://ixiehao.github.io/MotorcycleName/) 
 
 ## 免责声明 / Disclaimer
 
-参见 / See [DISCLAIMER.md](DISCLAIMER.md).
+参见 / See [DISCLAIMER.md](docs/DISCLAIMER.md).
 
 ## 开发与维护文档 / Maintainer documentation
 
